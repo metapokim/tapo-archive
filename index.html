@@ -2426,6 +2426,9 @@
   /* 2026-11-24 기사·뉴스레터의 첫 영어 칼럼(n20261124_en1) 구분을 'Eng'로 —
      기기 저장본에는 이미 '기사'로 병합된 사본이 있어 한 번만 바로잡는다(그 카드만). */
   var engKindSynced = false;
+  /* 2026-11-29 오늘 추가한 영어 칼럼(n20261129_en1)이 기본 데이터에 '기사'로 잘못 들어가
+     기기 저장본에도 '기사'로 남은 사본을 한 번만 'Eng'로 바로잡는다(그 카드만). */
+  var engKind29Synced = false;
   /* 2026-11-26 기말 발표자료(v20261126_2) — 기기 저장본에 PPTX 링크로 들어간 사본을 PDF 링크로 한 번만 바로잡는다. */
   var pdfCard26Synced = false;
   /* 2026-11-26 — 같은 카드의 6슬라이드를 9슬라이드로 한 번만 맞춘다(쪽수 표기만). */
@@ -2688,6 +2691,7 @@
     playGenre:  '2026-11-23T00:20:00.000Z',   /* 지만지드라마·R.U.R. 장르 '희곡' 배포(2026-11-23 09:35 KST) */
     userBooks24:'2026-11-24T06:40:00.000Z',    /* 은유 님이 직접 넣은 책 5권 표지·링크 채우기 배포(2026-11-24 15:40 KST) */
     engKind:    '2026-11-24T14:50:00.000Z',    /* 기사·뉴스레터 첫 영어 칼럼 n20261124_en1 구분 'Eng' 배포(2026-11-24 23:50 KST) */
+    engKind29:  '2026-11-28T23:10:00.000Z',    /* 오늘 영어 칼럼 n20261129_en1 '기사'→'Eng' 배포(2026-11-29 08:10 KST) */
     pdfCard26:  '2026-11-26T05:00:00.000Z',    /* 기말 발표자료(v20261126_2) 열기를 PDF로, PPTX는 보조 버튼으로 배포(2026-11-26 14:00 KST) */
     pdfCard26_9p: '2026-11-26T05:30:00.000Z',   /* 같은 카드를 9슬라이드로 교체(출처 슬라이드 반영) 배포(2026-11-26 14:30 KST) */
     genderScript26: '2026-11-26T08:25:00.000Z' /* 공부 > 젠더 카드에 9장 버전 최종 발표 대본을 넣음(2026-11-26 17:25 KST) */,
@@ -4351,6 +4355,27 @@
       engKindSynced = true;
     }
 
+    /* 2026-11-29 — 오늘 추가한 영어 칼럼(n20261129_en1)을 기본 데이터에서 'Eng'로 바로잡은 것과 같은 이유로,
+       기기 저장본(localStorage·Gist)에 이미 '기사'로 들어간 사본도 한 번만 'Eng'로 바꾼다.
+       이 카드만 건드리고, 은유 님이 직접 고쳐 갱신 시각이 패치 시각 이후인 카드는 그대로 둔다. */
+    if (saved && saved.items && saved.items.length && !(ui && ui.engKind20261129)) {
+      var ek29It = null, ek29i;
+      for (ek29i = 0; ek29i < state.items.length; ek29i++) {
+        if (String(state.items[ek29i].id) === 'n20261129_en1') { ek29It = state.items[ek29i]; break; }
+      }
+      if (ek29It) {
+        var ek29Cur = String(ek29It.kind == null ? '' : ek29It.kind);
+        if ((ek29Cur === '' || ek29Cur === '기사')
+            && String(ek29It.updatedAt || '') < MIG_STAMP.engKind29) {
+          ek29It.kind = 'Eng';
+          migTouch(ek29It, MIG_STAMP.engKind29);
+          delete ek29It._hay;
+          loadChanged = true;
+        }
+      }
+      engKind29Synced = true;
+    }
+
     /* 2026-11-26 — 기말 발표자료 카드(v20261126_2)의 '열기'를 PDF로 바꾸고 원본 PPTX는 옆 버튼으로 단다.
        아이폰 홈 화면 웹앱에서 .pptx 가 바로 열리지 않아 PDF 를 대표 링크로 삼는다.
        이미 이 기기에 PPTX 링크 사본을 저장한 경우에도 한 번만 맞추고, 그 뒤에 직접 고친 카드는 그대로 둔다. */
@@ -4666,7 +4691,7 @@
     /* 전체·메모는 필터 줄을 감추므로, 그 상태에선 서가 필터를 꺼 둔다(보이지 않는 필터 방지) */
     if (state.cat !== 'book') state.own = 'all';
 
-    if (backup2Synced || notebookCoversSynced || notebookSynced || bjSynced || forumSynced || posterSynced || booksShelfSynced || bookReworkSynced || libSubMemoSynced || ynaSynced || ynaSubSynced || gradAdmSynced || caseNotesSynced || hdMemoSynced || hdMemoSynced2 || mediaSplitSynced || ewhaSynced || briefMeetSynced || briefMeetMoveSynced || settopSynced || bp68SplitSynced || bookSync22 || pinInfoSynced || pinFixSynced || bookFix22bSynced || poemPubSynced || playGenreSynced || userBooks24Synced || engKindSynced || pdfCard26Synced || pdfCard26_9pSynced || genderScriptSynced || pdfCard26_10pSynced || genderScript28Synced || genderScript28bSynced || courseMemos27Synced) saveUIPrefs();   /* 동기화 완료 표시를 함께 저장 */
+    if (backup2Synced || notebookCoversSynced || notebookSynced || bjSynced || forumSynced || posterSynced || booksShelfSynced || bookReworkSynced || libSubMemoSynced || ynaSynced || ynaSubSynced || gradAdmSynced || caseNotesSynced || hdMemoSynced || hdMemoSynced2 || mediaSplitSynced || ewhaSynced || briefMeetSynced || briefMeetMoveSynced || settopSynced || bp68SplitSynced || bookSync22 || pinInfoSynced || pinFixSynced || bookFix22bSynced || poemPubSynced || playGenreSynced || userBooks24Synced || engKindSynced || engKind29Synced || pdfCard26Synced || pdfCard26_9pSynced || genderScriptSynced || pdfCard26_10pSynced || genderScript28Synced || genderScript28bSynced || courseMemos27Synced) saveUIPrefs();   /* 동기화 완료 표시를 함께 저장 */
   }
 
   var saveTimer = null;
@@ -4691,6 +4716,7 @@
       playGenre20261123: (playGenreSynced || prev.playGenre20261123) ? 1 : 0,
       userBooks20261124: (userBooks24Synced || prev.userBooks20261124) ? 1 : 0,
       engKind20261124: (engKindSynced || prev.engKind20261124) ? 1 : 0,
+      engKind20261129: (engKind29Synced || prev.engKind20261129) ? 1 : 0,
       pdfCard26_20261126: (pdfCard26Synced || prev.pdfCard26_20261126) ? 1 : 0,
       pdfCard26_9p_20261126: (pdfCard26_9pSynced || prev.pdfCard26_9p_20261126) ? 1 : 0,
       genderScript26_20261126: (genderScriptSynced || prev.genderScript26_20261126) ? 1 : 0,
