@@ -4,7 +4,7 @@
 아이폰 홈 화면의 Scriptable 위젯 'TAPO 읽기'(downloads/tapo_reading_widget.js)가
 읽어 가는 정적 JSON 이다. 위젯은 이 파일 하나로
     · 판례(kind: "판례") 100선 중 '읽기 전' 하나를 골라 '오늘의 판례'로,
-    · 가장 최근 영문 칼럼(kind: "Eng") 1편을 '오늘의 Eng 칼럼'으로,
+    · 가장 최근에 아카이브한 영문 칼럼(kind: "Eng") 1편을 '오늘의 Eng 칼럼'으로,
     · 가장 최근 기사(kind: "기사") 2~3건을 '주요 기사'로
 띄운다. GIST_ID·GIST_TOKEN 을 채우면 웹앱 Gist(tapo-archive-sync.json)의
 status·deleted 를 함께 읽어, 이미 '읽음'으로 바꾼 판례는 다시 뽑지 않는다.
@@ -116,7 +116,11 @@ def main() -> int:
     articles = [row(it) for it in news if it.get("kind") == KIND_ARTICLE]
     hot = [row(it) for it in load_hot()]   # 화제·속보 — 위젯에만
 
-    eng = sort_recent(eng)[:ENG_MAX]
+    # 2026-11-29 — Eng 는 발행일 최신순이 아니라 'SEED 에 새로 추가된 순서'로 고른다.
+    #   SEED 는 새 칼럼을 배열 끝에 append 하므로, 뒤에 있을수록 나중에 아카이브한 칼럼이다.
+    #   (발행일이 이틀 전인 칼럼을 오늘 추가하면 발행일 정렬에서는 위젯에 오르지 못했다.)
+    #   eng 는 위에서 SEED 차례대로 만들었으므로 뒤집으면 가장 최근 추가분이 eng[0] 이 된다.
+    eng = list(reversed(eng))[:ENG_MAX]
     # 2026-11-25 — SEED 기사 + hot_issues.json 을 합친다(같은 id 는 SEED 쪽 하나만).
     merged, seen = [], set()
     for a in articles + hot:

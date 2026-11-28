@@ -1,7 +1,7 @@
 {
   "v": 1,
   "date": "2026-11-29",
-  "updatedAt": "2026-11-29T05:27:55+09:00",
+  "updatedAt": "2026-11-29T08:06:35+09:00",
   "counts": {
     "cases": 100,
     "casesUnread": 100,
@@ -1012,6 +1012,16 @@
   ],
   "eng": [
     {
+      "id": "n20261129_en1",
+      "title": "Female Chief Justices as Feminist Jurisprudential Leaders",
+      "publisher": "IACL-AIDC Blog",
+      "date": "2026-11-12",
+      "sub": "영어 칼럼",
+      "summary": "여성 대법원장의 수가 늘어도 행정 부담과 정치적 방어 때문에 페미니스트 법리 기여가 자동으로 이어지지 않는 역설을 분석한 칼럼.",
+      "url": "https://blog-iacl-aidc.org/2026-posts/2026/11/12/female-chief-justices-as-feminist-jurisprudential-leaders",
+      "status": "읽기 전"
+    },
+    {
       "id": "n20261128_en1",
       "title": "With Eyes Wide Open — Free People, Not Fairy Tales",
       "publisher": "Verfassungsblog",
@@ -1029,16 +1039,6 @@
       "sub": "영어 칼럼 · 헌법·프라이버시",
       "summary": "[영어 독해용 · 2026.11.26 원문] 인도 DPDP법 §44(3)이 정보공개법(RTI)의 '더 큰 공익' 예외 단서를 삭제해 알권리(헌법 19(1)(a))와 프라이버시(21)의 형량 장치가 사라진 문제를 다룬 칼럼.",
       "url": "https://blog-iacl-aidc.org/2026-posts/2026/11/26/removing-the-scales-indias-data-protection-statute-and-the-vanishing-public-interest-override",
-      "status": "읽기 전"
-    },
-    {
-      "id": "n20261125_en1",
-      "title": "What the ICJ's Judgment Means for Rohingya Women",
-      "publisher": "Verfassungsblog",
-      "date": "2026-11-25",
-      "sub": "영어 칼럼 · 젠더·국제법",
-      "summary": "[영어 독해용 · 2026.11.23 원문] ICJ의 로힝야 집단학살 인정 판결(11/19)을 성폭력 생존자 관점에서 짚으며, 조직적 성폭력의 부정(denial)이 낳는 2차 피해와 배상 과제를 다룬 칼럼.",
-      "url": "https://verfassungsblog.de/gambia-v-myanmar-violence-women/",
       "status": "읽기 전"
     }
   ],
