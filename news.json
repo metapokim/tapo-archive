@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "date": "2026-11-29",
-  "updatedAt": "2026-11-29T08:06:35+09:00",
+  "date": "2026-11-30",
+  "updatedAt": "2026-11-30T05:28:36+09:00",
   "counts": {
     "cases": 100,
     "casesUnread": 100,
@@ -1012,6 +1012,16 @@
   ],
   "eng": [
     {
+      "id": "n20261130_en1",
+      "title": "Cornell and the \"Rodeo\" of Campus Sexual Violence",
+      "publisher": "Verfassungsblog",
+      "date": "2026-11-25",
+      "sub": "영어 칼럼 · 젠더법·평등권",
+      "summary": "미 교육부의 2020년 Title IX 규칙(성희롱 정의 축소) 복원 움직임을 비판하며, 10만여 건 공개 논평 분석(99% 반대)과 대학의 평판 보호 유인이 캠퍼스 성폭력 예방을 막는 구조를 지적.",
+      "url": "https://verfassungsblog.de/cornell-seven-title-ix/",
+      "status": "읽기 전"
+    },
+    {
       "id": "n20261129_en1",
       "title": "Female Chief Justices as Feminist Jurisprudential Leaders",
       "publisher": "IACL-AIDC Blog",
@@ -1030,19 +1040,39 @@
       "summary": "지젤 펠리코 사건을 계기로 성폭력 법·담론이 피해자 동의와 형법적 책임을 동화적 고정관념으로 왜곡해 온 문제를 비판한 칼럼.",
       "url": "https://verfassungsblog.de/with-eyes-wide-open/",
       "status": "읽기 전"
-    },
-    {
-      "id": "n20261127_en1",
-      "title": "Removing the Scales: India’s Data Protection Statute and the Vanishing Public Interest Override",
-      "publisher": "IACL-AIDC Blog",
-      "date": "2026-11-26",
-      "sub": "영어 칼럼 · 헌법·프라이버시",
-      "summary": "[영어 독해용 · 2026.11.26 원문] 인도 DPDP법 §44(3)이 정보공개법(RTI)의 '더 큰 공익' 예외 단서를 삭제해 알권리(헌법 19(1)(a))와 프라이버시(21)의 형량 장치가 사라진 문제를 다룬 칼럼.",
-      "url": "https://blog-iacl-aidc.org/2026-posts/2026/11/26/removing-the-scales-indias-data-protection-statute-and-the-vanishing-public-interest-override",
-      "status": "읽기 전"
     }
   ],
   "articles": [
+    {
+      "id": "h20261130_1",
+      "title": "증안펀드 가동 채비… '20조원' 규모로 부상",
+      "publisher": "서울신문",
+      "date": "2026-11-30",
+      "sub": "경제 · 증안펀드·증시 속보",
+      "summary": "5대 금융지주 약정액 최대 2조 검토로 10조7,600억→20조원대 가능. 11/29 기존 약정분 납입(캐피털콜) 결정, 오늘 금융위 주재 시장안정 긴급 점검회의.",
+      "url": "https://www.seoul.co.kr/news/economy/2026/11/30/20261130001005",
+      "status": "읽기 전"
+    },
+    {
+      "id": "n20261130_1",
+      "title": "국적취득 기다리는 아이들, 건강보험 길 열린다…與권칠승, 법안 발의",
+      "publisher": "머니투데이",
+      "date": "2026-11-29",
+      "sub": "가족·아동 · 출생등록 사각지대",
+      "summary": "국민의 자녀로 확인된 미성년자가 국적 취득 절차 중에도 건강보험에 들 수 있도록 국민건강보험법 제109조 특례 신설 법안 발의(11/27). 보호시설 아동 14명 중 8명이 영유아 건강검진 누락.",
+      "url": "https://www.mt.co.kr/politics/2026/11/29/2026112909412490268",
+      "status": "읽기 전"
+    },
+    {
+      "id": "n20261130_2",
+      "title": "한교총 이어 한국교회법 연구단체도 평등법 철회 촉구",
+      "publisher": "아시아투데이",
+      "date": "2026-11-29",
+      "sub": "평등법 · 평등권·기본권 조화",
+      "summary": "법학자·법조인 중심 한국교회법학회가 평등법(11/11 박주민안) 철회 성명. 차별범위·명확성, 인권위 시정명령·이행강제금(최대 3천만원)의 사법적 통제, 입증책임 배분 문제 제기.",
+      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261129010011205",
+      "status": "읽기 전"
+    },
     {
       "id": "n20261129_1",
       "title": "김용준 전 헌법재판소장 별세…“기본권·자유 확대 큰 발자취”",
@@ -1061,36 +1091,6 @@
       "sub": "평등법·입법",
       "summary": "22대 국회에 발의된 정춘생·손솔안(법사위 소위 상정)과 형사처벌을 과태료로 바꾼 박주민 평등법 등 3건의 입법 현황과 종교계 반발·향후 일정을 짚었다.",
       "url": "https://biz.chosun.com/policy/politics/assembly/2026/11/28/KKUBT6A3I5ELTHG7HCWAIX7JJQ/",
-      "status": "읽기 전"
-    },
-    {
-      "id": "h20261129_1",
-      "title": "11월 수출 96.8%↑ 전망…반도체 비중 49.7%",
-      "publisher": "데일리환경",
-      "date": "2026-11-28",
-      "sub": "경제 · 수출 속보",
-      "summary": "로이터 조사 기준 11월 수출이 전년 동월 대비 96.8% 증가할 것으로 전망되며 반도체가 절반(49.7%)을 차지했다(12/1 09:00 확정치 발표).",
-      "url": "https://www.dailyt.co.kr/newsView/dlt202611280012",
-      "status": "읽기 전"
-    },
-    {
-      "id": "n20261128_1",
-      "title": "인권위 \"청라하늘대교 통행료 감면서 외국인 주민 배제는 차별\"",
-      "publisher": "연합뉴스",
-      "date": "2026-11-27",
-      "sub": "평등권·인권위",
-      "summary": "청라하늘대교 통행료 감면을 주민등록법상 주소지 기준으로 제한해 등록외국인을 제외한 것은 합리적 이유 없는 국적 차별이라며 인권위가 시정을 권고했다.",
-      "url": "https://www.yna.co.kr/view/AKR20261127125000004",
-      "status": "읽기 전"
-    },
-    {
-      "id": "h20261128_1",
-      "title": "코스피 4.34% 급등 4,915.68·코스닥 8.13% 매수 사이드카…하루 만에 반등",
-      "publisher": "연합뉴스",
-      "date": "2026-11-27",
-      "sub": "경제 · 증시 속보",
-      "summary": "전날 급락 하루 만에 외국인과 기관 순매수에 힘입어 코스피 4.34%, 코스닥 8.13% 급등하며 코스닥 매수 사이드카가 발동됐다.",
-      "url": "https://www.yna.co.kr/view/AKR20261127078351008",
       "status": "읽기 전"
     }
   ]
