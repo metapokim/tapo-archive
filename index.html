@@ -11408,11 +11408,13 @@ var MUNHAK_NOT = ["8954670474"];
       if (e.button !== 0) return;
       var c = stDragCardOf(e.target);
       if (!c || !stDragSafe(e.target) || stDrag) return;
-      var downX = e.clientX, downY = e.clientY, waitTimer = null, armed = false;
+      /* 데스크톱은 브리핑 할 일·책꽂이와 같이 '조금 끌면' 바로 시작한다(톡 누르면 그대로 클릭) */
+      var downX = e.clientX, downY = e.clientY, started = false;
       function mv(ev){
-        if (!armed) {
-          if (Math.abs(ev.clientX - downX) > 8 || Math.abs(ev.clientY - downY) > 8) { cleanup(); return; }
-          return;
+        if (!started) {
+          if (Math.abs(ev.clientX - downX) < 5 && Math.abs(ev.clientY - downY) < 5) return;
+          started = true;
+          if (!stDragStart(c)) { cleanup(); return; }
         }
         if (!stDrag) return;
         if (ev.cancelable) ev.preventDefault();
@@ -11423,15 +11425,9 @@ var MUNHAK_NOT = ["8954670474"];
         stDragEnd();
       }
       function cleanup(){
-        if (waitTimer) { clearTimeout(waitTimer); waitTimer = null; }
         document.removeEventListener('mousemove', mv);
         document.removeEventListener('mouseup', up);
       }
-      waitTimer = setTimeout(function(){
-        waitTimer = null;
-        if (!stDragStart(c)) { cleanup(); return; }
-        armed = true;
-      }, LONG_PRESS);
       document.addEventListener('mousemove', mv);
       document.addEventListener('mouseup', up);
     });
