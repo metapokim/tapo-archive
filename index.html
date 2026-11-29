@@ -2439,6 +2439,7 @@
   var genderScript28bSynced = false;  /* '젠더발표' 이름의 카드에도 5분 최종 대본 1회 반영 */
   var genderScriptSynced = false;
   var courseMemos27Synced = false;   /* 강의 메모 12장·기말 공부 주제 2개 1회 반영 */
+  var studyConstRef29Synced = false;  /* '헌법학 · 주임법 제9조와 동성 동반자' 카드에 지원동기 Q&A·선행 연구 1회 보강 */
   /* 되살린 네 권은 다른 기기에 남은 옛 '지움' 기록이 다시 지우지 못하게 지킨다.
      은유 님이 이 기기에서 직접 지운 뒤(pinKeepOff)에는 평소대로 지운 대로 둔다. */
   var PIN_KEEP = { 'bn20261121_57': 1, 'bn20261121_58': 1, 'bn20261121_67': 1, 'bn20261121_68': 1 };
@@ -2703,7 +2704,8 @@
     pdfCard26_10p: '2026-11-28T02:50:00.000Z', /* 기말 발표자료를 10슬라이드(참고문헌 슬라이드)로 교체 배포(2026-11-28 11:50 KST) */
     genderScript28: '2026-11-28T02:52:00.000Z', /* 공부 > 젠더 메모를 5분 최종 대본·참고문헌으로 교체 배포(2026-11-28 11:52 KST) */
     genderScript28b: '2026-11-28T08:00:00.000Z', /* 기기에서 이름이 '젠더발표'인 공부 카드에도 5분 최종 대본·참고문헌을 넣어 배포(2026-11-28 17:00 KST) */
-    memoJaim29: '2026-11-29T07:20:00.000Z' /* 주임법 제9조 메모(m20261129_1)에 후속 질문 Q&A 2건을 덧붙임(2026-11-29 16:20 KST) */
+    memoJaim29: '2026-11-29T07:20:00.000Z', /* 주임법 제9조 메모(m20261129_1)에 후속 질문 Q&A 2건을 덧붙임(2026-11-29 16:20 KST) */
+    studyConstRef29: '2026-11-29T08:00:00.000Z' /* 공부 > 헌법학 카드(st20261129_1)에 지원동기 Q&A·선행 연구·찬반 구도 보강 배포(2026-11-29 17:00 KST) */
   };
   function migTouch(it, stamp){
     if (!it) return;
@@ -2790,7 +2792,15 @@
 
   /* 2026-11-29 은유 님 요청 — 주임법 제9조 '사실혼'·동성 동반자 보호 의문을 헌법학 대학원 연구 주제로
      구상한 공부 카드의 메모. 오늘 만든 메모 2건(m20261129_1·m20261129_2)을 이 주제에 연결한다. */
-  var HUNBEOB_MEMO29 = "■ 출발점 (문제의식)\n· 학부 가족법에서 주임법 제9조(사실혼 배우자의 임차권 승계)를 공부하며 생긴 의문: 대법원 2023두36800(건보 피부양자) 판결에서는 평등원칙을 근거로 동성 동반자의 자격을 인정했는데, 왜 주임법 제9조 같은 민사 주거권 보호 영역에서는 여전히 '남녀 결합'이라는 사실혼 문언에 막혀 보호받지 못하는가?\n\n■ 왜 사법(민법)의 의문을 '헌법학'으로 연구하는가 (지원동기 논리)\n1. 문언의 벽을 넘는 열쇠가 헌법에 있음: 민법·주임법만 보면 \"사실혼=남녀 결합\" 문언에서 멈춤. 결국 헌법 제11조(평등권)와 제36조 제1항(혼인·가족생활 보장)에 비추어 사법 규정을 헌법합치적으로 유추적용해야 하는지 묻는 헌법적 심사로 나아가야 함.\n2. 공법 vs 사법의 간극 자체가 정통 헌법학 쟁점: 건보(공법)는 되고 주임법(사법)은 안 되는 모순은 '국가의 기본권 보호의무와 평등원칙이 사인 간 민사 법률관계(임대인·상속인 등)에 어디까지 효력을 미치는가'(기본권의 대사인적 효력)라는 헌법학 핵심 쟁점과 직결됨.\n3. 해법 역시 헌법 해석과 입법론: 판례가 국회로 넘긴 생활동반자법·혼인 대체제도 역시 헌법 제36조 제1항이 보호하는 '가족'의 범위를 어떻게 재구성할 것인지에 관한 헌법·법제도 연구로 풀어야 할 과제.\n\n■ 향후 구체화 메모\n· 참고 교수진·문헌: 고려대 이준일(「헌법상 혼인의 개념」, 혼인 대체제도), 숙명여대 홍성수(차별금지법·법사회학), 이화여대 최희경(헌법과 젠더) 등 기존 대학원·논문 탭 자료와 연계해 연구계획서 뼈대 다듬기.";
+  /* 2026-11-29 은유 님 요청 — 주임법 제9조 '사실혼'·동성 동반자 보호 의문을 헌법학 대학원 연구 주제로
+     구상한 공부 카드의 메모. 오늘 만든 메모 2건(m20261129_1·m20261129_2)을 이 주제에 연결한다.
+     아래 세 토막을 이어 붙여 카드 본문(HUNBEOB_MEMO29)을 만든다 — 보강 글(HUNBEOB_ADD29)은 1회성
+     마이그레이션(studyConstRef29)이 이미 기기에 저장된 카드에도 같은 자리에 끼워 넣는다. */
+  var HUNBEOB_MEMO29_HEAD = "■ 출발점 (문제의식)\n· 학부 가족법에서 주임법 제9조(사실혼 배우자의 임차권 승계)를 공부하며 생긴 의문: 대법원 2023두36800(건보 피부양자) 판결에서는 평등원칙을 근거로 동성 동반자의 자격을 인정했는데, 왜 주임법 제9조 같은 민사 주거권 보호 영역에서는 여전히 '남녀 결합'이라는 사실혼 문언에 막혀 보호받지 못하는가?\n\n■ 왜 사법(민법)의 의문을 '헌법학'으로 연구하는가 (지원동기 논리)\n1. 문언의 벽을 넘는 열쇠가 헌법에 있음: 민법·주임법만 보면 \"사실혼=남녀 결합\" 문언에서 멈춤. 결국 헌법 제11조(평등권)와 제36조 제1항(혼인·가족생활 보장)에 비추어 사법 규정을 헌법합치적으로 유추적용해야 하는지 묻는 헌법적 심사로 나아가야 함.\n2. 공법 vs 사법의 간극 자체가 정통 헌법학 쟁점: 건보(공법)는 되고 주임법(사법)은 안 되는 모순은 '국가의 기본권 보호의무와 평등원칙이 사인 간 민사 법률관계(임대인·상속인 등)에 어디까지 효력을 미치는가'(기본권의 대사인적 효력)라는 헌법학 핵심 쟁점과 직결됨.\n3. 해법 역시 헌법 해석과 입법론: 판례가 국회로 넘긴 생활동반자법·혼인 대체제도 역시 헌법 제36조 제1항이 보호하는 '가족'의 범위를 어떻게 재구성할 것인지에 관한 헌법·법제도 연구로 풀어야 할 과제.";
+  var HUNBEOB_ADD29 = "■ Q. 사법 영역(주임법 제9조)에서 생긴 의문을 일반대학원 헌법학 지원동기·연구주제로 삼아도 되나?\n→ 된다. 일반대학원 법학과는 새 주제를 만들어 내는 곳이라기보다 기존 법리·판례의 모순과 틈을 파고드는 곳이다. 그래서 '공법(건보)에서는 보호되는데 사법(주임법·민법)에서는 막히는' 이 간극은 지원동기로도 연구문제로도 오히려 가장 좋은 출발점이 된다.\n· 그 세 갈래를 헌법학의 언어로 옮기면:\n 1) 문언의 한계 → 헌법: '사실혼=남녀의 결합'이라는 문언에서 멈추지 않고, 헌법 제11조(평등원칙)·제36조 제1항(혼인과 가족생활)에 비추어 사법 규정을 헌법합치적으로 해석·유추할 수 있는가.\n 2) 공법·사법의 간극 → 기본권의 대사인적 효력(간접적용설)·국가의 기본권보호의무(과소보호금지원칙): 임대인·상속인 같은 사인과의 민사관계에 기본권이 어디까지 작동하는지, 입법자가 그 보호를 어디까지 마련해야 하는지의 문제로 바뀐다.\n 3) 해법 → 헌법해석·입법론: 헌법합치적 유추, 입법의무(생활동반자법 등), 혼인 대체제도 설계는 모두 헌법 제36조 제1항이 보장하는 '가족'의 범위를 어떻게 재구성할 것인가의 문제다.\n\n■ 선행 연구·판례 — 찬반 구도\n[주임법 제9조·임차권 승계를 직접 다룬 문헌]\n· 윤진수(서울대 명예교수), 「동성(同性) 동거인의 주택임차권 승계」, 『민사법학』 제104호(2023.9.) — 주임법 제9조의 취지(주거권 보호)상 동성 동거인에게도 헌법합치적 유추(verfassungskonforme Analogie)로 승계를 인정해야 한다는 찬성론. 카르너·가이단 판결을 근거로 든다.\n  https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003005277\n· 해외 판례: 유럽인권재판소 Karner v. Austria(2003) — 이성 동거인에게만 임차권 승계를 인정한 오스트리아 관행은 협약 제8조와 결부된 제14조(차별금지) 위반. 영국 귀족원 Ghaidan v. Godin-Mendoza(2004) — 인권법 제3조에 따라 동성 파트너도 임차권을 승계하도록 1977년 임대차법을 해석.\n\n[대법원 2023두36800(건보 피부양자) 평석 — 반대 논거]\n· 석지윤·엄주희, 「동성 동반자의 민사법적 지위에 관한 소고」, 한국의료법학회지 — 동성 동반자를 사실혼 배우자와 같다고 본 판결의 결론은 타당하지 않다면서도, 보호의 필요성은 인정해 헌법·민법 개정이나 특별법 제정으로 실질 보호를 마련하자고 제안.\n  https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003289568\n· 신은주, 「국민건강보험법에서 피부양자인 배우자에 관한 고찰」, 한국의료법학회지 33(2)(2025), 269~294 — '배우자'는 이성 간 혼인을 전제하므로 유추적용은 안 된다. 국민연금·산재·고용보험 등 다른 사회보장법으로의 확대에도 신중해야 하고, 결국 전체 법질서 차원의 입법으로 풀 문제라는 반론.\n  https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003289567\n· 전상현, 「법원의 판결에 의한 위헌법률심사와 입법 — 동성동반자 피부양자 판결의 문제점」, 『저스티스』 제209호(2025), 97~132 — 헌재 위헌법률심판도 국회 입법도 없이 법원이 판결로 법률 개정과 같은 결과를 낸 것은 권력분립 위반이라는 비판. '사법적극주의' 반대 논거.\n\n[헌법 제36조 제1항 — 혼인 개념과 생활동반자 입법의무]\n· 이준일(고려대), 「헌법상 혼인의 개념 — 동성간 혼인의 헌법적 허용가능성」, 『공법연구』 37(3)(2009), 165~194 — 동성결합은 '자녀의 출산' 관점에서 헌법 제36조 제1항의 혼인에는 포함되기 어렵지만, 평등원칙(제11조)상 혼인 대체제도(동반자관계·시민결합)를 입법할 의무가 입법자에게 있다.\n  https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001324004\n· 김주환(홍익대), 「독자적 유형의 가족으로서 생활동반자관계」, 『홍익법학』 25(2)(2024), 47~81 — 동성혼은 '혼인'에 해당하지 않는다고 보면서도, 헌법 제36조 제1항의 '가족생활' 보호의무에서 생활동반자제도 창설 의무를 도출. 적용범위는 사실혼까지 확대되어야 한다는 주장.\n  https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003094358\n· 이재희(헌법재판연구원), 「헌법 제36조 제1항을 중심으로 한 혼인의 헌법적 보장에 대한 검토」, 『헌법학연구』 24(4)(2018), 69~108 — 혼인의 실질·기능이 이성 간 법률혼과 동등하고 배제의 명시적 근거가 없으면 헌법상 혼인 보호범위에 포함된다는 쪽(동성혼 포함론).\n  https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002428449\n\n■ 대립축 정리(연구계획서에 쓸 때)\n· 찬성 = '헌법합치적 해석'으로 지금 법 안에서 보호를 끌어내자(윤진수·이재희).\n· 반대 = '권력분립·입법자 우선', 사법부가 법을 만들면 안 된다(신은주·전상현·석지윤·엄주희).\n· 중간 = '혼인은 아니지만 보호의무는 있다', 그래서 생활동반자법 같은 입법이 필요하다(이준일·김주환).";
+  var HUNBEOB_MEMO29_TAIL = "■ 향후 구체화 메모\n· 참고 교수진·문헌: 고려대 이준일(「헌법상 혼인의 개념」, 혼인 대체제도), 숙명여대 홍성수(차별금지법·법사회학), 이화여대 최희경(헌법과 젠더) 등 기존 대학원·논문 탭 자료와 연계해 연구계획서 뼈대 다듬기.";
+  var HUNBEOB_ADD29_KEY = 'Q. 사법 영역(주임법 제9조)에서 생긴 의문';
+  var HUNBEOB_MEMO29 = HUNBEOB_MEMO29_HEAD + '\n\n' + HUNBEOB_ADD29 + '\n\n' + HUNBEOB_MEMO29_TAIL;
 
   var STUDY_SEED = [{
     id: 'st20261125_1',
@@ -2839,7 +2849,7 @@
       linkedIds: ['m20261129_1', 'm20261129_2'],
       memo: HUNBEOB_MEMO29,
       created: '2026-11-29T07:45:00.000Z',
-      updated: '2026-11-29T07:45:00.000Z'
+      updated: '2026-11-29T08:00:00.000Z'
     }];
 
   function studyNorm(o){
@@ -4712,6 +4722,53 @@
       courseMemos27Synced = true;
     }
 
+    /* 2026-11-29 — '공부 > 헌법학 · 주임법 제9조와 동성 동반자' 카드(st20261129_1)의 본문을 보강한다.
+       오늘 오후에 카드가 이미 배포되어 기기 저장본(localStorage·Gist)에 옛 본문이 남아 있으므로, 그 카드에도
+       지원동기 Q&A와 선행 연구·판례(찬반 구도)를 한 번 끼워 넣는다. 은유 님이 직접 적어 둔 글은 그대로 두고
+       '■ 향후 구체화 메모' 앞에 넣으며, 그 표제가 없는 카드에는 끝에 붙인다. 이미 들어 있으면 건드리지 않는다(멱등). */
+    if (!(ui && ui.studyConstRef29_20261129)) {
+      var scrDef = null, scrK;
+      for (scrK = 0; scrK < STUDY_SEED.length; scrK++) {
+        if (STUDY_SEED[scrK].id === 'st20261129_1') { scrDef = STUDY_SEED[scrK]; break; }
+      }
+      var scrIt = studyById('st20261129_1');
+      if (!scrIt && scrDef && state.deleted.indexOf('st20261129_1') < 0) {
+        scrIt = studyTwin(scrDef.title);
+        if (scrIt) {
+          if (studyAdopt(scrIt, scrDef)) loadChanged = true;
+        } else {
+          state.study.push(studyNorm(scrDef));
+          scrIt = studyById('st20261129_1');
+          loadChanged = true;
+        }
+      }
+      if (scrIt && String(scrIt.memo || '').indexOf(HUNBEOB_ADD29_KEY) < 0) {
+        var scrMemo = String(scrIt.memo || ''), scrAt = scrMemo.indexOf('■ 향후 구체화 메모');
+        if (scrAt >= 0) {
+          scrIt.memo = scrMemo.slice(0, scrAt).replace(/\s+$/, '')
+            + '\n\n' + HUNBEOB_ADD29 + '\n\n' + scrMemo.slice(scrAt);
+        } else {
+          var scrPre = scrMemo.replace(/\s+$/, '');
+          scrIt.memo = scrPre ? (scrPre + '\n\n' + HUNBEOB_ADD29) : HUNBEOB_ADD29;
+        }
+        /* 서식(memoHtml)이 걸려 있던 카드는 서식 부분을 살리고 보강 글만 문단으로 덧붙인다 */
+        var scrHtm = String(scrIt.memoHtml || '');
+        if (scrHtm && scrHtm.indexOf('사법 영역(주임법 제9조)') < 0) {
+          var scrEsc = function(t){
+            return String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+          };
+          var scrLines = HUNBEOB_ADD29.split('\n'), scrL, scrH = '';
+          for (scrL = 0; scrL < scrLines.length; scrL++) {
+            scrH += scrLines[scrL] ? ('<div>' + scrEsc(scrLines[scrL]) + '</div>') : '<div><br></div>';
+          }
+          scrIt.memoHtml = scrHtm + scrH;
+        }
+        if (String(scrIt.updated || '') < MIG_STAMP.studyConstRef29) scrIt.updated = MIG_STAMP.studyConstRef29;
+        loadChanged = true;
+      }
+      studyConstRef29Synced = true;
+    }
+
     if (ui) {
       /* 카테고리는 저장본에서 되살리지 않는다 — 새로고침·재접속·로고 클릭이면 늘 '전체' 보기로 */
       /* 2026-11-21 — 소장/대여·장르 필터는 저장본에서 되살리지 않는다. 탭(카테고리)처럼 새로고침하면 '전체'로.
@@ -4731,7 +4788,7 @@
     /* 전체·메모는 필터 줄을 감추므로, 그 상태에선 서가 필터를 꺼 둔다(보이지 않는 필터 방지) */
     if (state.cat !== 'book') state.own = 'all';
 
-    if (backup2Synced || notebookCoversSynced || notebookSynced || bjSynced || forumSynced || posterSynced || booksShelfSynced || bookReworkSynced || libSubMemoSynced || ynaSynced || ynaSubSynced || gradAdmSynced || caseNotesSynced || hdMemoSynced || hdMemoSynced2 || mediaSplitSynced || ewhaSynced || briefMeetSynced || briefMeetMoveSynced || settopSynced || bp68SplitSynced || bookSync22 || pinInfoSynced || pinFixSynced || bookFix22bSynced || poemPubSynced || playGenreSynced || userBooks24Synced || engKindSynced || engKind29Synced || pdfCard26Synced || pdfCard26_9pSynced || genderScriptSynced || pdfCard26_10pSynced || genderScript28Synced || genderScript28bSynced || courseMemos27Synced || jaimMemoSynced) saveUIPrefs();   /* 동기화 완료 표시를 함께 저장 */
+    if (backup2Synced || notebookCoversSynced || notebookSynced || bjSynced || forumSynced || posterSynced || booksShelfSynced || bookReworkSynced || libSubMemoSynced || ynaSynced || ynaSubSynced || gradAdmSynced || caseNotesSynced || hdMemoSynced || hdMemoSynced2 || mediaSplitSynced || ewhaSynced || briefMeetSynced || briefMeetMoveSynced || settopSynced || bp68SplitSynced || bookSync22 || pinInfoSynced || pinFixSynced || bookFix22bSynced || poemPubSynced || playGenreSynced || userBooks24Synced || engKindSynced || engKind29Synced || pdfCard26Synced || pdfCard26_9pSynced || genderScriptSynced || pdfCard26_10pSynced || genderScript28Synced || genderScript28bSynced || courseMemos27Synced || jaimMemoSynced || studyConstRef29Synced) saveUIPrefs();   /* 동기화 완료 표시를 함께 저장 */
   }
 
   var saveTimer = null;
@@ -4780,6 +4837,7 @@
       memoHduk20261119: (hdMemoSynced || prev.memoHduk20261119) ? 1 : 0,
       memoHduk20261120: (hdMemoSynced2 || prev.memoHduk20261120) ? 1 : 0,
       memoJaim20261129: (jaimMemoSynced || prev.memoJaim20261129) ? 1 : 0,
+      studyConstRef29_20261129: (studyConstRef29Synced || prev.studyConstRef29_20261129) ? 1 : 0,
       mediaTabSplit20261118: (mediaSplitSynced || prev.mediaTabSplit20261118) ? 1 : 0,
       forumEwha20261118: (ewhaSynced || prev.forumEwha20261118) ? 1 : 0,
       settopSplit20261121: (settopSynced || prev.settopSplit20261121) ? 1 : 0,
