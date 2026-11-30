@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "date": "2026-11-30",
-  "updatedAt": "2026-11-30T05:28:36+09:00",
+  "date": "2026-12-01",
+  "updatedAt": "2026-12-01T05:27:45+09:00",
   "counts": {
     "cases": 100,
     "casesUnread": 100,
@@ -1012,6 +1012,16 @@
   ],
   "eng": [
     {
+      "id": "n20261201_en1",
+      "title": "Rethinking Maintenance: Women's Economic Security after Turkey's Constitutional Court Ruling",
+      "publisher": "Oxford Human Rights Hub",
+      "date": "2026-11-27",
+      "sub": "영어 칼럼",
+      "summary": "튀르키예 헌재가 민법상 '무기한' 부양료 조항을 위헌 결정한 뒤, 이혼 후 부양료 기간 산정에서 무급돌봄과 경력단절의 경제적 불이익을 어떻게 반영할지 분석한 칼럼.",
+      "url": "https://ohrh.law.ox.ac.uk/rethinking-maintenance-womens-economic-security-after-turkeys-constitutional-court-ruling/",
+      "status": "읽기 전"
+    },
+    {
       "id": "n20261130_en1",
       "title": "Cornell and the \"Rodeo\" of Campus Sexual Violence",
       "publisher": "Verfassungsblog",
@@ -1030,19 +1040,39 @@
       "summary": "여성 대법원장의 수가 늘어도 행정 부담과 정치적 방어 때문에 페미니스트 법리 기여가 자동으로 이어지지 않는 역설을 분석한 칼럼.",
       "url": "https://blog-iacl-aidc.org/2026-posts/2026/11/12/female-chief-justices-as-feminist-jurisprudential-leaders",
       "status": "읽기 전"
-    },
-    {
-      "id": "n20261128_en1",
-      "title": "With Eyes Wide Open — Free People, Not Fairy Tales",
-      "publisher": "Verfassungsblog",
-      "date": "2026-11-27",
-      "sub": "영어 칼럼",
-      "summary": "지젤 펠리코 사건을 계기로 성폭력 법·담론이 피해자 동의와 형법적 책임을 동화적 고정관념으로 왜곡해 온 문제를 비판한 칼럼.",
-      "url": "https://verfassungsblog.de/with-eyes-wide-open/",
-      "status": "읽기 전"
     }
   ],
   "articles": [
+    {
+      "id": "n20261201_1",
+      "title": "출생신고서 '혼인 외 출생' 표기 67년 만에 사라진다",
+      "publisher": "연합뉴스",
+      "date": "2026-11-30",
+      "sub": "가족다양성 · 법제",
+      "summary": "12월부터 가족관계등록예규 개정으로 출생신고서에서 '혼인 중·혼인 외 출생자' 구분이 삭제되고 친생추정 기준 4항목으로 바뀐다. 단, 가족관계등록법상 구분 규정은 그대로여서 서식 중심의 개선이다.",
+      "url": "https://www.yna.co.kr/view/AKR20261130059300530",
+      "status": "읽기 전"
+    },
+    {
+      "id": "n20261201_2",
+      "title": "진보당 \"비혼동거 첫 공식화에도 동성커플 또 제외…가족다양성 정책 공염불\"",
+      "publisher": "한국사회복지저널",
+      "date": "2026-11-30",
+      "sub": "가족다양성 · 통계",
+      "summary": "2025 인구주택총조사 표본조사에서 비혼동거 17만4천 가구가 처음 공식화됐지만 동성커플이 통계에서 배제된 점을 비판하며, 미국·캐나다·대만처럼 공식 통계에 포함해야 한다고 지적했다.",
+      "url": "https://www.ksw-news.com/news/articleView.html?idxno=3069609",
+      "status": "읽기 전"
+    },
+    {
+      "id": "h20261201_1",
+      "title": "코스피 6.21% 급등 5,221.17…매수 사이드카 발동·'5천피' 탈환",
+      "publisher": "연합뉴스",
+      "date": "2026-11-30",
+      "sub": "경제 · 증시",
+      "summary": "외국인 2조8천억 순매수와 삼성전자·SK하이닉스 급등에 힘입어 코스피200 선물 매수 사이드카가 발동되며 5,221.17로 마감했다.",
+      "url": "https://www.yna.co.kr/view/AKR20261130033251008",
+      "status": "읽기 전"
+    },
     {
       "id": "h20261130_1",
       "title": "증안펀드 가동 채비… '20조원' 규모로 부상",
@@ -1061,36 +1091,6 @@
       "sub": "가족·아동 · 출생등록 사각지대",
       "summary": "국민의 자녀로 확인된 미성년자가 국적 취득 절차 중에도 건강보험에 들 수 있도록 국민건강보험법 제109조 특례 신설 법안 발의(11/27). 보호시설 아동 14명 중 8명이 영유아 건강검진 누락.",
       "url": "https://www.mt.co.kr/politics/2026/11/29/2026112909412490268",
-      "status": "읽기 전"
-    },
-    {
-      "id": "n20261130_2",
-      "title": "한교총 이어 한국교회법 연구단체도 평등법 철회 촉구",
-      "publisher": "아시아투데이",
-      "date": "2026-11-29",
-      "sub": "평등법 · 평등권·기본권 조화",
-      "summary": "법학자·법조인 중심 한국교회법학회가 평등법(11/11 박주민안) 철회 성명. 차별범위·명확성, 인권위 시정명령·이행강제금(최대 3천만원)의 사법적 통제, 입증책임 배분 문제 제기.",
-      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261129010011205",
-      "status": "읽기 전"
-    },
-    {
-      "id": "n20261129_1",
-      "title": "김용준 전 헌법재판소장 별세…“기본권·자유 확대 큰 발자취”",
-      "publisher": "법률신문",
-      "date": "2026-11-28",
-      "sub": "헌법·재판소",
-      "summary": "동성동본 금혼 헌법불합치(단순위헌 의견)·군 가산점 위헌·영화 사전심의 위헌 등 기본권과 가족제도 변화를 이끈 제2대 헌재소장 김용준 전 소장이 향년 87세로 별세했다.",
-      "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230258",
-      "status": "읽기 전"
-    },
-    {
-      "id": "n20261129_2",
-      "title": "차별금지법 대신 평등법 꺼낸 與…20년 만에 국회 문턱 넘나",
-      "publisher": "조선비즈",
-      "date": "2026-11-28",
-      "sub": "평등법·입법",
-      "summary": "22대 국회에 발의된 정춘생·손솔안(법사위 소위 상정)과 형사처벌을 과태료로 바꾼 박주민 평등법 등 3건의 입법 현황과 종교계 반발·향후 일정을 짚었다.",
-      "url": "https://biz.chosun.com/policy/politics/assembly/2026/11/28/KKUBT6A3I5ELTHG7HCWAIX7JJQ/",
       "status": "읽기 전"
     }
   ]
