@@ -3510,12 +3510,13 @@
     return true;
   }
   function studySectionHTML(withFold){
-    /* withFold — '전체' 보기에서 메모 섞션 아래에 같이 그릴 때만 접기 화살표를 단다 */
-    var folded = !!withFold && !!state.collapsed.study;
-    /* 2026-11-27 은유 님 요청 — '+ 새 주제'는 공부 탭에서만. '전체' 보기에서는 두지 않는다 */
-    var inAll = !!withFold;
     /* 2026-11-30 — 검색어가 있으면 공부 주제도 걸러 그린다(전체 보기의 공부 섹션에도 같이 적용) */
     var searching = isSearching();
+    /* withFold — '전체' 보기에서 메모 섞션 아래에 같이 그릴 때만 접기 화살표를 단다.
+       검색 중에는 다른 섹션처럼 검색용 접힘(searchFold)을 따르고, 접혀 있었어도 결과가 보이게 펼친다 */
+    var folded = !!withFold && (searching ? !!searchFold.study : !!state.collapsed.study);
+    /* 2026-11-27 은유 님 요청 — '+ 새 주제'는 공부 탭에서만. '전체' 보기에서는 두지 않는다 */
+    var inAll = !!withFold;
     var all = studyOrdered();
     var list = searching ? all.filter(function(t){ return studyMatch(t, state.q); }) : all;
     /* '전체' 보기에서는 맞는 주제가 없으면 다른 섹션처럼 이 섹션을 그리지 않는다 */
