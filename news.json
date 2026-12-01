@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "date": "2026-12-01",
-  "updatedAt": "2026-12-01T05:27:45+09:00",
+  "date": "2026-12-02",
+  "updatedAt": "2026-12-02T05:28:46+09:00",
   "counts": {
     "cases": 100,
     "casesUnread": 100,
@@ -1012,6 +1012,16 @@
   ],
   "eng": [
     {
+      "id": "n20261202_en1",
+      "title": "From Buzzword to Legal Category: Addictive Design in the EU KIDS Act and Digital Fairness Act",
+      "publisher": "Verfassungsblog",
+      "date": "2026-12-01",
+      "sub": "영어 칼럼",
+      "summary": "EU KIDS Act와 Digital Fairness Act에서 '중독적 설계'가 입법상 규범 범주로 처음 등장하면서 제기되는 법적 명확성과 위임입법 쟁점을 짚은 칼럼.",
+      "url": "https://verfassungsblog.de/addictive-design/",
+      "status": "읽기 전"
+    },
+    {
       "id": "n20261201_en1",
       "title": "Rethinking Maintenance: Women's Economic Security after Turkey's Constitutional Court Ruling",
       "publisher": "Oxford Human Rights Hub",
@@ -1030,19 +1040,39 @@
       "summary": "미 교육부의 2020년 Title IX 규칙(성희롱 정의 축소) 복원 움직임을 비판하며, 10만여 건 공개 논평 분석(99% 반대)과 대학의 평판 보호 유인이 캠퍼스 성폭력 예방을 막는 구조를 지적.",
       "url": "https://verfassungsblog.de/cornell-seven-title-ix/",
       "status": "읽기 전"
-    },
-    {
-      "id": "n20261129_en1",
-      "title": "Female Chief Justices as Feminist Jurisprudential Leaders",
-      "publisher": "IACL-AIDC Blog",
-      "date": "2026-11-12",
-      "sub": "영어 칼럼",
-      "summary": "여성 대법원장의 수가 늘어도 행정 부담과 정치적 방어 때문에 페미니스트 법리 기여가 자동으로 이어지지 않는 역설을 분석한 칼럼.",
-      "url": "https://blog-iacl-aidc.org/2026-posts/2026/11/12/female-chief-justices-as-feminist-jurisprudential-leaders",
-      "status": "읽기 전"
     }
   ],
   "articles": [
+    {
+      "id": "n20261202_1",
+      "title": "인권위, \"국회는 평등법 실질 논의에 나서라\" 성명",
+      "publisher": "연합뉴스",
+      "date": "2026-12-01",
+      "sub": "차별금지법 · 평등권",
+      "summary": "22대 국회에 발의된 평등법·차별금지법안 3건에 대해 조속한 논의를 기대하면서도 표현·종교 자유와의 조화 우려로 사회적 합의 미도달을 명시.",
+      "url": "https://www.yna.co.kr/view/AKR20261201097000004",
+      "status": "읽기 전"
+    },
+    {
+      "id": "n20261202_2",
+      "title": "차별금지법제정연대 \"법사위는 즉시 평등법 심사에 돌입하라\"",
+      "publisher": "미디어스",
+      "date": "2026-12-01",
+      "sub": "차별금지법 · 평등권",
+      "summary": "인권위 성명에 대해 법사위 즉각 심사를 촉구하면서도, 성명이 '사회적 합의' 미도달을 언급한 대목을 비판하며 안창호 위원장 사퇴를 요구.",
+      "url": "https://www.mediaus.co.kr/news/articleView.html?idxno=319278",
+      "status": "읽기 전"
+    },
+    {
+      "id": "h20261202_1",
+      "title": "한덕수 전 국무총리 1심 징역 3년 — \"탄핵 막으려 헌법재판관 미임명\"",
+      "publisher": "SBS",
+      "date": "2026-12-01",
+      "sub": "정치 · 법원 판결",
+      "summary": "서울중앙지법 형사합의33부, 2024년 국회 선출 헌법재판관 3명 임명 보류 및 윤 전 대통령 파면 후 2명 지명에 대해 직권남용 일부 유죄 선고.",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008871064",
+      "status": "읽기 전"
+    },
     {
       "id": "n20261201_1",
       "title": "출생신고서 '혼인 외 출생' 표기 67년 만에 사라진다",
@@ -1061,36 +1091,6 @@
       "sub": "가족다양성 · 통계",
       "summary": "2025 인구주택총조사 표본조사에서 비혼동거 17만4천 가구가 처음 공식화됐지만 동성커플이 통계에서 배제된 점을 비판하며, 미국·캐나다·대만처럼 공식 통계에 포함해야 한다고 지적했다.",
       "url": "https://www.ksw-news.com/news/articleView.html?idxno=3069609",
-      "status": "읽기 전"
-    },
-    {
-      "id": "h20261201_1",
-      "title": "코스피 6.21% 급등 5,221.17…매수 사이드카 발동·'5천피' 탈환",
-      "publisher": "연합뉴스",
-      "date": "2026-11-30",
-      "sub": "경제 · 증시",
-      "summary": "외국인 2조8천억 순매수와 삼성전자·SK하이닉스 급등에 힘입어 코스피200 선물 매수 사이드카가 발동되며 5,221.17로 마감했다.",
-      "url": "https://www.yna.co.kr/view/AKR20261130033251008",
-      "status": "읽기 전"
-    },
-    {
-      "id": "h20261130_1",
-      "title": "증안펀드 가동 채비… '20조원' 규모로 부상",
-      "publisher": "서울신문",
-      "date": "2026-11-30",
-      "sub": "경제 · 증안펀드·증시 속보",
-      "summary": "5대 금융지주 약정액 최대 2조 검토로 10조7,600억→20조원대 가능. 11/29 기존 약정분 납입(캐피털콜) 결정, 오늘 금융위 주재 시장안정 긴급 점검회의.",
-      "url": "https://www.seoul.co.kr/news/economy/2026/11/30/20261130001005",
-      "status": "읽기 전"
-    },
-    {
-      "id": "n20261130_1",
-      "title": "국적취득 기다리는 아이들, 건강보험 길 열린다…與권칠승, 법안 발의",
-      "publisher": "머니투데이",
-      "date": "2026-11-29",
-      "sub": "가족·아동 · 출생등록 사각지대",
-      "summary": "국민의 자녀로 확인된 미성년자가 국적 취득 절차 중에도 건강보험에 들 수 있도록 국민건강보험법 제109조 특례 신설 법안 발의(11/27). 보호시설 아동 14명 중 8명이 영유아 건강검진 누락.",
-      "url": "https://www.mt.co.kr/politics/2026/11/29/2026112909412490268",
       "status": "읽기 전"
     }
   ]
