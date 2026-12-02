@@ -461,8 +461,6 @@
   .up-add:hover{background:var(--lemon);border-color:var(--lemon-2);color:#18181B}
   .up-add:focus-visible{outline:2px solid var(--lemon-2);outline-offset:2px}
   .up-meet{flex:0 0 auto;font-size:10px;font-weight:800;color:var(--green-2);background:var(--green-w);border-radius:999px;padding:2px 6px;letter-spacing:.01em}
-  .up-x{flex:0 0 auto;width:20px;height:20px;border:0;background:transparent;color:#A1A1AA;font-family:var(--sans);font-size:12px;line-height:1;border-radius:6px;cursor:pointer;padding:0}
-  .up-x:hover{background:#F4F4F5;color:#71717A}
   /* 목록은 카드 높이를 고정하고 안에서만 스크롤 — 모닝 브리핑 카드와 높이를 --hero-h 로 똑같이 맞춘다 */
   .up-list{
     list-style:none;margin:0;padding:0 2px 0 0;min-width:0;
@@ -482,7 +480,7 @@
     -webkit-mask-image:linear-gradient(to bottom,#000 calc(100% - 12px),rgba(0,0,0,0));
     mask-image:linear-gradient(to bottom,#000 calc(100% - 12px),rgba(0,0,0,0));
   }
-  .up-item{display:flex;align-items:center;gap:10px;padding:11px 0;border-top:1px solid #F4F4F5;font-size:13px;min-width:0;overflow:hidden}
+  .up-item{position:relative;display:flex;align-items:center;gap:10px;padding:11px 0;border-top:1px solid #F4F4F5;font-size:13px;min-width:0;overflow:hidden}
   .up-item:first-child{border-top:0}
   .up-date{flex:0 0 auto;font-size:11px;color:#A1A1AA;font-variant-numeric:tabular-nums;letter-spacing:.02em;line-height:1.25}
   .up-date b{display:block;font-size:13.5px;font-weight:800;color:var(--ink);letter-spacing:-.01em}
@@ -506,11 +504,22 @@
   .up-item--when .up-dday{margin-top:1px}
   /* 줄을 누르면 그 카드로 이동 — 누를 수 있는 줄 표시 */
   .up-item--go{cursor:pointer;border-radius:12px;transition:background .15s}
-  .up-item--go:hover{background:#FAFAFB}
-  .up-item--go:active{background:#F4F4F5}
+  .up-item--go:hover > .up-face{background:#FAFAFB}
+  .up-item--go:active > .up-face{background:#F4F4F5}
   .up-item--cal-only{cursor:pointer;border-radius:12px;transition:background .15s}
-  .up-item--cal-only:active{background:#FAFAFB}
+  .up-item--cal-only:active > .up-face{background:#FAFAFB}
   .up-item:focus-visible{outline:2px solid var(--lemon-2);outline-offset:-2px}
+  /* 2026-12-02 은유 님 요청 — 모든 줄을 오른쪽에서 왼쪽으로 밀면 오른쪽에 빨간 '삭제'가 나온다.
+     줄(.up-item)은 제자리에 두고 안쪽 .up-face 만 옆으로 밀어, 줄 높이·글자 크기·여백은
+     예전과 똑같이 둔다(fitUpList 의 5줄 맞춤도 그대로). */
+  .up-face{position:relative;z-index:1;display:flex;align-items:center;gap:10px;width:100%;min-width:0;background:var(--card);border-radius:10px;transition:transform .18s cubic-bezier(.2,.7,.3,1)}
+  .up-item.is-drag .up-face{transition:none}
+  .up-item--cal > .up-face,.up-item--when > .up-face{align-items:flex-start}
+  .up-item.is-drag,.up-item.is-drag .up-face{-webkit-user-select:none;user-select:none}
+  .up-del{position:absolute;top:0;right:0;bottom:0;width:76px;border:0;border-radius:10px;background:#FF3B30;color:#fff;font-family:var(--sans);font-size:13px;font-weight:700;letter-spacing:-.01em;padding:0;display:flex;align-items:center;justify-content:center;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .12s}
+  .up-del:hover{background:#E5342B}
+  .up-del:focus-visible{outline:2px solid #fff;outline-offset:-3px}
+  .up-item.is-open .up-del,.up-item.is-drag .up-del{opacity:1;pointer-events:auto}
 
   /* ───────────── filters ───────────── */
   .filters{max-width:1240px;width:100%;margin:0 auto;padding:0 0 16px;display:flex;flex-direction:column;gap:7px}
@@ -2551,6 +2560,9 @@
     /* 2026-11-25 — '다가오는 일정'의 + 로 직접 추가한 일정. 코드에 박힌 CALENDAR_EVENTS 와
        따로 두고 화면에서는 둘을 합쳐 보여 준다(지운 일정은 state.deleted 에 id 로 남는다). */
     calev: [],
+    /* 2026-12-02 — '다가오는 일정' 줄을 오른쪽→왼쪽 스와이프로 지웠을 때 남기는 숨김 키 목록.
+       아카이브 카드·달력 일정 자체는 지우지 않고 이 목록으로 줄만 감춘다. */
+    hiddenUpcoming: [],
     /* 아침 브리핑에서 체크한 항목 — '날짜|문구' 키에 시각(ms)을 값으로 둔다.
        양수 = 완료, 음수 = 되돌림(기기 간 병합은 절댓값이 큰 쪽을 남긴다) */
     brief: {},
@@ -3741,6 +3753,15 @@
       for (j = 0; j < saved.calev.length; j++) {
         var ce0 = calevNorm(saved.calev[j]);
         if (ce0 && !calevById(ce0.id) && state.deleted.indexOf(ce0.id) < 0) state.calev.push(ce0);
+      }
+    }
+
+    /* 2026-12-02 — 스와이프로 '다가오는 일정'에서 숨긴 줄의 키 목록. 저장본(Gist·이 기기)에서 그대로 되살린다. */
+    state.hiddenUpcoming = [];
+    if (saved && Array.isArray(saved.hiddenUpcoming)) {
+      for (j = 0; j < saved.hiddenUpcoming.length; j++) {
+        var hu0 = saved.hiddenUpcoming[j];
+        if (typeof hu0 === 'string' && hu0 && state.hiddenUpcoming.indexOf(hu0) < 0) state.hiddenUpcoming.push(hu0);
       }
     }
 
@@ -5182,7 +5203,8 @@
       study: state.study,                  /* 2026-11-25 — 공부 탭 주제 카드(공부 메모 포함) */
       studyOrder: state.studyOrder,        /* 2026-11-29 — 공부 카드 길게 눌러 옮긴 순서 */
       studyOrderAt: state.studyOrderAt,
-      calev: state.calev                   /* 2026-11-25 — '다가오는 일정'에 직접 추가한 일정 */
+      calev: state.calev,                  /* 2026-11-25 — '다가오는 일정'에 직접 추가한 일정 */
+      hiddenUpcoming: state.hiddenUpcoming /* 2026-12-02 — 스와이프로 숨긴 '다가오는 일정' 키 */
     };
     var ok = writeStore(STORE, JSON.stringify(payload));
     if (ok) stampSaved();
@@ -6397,9 +6419,10 @@
       it = state.items[k];
       if (totals[it.cat] == null) totals[it.cat] = 0;
       totals[it.cat]++;
-      if (upcomingDD(it) !== null && !upcomingSkipStatus(it)) upcoming++;
     }
-    upcoming += calendarUpcoming().length;
+    /* 2026-12-02 — '다가오는 일정' 건수는 화면의 목록과 같은 원본(upcomingRows)으로 센다.
+       스와이프로 숨긴 줄도 함께 빠진다. */
+    upcoming = upcomingRows().length;
     var html = '';
     html += '<div class="stat stat--key"><b>' + upcoming + '</b><span>다가오는 일정</span></div>';
     html += '<div class="stat"><b>' + totals.forum + '</b><span>학회·포럼</span></div>';
@@ -6451,6 +6474,16 @@
     for (var k = 0; k < state.calev.length; k++) { if (state.calev[k].id === id) return state.calev[k]; }
     return null;
   }
+  /* 2026-12-02 은유 님 요청 — '다가오는 일정' 줄을 스와이프로 지우면 그 줄만 숨긴다.
+     아카이브 카드(SEED)나 코드에 박힌 달력 일정 자체는 지우지 않고, 줄을 가리키는 키만
+     state.hiddenUpcoming 에 남긴다. 키는 'i:<카드 id>' · 'c:<날짜>|<제목>|<시각>'. */
+  function hiddenUpcomingKey(key){
+    if (!key) return false;
+    for (var k = 0; k < state.hiddenUpcoming.length; k++) {
+      if (state.hiddenUpcoming[k] === key) return true;
+    }
+    return false;
+  }
   function calendarUpcoming(){
     var out = [], k, ev, d;
     for (k = 0; k < CALENDAR_EVENTS.length; k++) {
@@ -6459,7 +6492,8 @@
       if (d === null || d < 0 || d > 60) continue;
       if (hiddenInUpcoming(ev.title)) continue;      /* 덕소2는 브리핑 상단에만 */
       if (inArchive(ev)) continue;
-      out.push({ date: ev.date, title: ev.title, time: ev.time || '', place: ev.place || '', d: d, cal: true });
+      out.push({ key: 'c:' + ev.date + '|' + ev.title + '|' + (ev.time || ''),
+        date: ev.date, title: ev.title, time: ev.time || '', place: ev.place || '', d: d, cal: true });
     }
     /* 2026-11-25 은유 님 요청 — + 로 직접 추가한 일정도 같은 '달력 일정' 줄로 보여 준다.
        지운 일정은 state.deleted 에 id 가 남아 있어 다시 뜨지 않는다. */
@@ -6468,7 +6502,7 @@
       if (!ev || state.deleted.indexOf(ev.id) >= 0) continue;
       d = dayDiff(ev.date);
       if (d === null || d < 0 || d > 60) continue;
-      out.push({ date: ev.date, title: ev.title, time: ev.time || '', place: ev.place || '', d: d,
+      out.push({ key: 'ev:' + ev.id, date: ev.date, title: ev.title, time: ev.time || '', place: ev.place || '', d: d,
         cal: true, evId: ev.id, meet: !!ev.meet });
     }
     return out;
@@ -6481,9 +6515,11 @@
       if (upcomingSkipStatus(it)) continue;           /* 2026-11-22 — 관심 학회·포럼은 다가오는 일정에서 뺌 */
       d = upcomingDD(it);
       if (d === null) continue;
-      rows.push({ date: it.date, title: it.title, time: it.time || '', place: it.place || '', d: d, item: it });
+      rows.push({ key: 'i:' + it.id, date: it.date, title: it.title, time: it.time || '', place: it.place || '', d: d, item: it });
     }
     rows = rows.concat(calendarUpcoming());
+    /* 2026-12-02 — 스와이프로 숨긴 줄은 '다가오는 일정'·브리핑 당일 줄·건수에서 모두 빠진다 */
+    rows = rows.filter(function(r){ return !hiddenUpcomingKey(r.key); });
     rows.sort(function(a, b){
       if (a.date !== b.date) return a.date < b.date ? -1 : 1;
       /* 2026-11-22 은유 님 요청 — 같은 날이면 빠른 시각이 먼저, 시각 없는 일정은 뒤로.
@@ -6509,21 +6545,25 @@
       var dd = r.d === 0 ? '오늘' : 'D-' + r.d;
       var dateCell = '<span class="up-date"><b>' + shortMD(r.date) + '</b>' + WEEK[(toDate(r.date) || new Date()).getDay()] + '</span>';
       var dday = '<span class="up-dday' + (r.d === 0 ? ' is-today' : '') + '">' + dd + '</span>';
+      /* 2026-12-02 은유 님 요청 — 줄 끝의 × 를 없애고, 왼쪽으로 밀면 나오는 '삭제' 단추로 바꿨다.
+         모든 줄에 같은 단추를 달고, 직접 추가한 일정은 data-key 'ev:<id>' 로 state.calev 에서,
+         아카이브 카드·코드에 박힌 달력 일정은 숨김 키로 state.hiddenUpcoming 에서 지운다. */
+      var del = '<button class="up-del" type="button" data-act="up-del" data-key="' + esc(r.key || '') + '" data-t="' + esc(r.title) + '" aria-label="' + esc(r.title) + ' 다가오는 일정에서 지우기">삭제</button>';
       if (r.cal) {
         var when = [];
         if (r.time) when.push(esc(r.time));
         if (r.place) when.push(esc(r.place));
-        /* 2026-11-25 — 직접 추가한 일정은 줄을 누르면 고치기, 끝의 × 로 지우기(되돌리기 가능). */
+        /* 2026-11-25 — 직접 추가한 일정은 줄을 누르면 고치기(지우기는 스와이프). */
         return '<li class="up-item up-item--cal up-item--cal-only" role="button" tabindex="0" data-cal="1"'
           + (r.evId ? ' data-ev="' + esc(r.evId) + '"' : '')
-          + ' aria-label="' + esc(r.title) + (r.evId ? ' — 직접 추가한 일정 · 눌러서 고치기' : ' — 네이버 캘린더 전용 일정') + '">' + dateCell
+          + ' aria-label="' + esc(r.title) + (r.evId ? ' — 직접 추가한 일정 · 눌러서 고치기' : ' — 네이버 캘린더 전용 일정') + '">'
+          + '<span class="up-face">' + dateCell
           + '<span class="up-body"><span class="up-cal-title">' + esc(r.title) + '</span>'
           + '<span class="up-cal-meta">'
           + (r.meet ? '<span class="up-meet">회의</span>' : '')
           + (when.length ? '<span class="up-cal-when">' + when.join(' · ') + '</span>' : '')
           + '</span></span>' + dday
-          + (r.evId ? '<button class="up-x" type="button" data-act="calev-del" data-ev="' + esc(r.evId) + '" aria-label="' + esc(r.title) + ' 일정 지우기" title="이 일정 지우기">&#10005;</button>' : '')
-          + '</li>';
+          + '</span>' + del + '</li>';
       }
       var it = r.item, deadTxt = '';
       if (it.deadline && !applied(it)) {
@@ -6541,9 +6581,10 @@
       } else if (it.place) {
         meta = '<span class="up-place">' + esc(it.place) + '</span>';
       }
-      return '<li class="up-item up-item--go' + (it.time ? ' up-item--when' : '') + '" role="button" tabindex="0" data-id="' + esc(it.id) + '" aria-label="' + esc(it.title) + ' 카드로 이동">' + dateCell
+      return '<li class="up-item up-item--go' + (it.time ? ' up-item--when' : '') + '" role="button" tabindex="0" data-id="' + esc(it.id) + '" aria-label="' + esc(it.title) + ' 카드로 이동">'
+        + '<span class="up-face">' + dateCell
         + '<span class="up-body">' + esc(it.title) + meta + '</span>'
-        + deadTxt + dday + '</li>';
+        + deadTxt + dday + '</span>' + del + '</li>';
     }).join('');
   }
 
@@ -8027,13 +8068,98 @@ var MUNHAK_NOT = ["8954670474"];
   });
 
   var upListEl = document.getElementById('upList');
+
+  /* 2026-12-02 은유 님 요청 — '다가오는 일정'의 모든 줄을 오른쪽에서 왼쪽으로 밀면
+     오른쪽에 빨간 '삭제'가 나온다(iOS 스타일). 줄 자체는 제자리에 두고 안쪽 .up-face 만
+     옮기므로 줄 높이·여백·fitUpList 의 5줄 맞춤은 그대로다.
+     · |dx| > |dy| 일 때만 가로 스와이프로 보고, 세로로 움직이면(.up-list 스크롤) 건드리지 않는다.
+     · 스와이프 없이 톡 누르면 예전 그대로 — 카드로 이동 / 직접 추가한 일정은 고치기.
+     · 한 줄이 열려 있을 때 다른 줄을 밀거나 리스트 밖을 누르면 먼저 열린 줄을 닫는다. */
+  var UP_DEL_W = 76, upOpenLi = null, upDrag = null, upClickGuard = 0, upClickGuardLi = null;
+  function upFaceOf(li){ return li ? li.querySelector('.up-face') : null; }
+  function upSlide(li, x){
+    var f = upFaceOf(li);
+    if (f) f.style.transform = x ? 'translateX(' + x + 'px)' : '';
+  }
+  function upSetOpen(li, open){
+    if (!li) return;
+    li.classList.toggle('is-open', !!open);
+    upSlide(li, open ? -UP_DEL_W : 0);
+    if (open) upOpenLi = li;
+    else if (upOpenLi === li) upOpenLi = null;
+  }
+  function upCloseOpen(keep){
+    if (upOpenLi && upOpenLi !== keep) upSetOpen(upOpenLi, false);
+  }
+  function upRowOf(t){
+    var li = t && t.closest ? t.closest('.up-item') : null;
+    return (li && upListEl && upListEl.contains(li)) ? li : null;
+  }
+  function upDragStart(x, y, target){
+    var li = upRowOf(target);
+    if (!li) return null;
+    if (target.closest && target.closest('.up-del')) return null;   /* 열린 삭제 단추는 그대로 누르게 */
+    var wasOpen = li.classList.contains('is-open');
+    upCloseOpen(li);
+    return { li: li, x0: x, y0: y, base: wasOpen ? -UP_DEL_W : 0, x: wasOpen ? -UP_DEL_W : 0,
+      horiz: false, vert: false, kind: '' };
+  }
+  function upDragMove(st, x, y, ev){
+    var dx = x - st.x0, dy = y - st.y0;
+    if (!st.horiz && !st.vert) {
+      if (Math.abs(dx) < 6 && Math.abs(dy) < 6) return;
+      if (Math.abs(dx) > Math.abs(dy)) { st.horiz = true; st.li.classList.add('is-drag'); }
+      else { st.vert = true; return; }                  /* 세로 스크롤 — 손대지 않는다 */
+    }
+    if (!st.horiz) return;
+    if (ev && ev.cancelable) ev.preventDefault();
+    var t = st.base + dx;
+    if (t > 0) t = 0;                                  /* 오른쪽으로는 밀리지 않는다 */
+    if (t < -UP_DEL_W) t = -UP_DEL_W;
+    st.x = t;
+    upSlide(st.li, t);
+  }
+  function upDragEnd(st){
+    st.li.classList.remove('is-drag');
+    if (!st.horiz) return;                             /* 톡 누르기·세로 스크롤은 그대로 */
+    upSetOpen(st.li, st.x <= -UP_DEL_W / 2);
+    upClickGuard = Date.now() + 400;                   /* 스와이프 끝에 따라오는 클릭은 무시 */
+    upClickGuardLi = st.li;
+  }
+
+  /* 스와이프로 지운 줄 — 직접 추가한 일정은 state.calev 에서 빼고(removeCalev·되돌리기),
+     아카이브 카드·코드에 박힌 달력 일정은 카드 자체는 두고 state.hiddenUpcoming 에 키만 남긴다. */
+  function upDeleteRow(del){
+    var key = del.getAttribute('data-key') || '';
+    if (!key) return;
+    if (key.indexOf('ev:') === 0) { upSetOpen(upRowOf(del), false); removeCalev(key.slice(3)); return; }
+    if (state.hiddenUpcoming.indexOf(key) < 0) state.hiddenUpcoming.push(key);
+    persist();
+    render();
+    var title = del.getAttribute('data-t') || '';
+    var gone = title.length > 18 ? title.slice(0, 18) + '…' : title;
+    toast('‘' + gone + '’ 다가오는 일정에서 숨김', '되돌리기', function(){
+      var i = state.hiddenUpcoming.indexOf(key);
+      if (i >= 0) state.hiddenUpcoming.splice(i, 1);
+      persist();
+      render();
+    });
+  }
+
   if (upListEl) {
     upListEl.addEventListener('click', function(e){
       var li = e.target.closest ? e.target.closest('.up-item') : null;
       if (!li) return;
-      /* 직접 추가한 일정의 × — 줄 클릭(고치기)보다 먼저 받는다 */
-      var del = e.target.closest ? e.target.closest('[data-act="calev-del"]') : null;
-      if (del) { removeCalev(del.getAttribute('data-ev')); return; }
+      /* 스와이프로 열린 '삭제' 단추 */
+      var del = e.target.closest ? e.target.closest('[data-act="up-del"]') : null;
+      if (del) { upDeleteRow(del); return; }
+      /* 방금 스와이프한 줄에 따라온 클릭은 삼킨다(카드로 이동·고치기가 바로 튀지 않게) */
+      if (upClickGuard && Date.now() < upClickGuard && li === upClickGuardLi) {
+        e.preventDefault(); e.stopPropagation(); return;
+      }
+      /* 열려 있던 줄을 그냥 누르면 닫기만 한다 */
+      if (li.classList.contains('is-open')) { upSetOpen(li, false); return; }
+      upCloseOpen(li);
       var id = li.getAttribute('data-id');
       if (id) { goToCard(id); return; }
       var evId = li.getAttribute('data-ev');
@@ -8047,7 +8173,60 @@ var MUNHAK_NOT = ["8954670474"];
       e.preventDefault();
       li.click();
     });
+    /* 삭제 단추에 키보드로 닿으면 그 줄을 열어 보이게 한다 */
+    upListEl.addEventListener('focusin', function(e){
+      var del = e.target && e.target.closest ? e.target.closest('.up-del') : null;
+      if (!del) return;
+      var li = upRowOf(del);
+      if (li) { upCloseOpen(li); upSetOpen(li, true); }
+    });
+    /* iOS Safari 터치 */
+    upListEl.addEventListener('touchstart', function(e){
+      if (e.touches.length !== 1) { upDrag = null; return; }
+      var t = e.touches[0];
+      upDrag = upDragStart(t.clientX, t.clientY, e.target);
+      if (upDrag) upDrag.kind = 'touch';
+    }, { passive: true });
+    upListEl.addEventListener('touchmove', function(e){
+      if (!upDrag || upDrag.kind !== 'touch') return;
+      var t = e.touches[0];
+      if (!t) return;
+      upDragMove(upDrag, t.clientX, t.clientY, e);
+    }, { passive: false });
+    upListEl.addEventListener('touchend', function(){
+      if (!upDrag || upDrag.kind !== 'touch') return;
+      var st = upDrag; upDrag = null;
+      upDragEnd(st);
+    }, { passive: true });
+    upListEl.addEventListener('touchcancel', function(){
+      if (!upDrag || upDrag.kind !== 'touch') return;
+      var st = upDrag; upDrag = null;
+      st.li.classList.remove('is-drag');
+      upSlide(st.li, st.base ? -UP_DEL_W : 0);
+      st.li.classList.toggle('is-open', !!st.base);
+    }, { passive: true });
+    /* PC·아이패드 마우스 드래그 */
+    upListEl.addEventListener('mousedown', function(e){
+      if (e.button !== 0) return;
+      upDrag = upDragStart(e.clientX, e.clientY, e.target);
+      if (upDrag) upDrag.kind = 'mouse';
+    });
   }
+  document.addEventListener('mousemove', function(e){
+    if (upDrag && upDrag.kind === 'mouse') upDragMove(upDrag, e.clientX, e.clientY, e);
+  });
+  document.addEventListener('mouseup', function(){
+    if (!upDrag || upDrag.kind !== 'mouse') return;
+    var st = upDrag; upDrag = null;
+    upDragEnd(st);
+  });
+  /* 리스트 밖을 누르면 열려 있던 줄을 닫는다 */
+  document.addEventListener('click', function(e){
+    if (upOpenLi && !(upListEl && upListEl.contains(e.target))) upCloseOpen(null);
+  }, true);
+  document.addEventListener('touchstart', function(e){
+    if (upOpenLi && !(upListEl && upListEl.contains(e.target))) upCloseOpen(null);
+  }, { passive: true, capture: true });
 
   /* 목록 끝까지 내렸는지에 따라 아래 흐림을 걷는다 — '다가오는 일정'과 브리핑 할 일 목록 둘 다 */
   function fadeList(el){
@@ -10743,14 +10922,17 @@ var MUNHAK_NOT = ["8954670474"];
       /* 2026-11-29 — 공부 카드를 길게 눌러 옮긴 순서도 기기 간에 함께 간다(나중에 옮긴 쪽이 이긴다) */
       studyOrder: state.studyOrder.slice(), studyOrderAt: state.studyOrderAt || '',
       /* 2026-11-25 — '다가오는 일정'에 직접 추가한 일정도 기기 간에 함께 간다 */
-      calev: state.calev };
+      calev: state.calev,
+      /* 2026-12-02 — 스와이프로 숨긴 '다가오는 일정' 키도 기기 간에 함께 간다 */
+      hiddenUpcoming: state.hiddenUpcoming.slice() };
   }
 
   /* Gist 내용을 이 기기에 병합 — 항목은 updatedAt 이 큰 쪽, 삭제 목록은 합집합 */
   function applySyncPayload(remote){
     if (!remote || remote.app !== APP_ID) return false;
     if (!remote.items && !remote.ov && !remote.deleted && !remote.brief && !remote.lemon
-        && !remote.customOrder && !remote.study && !remote.studyOrder && !remote.calev) return false;
+        && !remote.customOrder && !remote.study && !remote.studyOrder && !remote.calev
+        && !remote.hiddenUpcoming) return false;
     var changed = false, k, idx, f, id, local, r, stamp;
     var del = remote.deleted || [];
     /* 2026-11-22 현대문학 네 권 복구 — 다른 기기에 남은 옛 '지움' 기록이 되살린 카드를 다시 지우지 못하게 한다.
@@ -10801,6 +10983,14 @@ var MUNHAK_NOT = ["8954670474"];
         lcv.place = rcv.place; lcv.meet = rcv.meet; lcv.updated = rcv.updated;
         changed = true;
       }
+    }
+    /* 2026-12-02 — 스와이프로 숨긴 '다가오는 일정' 키는 두 기기의 합집합을 따른다. */
+    var rhu = Array.isArray(remote.hiddenUpcoming) ? remote.hiddenUpcoming : [], rx;
+    for (k = 0; k < rhu.length; k++) {
+      rx = rhu[k];
+      if (typeof rx !== 'string' || !rx) continue;
+      if (state.hiddenUpcoming.indexOf(rx) >= 0) continue;
+      state.hiddenUpcoming.push(rx); changed = true;
     }
     var ritems = remote.items || [];
     for (k = 0; k < ritems.length; k++) {
@@ -11168,7 +11358,8 @@ var MUNHAK_NOT = ["8954670474"];
       study: state.study,                  /* 2026-11-25 — 공부 탭 주제 카드 */
       studyOrder: state.studyOrder,        /* 2026-11-29 — 공부 카드 순서 */
       studyOrderAt: state.studyOrderAt,
-      calev: state.calev                   /* 2026-11-25 — '다가오는 일정'에 직접 추가한 일정 */
+      calev: state.calev,                  /* 2026-11-25 — '다가오는 일정'에 직접 추가한 일정 */
+      hiddenUpcoming: state.hiddenUpcoming /* 2026-12-02 — 스와이프로 숨긴 '다가오는 일정' 키 */
     };
     var text = JSON.stringify(payload, null, 1);
     var blob = new Blob([text], { type: 'application/json' });
@@ -11233,6 +11424,9 @@ var MUNHAK_NOT = ["8954670474"];
               if (cn && !calevById(cn.id) && state.deleted.indexOf(cn.id) < 0) state.calev.push(cn);
             }
           }
+          /* 2026-12-02 — 스와이프로 숨긴 '다가오는 일정' 키도 백업과 함께 복원한다 */
+          state.hiddenUpcoming = (parsed && Array.isArray(parsed.hiddenUpcoming))
+            ? parsed.hiddenUpcoming.filter(function(x){ return typeof x === 'string' && x; }) : [];
           normBrief();
           persist();
           render();
