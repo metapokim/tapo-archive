@@ -9654,6 +9654,20 @@ var MUNHAK_NOT = ["8954670474"];
     if (menuAnchor && menuAnchor === e.target) return;
     closeMenu();
   }, true);
+  /* 2026-12-03 — 편집 중에는 '/' 를 검색 단축키로 가로채지 않는다.
+     메모·공부 메모는 contenteditable 이라 activeElement 의 tagName 이 DIV 라 예전 조건을 그대로 지나갔고,
+     그 안에서 '/' 를 치면 글자가 들어가지 않고 검색창으로 포커스가 튀었다.
+     contenteditable 안쪽 span 에서 키가 올라오는 경우까지 잡도록 e.target 과 activeElement 를 함께 본다. */
+  function isEditableTarget(e){
+    function editable(el){
+      if (!el || el.nodeType !== 1) return false;
+      var tag = String(el.tagName || '').toUpperCase();
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return true;
+      if (el.isContentEditable) return true;
+      return !!(el.closest && el.closest('input, textarea, select, [contenteditable="true"], [contenteditable=""], [contenteditable="plaintext-only"]'));
+    }
+    return editable(e && e.target) || editable(document.activeElement);
+  }
   document.addEventListener('keydown', function(e){
     if (e.key === 'Escape') {
       /* 팝업 위에 편집·메모 창이 떠 있으면 그 창만 닫고, 책 카드 팝업은 다음 ESC 에 닫는다 */
@@ -9667,7 +9681,7 @@ var MUNHAK_NOT = ["8954670474"];
       if (!over) closeBCard();
       if (!isTypingInSearch()) setMore(false);
     }
-    if (e.key === '/' && document.activeElement.tagName !== 'INPUT' && document.activeElement.tagName !== 'TEXTAREA') {
+    if (e.key === '/' && !isEditableTarget(e)) {
       e.preventDefault();
       setMore(true);          /* 접혀 있으면 먼저 펼쳐야 검색창에 글을 쓸 수 있다 */
       document.getElementById('q').focus();
