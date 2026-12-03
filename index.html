@@ -2507,7 +2507,8 @@
   var courseMemos27Synced = false;   /* 강의 메모 12장·기말 공부 주제 2개 1회 반영 */
   var klWorksTable26Synced = false;  /* 국문학사 기말 카드에 '작품 한눈표' 1회 반영 */
   var klMythAnswerSynced = false;
-  var klAfter26Synced = false;      /* 국문학사 기말 카드에 12/1·12/3 심화이해 3·4강 정리 1회 반영 */    /* 국문학사 기말 카드에 지정문제 '신화의 기능' 답안 1회 반영 */
+  var klAfter26Synced = false;
+  var klFilmFixSynced = false;      /* 12/3 정리의 예시 영화 표기 1회 교체 */      /* 국문학사 기말 카드에 12/1·12/3 심화이해 3·4강 정리 1회 반영 */    /* 국문학사 기말 카드에 지정문제 '신화의 기능' 답안 1회 반영 */
   var studyConstRef29Synced = false;  /* '헌법학 · 주임법 제9조와 동성 동반자' 카드에 지원동기 Q&A·선행 연구 1회 보강 */
   var studyLifePartner29bSynced = false;  /* 같은 카드에 지원동기·상반기 준비 방향과 '생활동반자법 입법론' 논문 소절 1회 보강 */
   var studyGradLecture29Synced = false;  /* 공부 탭에 '대학원 진학 특강 · 1~3회차' 카드 1회 추가 */
@@ -2794,7 +2795,8 @@
     paperOutline26_1202_2: '2026-12-02T22:25:00+09:00', /* 같은 메모에 「가리봉동」·「입동」 수리·인테리어 인사이트 한 줄과 결론 연결구를 넣어 재배포(2026-12-02 22:25 KST) */
     forumBoost: '2026-12-02T20:35:00.000Z' /* 12/3 포럼 3건(연속포럼 2차 시간·장소, 성범죄 연구회 마감·Zoom, 디지털안전법안 좌장) 보강 배포(2026-12-03 05:35 KST) */,
     klMythAnswer: '2026-12-03T06:40:00.000Z' /* 국문학사 기말 카드에 지정문제 '신화의 기능' 질문·모범 답안 초안·외울 키워드 보강 배포(2026-12-03 15:40 KST) */,
-    klAfter26: '2026-12-03T08:15:00.000Z' /* 국문학사 기말 카드에 12/1 제3강(아버지 서사)·12/3 제4강(성 담론) 추가 정리와 한눈표 99~124 보강 배포(2026-12-03 17:15 KST) */
+    klAfter26: '2026-12-03T08:15:00.000Z',
+    klFilmFix: '2026-12-03T08:30:00.000Z' /* 12/3 정리 속 예시 영화 제목 단정 문구를 '수업에서 예로 든 영화(전도연·조인성 주연)'로 1회 교체(2026-12-03 17:30 KST) */ /* 국문학사 기말 카드에 12/1 제3강(아버지 서사)·12/3 제4강(성 담론) 추가 정리와 한눈표 99~124 보강 배포(2026-12-03 17:15 KST) */
   };
   function migTouch(it, stamp){
     if (!it) return;
@@ -5164,6 +5166,29 @@
       klAfter26Synced = true;
     }
 
+    /* 2026-12-03 — 12/3 정리 속 예시 영화 표기를 1회 교체한다. 잠깐 배포된 판에 제목을 단정한 문구가 있었으므로,
+       그 문구가 남아 있는 기기 저장본(localStorage·Gist)만 바꾼다(멱등). */
+    if (!(ui && ui.klFilmFix26_1203)) {
+      var kffI, kffT, kffOld, kffNew;
+      kffOld = '영화 《가능한 사람》(전도연·조인성, 수업에서 예로 든 작품)';
+      kffNew = '수업에서 예로 든 영화(전도연·조인성 주연)';
+      for (kffI = 0; kffI < state.study.length; kffI++) {
+        kffT = state.study[kffI];
+        if (!kffT) continue;
+        if (String(kffT.id) !== 'st20261127_2' && String(kffT.title || '').replace(/\s+/g, '') !== '국문학사기말') continue;
+        if (state.deleted.indexOf(String(kffT.id)) >= 0) continue;
+        if (String(kffT.memo || '').indexOf(kffOld) >= 0) {
+          kffT.memo = String(kffT.memo).split(kffOld).join(kffNew);
+          if (String(kffT.memoHtml || '').indexOf(kffOld) >= 0) kffT.memoHtml = String(kffT.memoHtml).split(kffOld).join(kffNew);
+          if (String(kffT.updated || '') < MIG_STAMP.klFilmFix) kffT.updated = MIG_STAMP.klFilmFix;
+          if (kffT._hay) delete kffT._hay;
+          loadChanged = true;
+        }
+        break;
+      }
+      klFilmFixSynced = true;
+    }
+
     /* 2026-11-29 — '공부 > 헌법학 · 주임법 제9조와 동성 동반자' 카드(st20261129_1)의 본문을 보강한다.
        오늘 오후에 카드가 이미 배포되어 기기 저장본(localStorage·Gist)에 옛 본문이 남아 있으므로, 그 카드에도
        지원동기 Q&A와 선행 연구·판례(찬반 구도)를 한 번 끼워 넣는다. 은유 님이 직접 적어 둔 글은 그대로 두고
@@ -5322,7 +5347,7 @@
     /* 전체·메모는 필터 줄을 감추므로, 그 상태에선 서가 필터를 꺼 둔다(보이지 않는 필터 방지) */
     if (state.cat !== 'book') state.own = 'all';
 
-    if (backup2Synced || notebookCoversSynced || notebookSynced || bjSynced || forumSynced || posterSynced || booksShelfSynced || bookReworkSynced || libSubMemoSynced || ynaSynced || ynaSubSynced || gradAdmSynced || caseNotesSynced || hdMemoSynced || hdMemoSynced2 || mediaSplitSynced || ewhaSynced || briefMeetSynced || briefMeetMoveSynced || settopSynced || bp68SplitSynced || bookSync22 || pinInfoSynced || pinFixSynced || bookFix22bSynced || poemPubSynced || playGenreSynced || userBooks24Synced || engKindSynced || engKind29Synced || pdfCard26Synced || pdfCard26_9pSynced || genderScriptSynced || pdfCard26_10pSynced || genderScript28Synced || genderScript28bSynced || courseMemos27Synced || jaimMemoSynced || studyConstRef29Synced || studyLifePartner29bSynced || studyGradLecture29Synced || klWorksTable26Synced || klMythAnswerSynced || klAfter26Synced || paperDueSynced || paperOutlineSynced || paperOutline2Synced || forumBoostSynced) saveUIPrefs();   /* 동기화 완료 표시를 함께 저장 */
+    if (backup2Synced || notebookCoversSynced || notebookSynced || bjSynced || forumSynced || posterSynced || booksShelfSynced || bookReworkSynced || libSubMemoSynced || ynaSynced || ynaSubSynced || gradAdmSynced || caseNotesSynced || hdMemoSynced || hdMemoSynced2 || mediaSplitSynced || ewhaSynced || briefMeetSynced || briefMeetMoveSynced || settopSynced || bp68SplitSynced || bookSync22 || pinInfoSynced || pinFixSynced || bookFix22bSynced || poemPubSynced || playGenreSynced || userBooks24Synced || engKindSynced || engKind29Synced || pdfCard26Synced || pdfCard26_9pSynced || genderScriptSynced || pdfCard26_10pSynced || genderScript28Synced || genderScript28bSynced || courseMemos27Synced || jaimMemoSynced || studyConstRef29Synced || studyLifePartner29bSynced || studyGradLecture29Synced || klWorksTable26Synced || klMythAnswerSynced || klAfter26Synced || klFilmFixSynced || paperDueSynced || paperOutlineSynced || paperOutline2Synced || forumBoostSynced) saveUIPrefs();   /* 동기화 완료 표시를 함께 저장 */
   }
 
   var saveTimer = null;
@@ -5355,6 +5380,7 @@
       klWorksTable26_1201: (klWorksTable26Synced || prev.klWorksTable26_1201) ? 1 : 0,
       klMythAnswer26_1203: (klMythAnswerSynced || prev.klMythAnswer26_1203) ? 1 : 0,
       klAfter26_1203: (klAfter26Synced || prev.klAfter26_1203) ? 1 : 0,
+      klFilmFix26_1203: (klFilmFixSynced || prev.klFilmFix26_1203) ? 1 : 0,
       paperDue26_1215: (paperDueSynced || prev.paperDue26_1215) ? 1 : 0,
       paperOutline20261202: (paperOutlineSynced || prev.paperOutline20261202) ? 1 : 0,
       paperOutline20261202_2: (paperOutline2Synced || prev.paperOutline20261202_2) ? 1 : 0,
