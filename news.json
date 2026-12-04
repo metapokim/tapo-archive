@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "date": "2026-12-04",
-  "updatedAt": "2026-12-04T05:27:52+09:00",
+  "date": "2026-12-05",
+  "updatedAt": "2026-12-05T05:28:31+09:00",
   "counts": {
     "cases": 100,
     "casesUnread": 100,
@@ -1012,6 +1012,16 @@
   ],
   "eng": [
     {
+      "id": "n20261205_en1",
+      "title": "Preventing Genocide — From Myanmar to Nicaragua",
+      "publisher": "Verfassungsblog",
+      "date": "2026-12-04",
+      "sub": "영어 칼럼",
+      "summary": "ICJ 감비아 v. 미얀마 판결에서 집단살해 의도가 다른 의도와 공존할 수 있다고 본 판단이 니카라과 v. 독일 사건과 가자 방지의무에 미치는 함의를 분석",
+      "url": "https://verfassungsblog.de/preventing-genocide/",
+      "status": "읽기 전"
+    },
+    {
       "id": "n20261204_en1",
       "title": "Cohabitation and Constitutional Rights in India: Liberty, Legitimacy and Legislative Silence",
       "publisher": "Legal Service India",
@@ -1030,19 +1040,39 @@
       "summary": "프랑스 상원의 경찰 총기 사용 적법 추정 법안 승인을 두고, 형식적 중립 규칙이 구조적 인종 불평등 속에서 권리 보호의 불평등을 심화시킨다고 비판한 칼럼.",
       "url": "https://verfassungsblog.de/french-police-weapons/",
       "status": "읽기 전"
-    },
-    {
-      "id": "n20261202_en1",
-      "title": "From Buzzword to Legal Category: Addictive Design in the EU KIDS Act and Digital Fairness Act",
-      "publisher": "Verfassungsblog",
-      "date": "2026-12-01",
-      "sub": "영어 칼럼",
-      "summary": "EU KIDS Act와 Digital Fairness Act에서 '중독적 설계'가 입법상 규범 범주로 처음 등장하면서 제기되는 법적 명확성과 위임입법 쟁점을 짚은 칼럼.",
-      "url": "https://verfassungsblog.de/addictive-design/",
-      "status": "읽기 전"
     }
   ],
   "articles": [
+    {
+      "id": "n20261205_1",
+      "title": "日법원 \"해외서 맺은 동성 결혼 일본서도 유효\"…인정 첫 사례",
+      "publisher": "연합뉴스",
+      "date": "2026-12-04",
+      "sub": "가족다양성·헌법",
+      "summary": "일본 고베 가정재판소가 해외에서 적법하게 성립한 동성혼의 호적법상 효력을 처음 인정하며 일본 헌법 제24조가 동성혼을 허용한다고 해석한 판결",
+      "url": "https://www.yna.co.kr/view/AKR20261204077500009",
+      "status": "읽기 전"
+    },
+    {
+      "id": "n20261205_2",
+      "title": "전국법원장회의, 조희대 대법원장 탄핵 추진에 '단호히 반대' 공동 입장",
+      "publisher": "연합뉴스",
+      "date": "2026-12-04",
+      "sub": "헌법·사법",
+      "summary": "각급 법원장 46명이 사법부 독립은 국민의 공정한 재판을 받을 권리를 보장하기 위한 헌법상 원칙이라며 대법원장 탄핵 추진에 반대 입장을 채택",
+      "url": "https://www.yna.co.kr/view/AKR20261204164900004",
+      "status": "읽기 전"
+    },
+    {
+      "id": "h20261205_1",
+      "title": "코스피 5.01% 급락 5,241.55 마감…양 시장 매도 사이드카",
+      "publisher": "연합뉴스",
+      "date": "2026-12-04",
+      "sub": "경제 · 증시 속보",
+      "summary": "오픈AI 매출 목표 미달 보도로 AI 수익성 우려가 커지며 코스피가 5% 넘게 급락하고 양 시장에 매도 사이드카가 발동",
+      "url": "https://www.yna.co.kr/view/AKR20261204125300008",
+      "status": "읽기 전"
+    },
     {
       "id": "n20261204_1",
       "title": "성 주류화 제도 20여 년… 성평등 정책 실효성 높이려면",
@@ -1061,36 +1091,6 @@
       "sub": "차별금지법·인권",
       "summary": "차별금지법 2차 연속포럼에서 이주민·성소수자 당사자들의 교육·건강권 침해 사례를 짚으며 포괄적 차별금지법 제정을 촉구한 현장 기사.",
       "url": "https://www.ntoday.co.kr/news/articleView.html?idxno=131342",
-      "status": "읽기 전"
-    },
-    {
-      "id": "h20261204_1",
-      "title": "대법원, 김건희 '매관매직' 알선수재 혐의 징역 5년 확정",
-      "publisher": "연합뉴스",
-      "date": "2026-12-03",
-      "sub": "정치 · 법원 판결",
-      "summary": "대법원 2부가 나토 3종·디올백 등 금품 수수 혐의 상고를 기각해 징역 5년을 확정(기존 확정 4년과 합산 총 9년 복역).",
-      "url": "https://www.yna.co.kr/view/AKR20261203088152004",
-      "status": "읽기 전"
-    },
-    {
-      "id": "n20261203_1",
-      "title": "가사소송법 개정안 국회 통과…미성년자 권리·양육비 규정 강화",
-      "publisher": "연합뉴스",
-      "date": "2026-12-02",
-      "sub": "가족법 · 가사소송",
-      "summary": "1991년 시행 후 35년 만의 전부개정안 본회의 통과. 미성년자 절차보조인 도입·의견청취 의무화, 양육비 감치 요건 '30일 이내 미지급' 완화 등 포함.",
-      "url": "https://www.yna.co.kr/view/AKR20261202184400001",
-      "status": "읽기 전"
-    },
-    {
-      "id": "n20261203_2",
-      "title": "\"법원, 트랜스젠더 성별 정정 위해 수술 강요…기본권 침해\" 재항고",
-      "publisher": "뉴시스",
-      "date": "2026-12-02",
-      "sub": "성소수자 · 기본권",
-      "summary": "무지개행동·민변 등이 성별정정 수술 요건이 헌법상 존엄과 행복추구권을 침해한다며 대법원 재항고 제기.",
-      "url": "https://www.newsis.com/view/NISX20261202_0003892543",
       "status": "읽기 전"
     }
   ]
