@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "date": "2026-12-05",
-  "updatedAt": "2026-12-05T05:28:31+09:00",
+  "date": "2026-12-06",
+  "updatedAt": "2026-12-06T05:32:07+09:00",
   "counts": {
     "cases": 100,
     "casesUnread": 100,
@@ -1012,6 +1012,16 @@
   ],
   "eng": [
     {
+      "id": "n20261206_en1",
+      "title": "New Delhi in Brasília",
+      "publisher": "Verfassungsblog",
+      "date": "2026-12-05",
+      "sub": "영어 칼럼",
+      "summary": "브라질 연방대법원이 ADI 7.751에서 사법부 재선을 허용한 헌법개정(134호)을 인도의 '기본구조 원칙'을 원용해 무효화하며 '법원 관련 개정은 법원이 발의해야 한다'는 기준을 세운 것을 judicial self-dealing으로 비판한 영문 칼럼.",
+      "url": "https://verfassungsblog.de/new-delhi-in-brasilia/",
+      "status": "읽기 전"
+    },
+    {
       "id": "n20261205_en1",
       "title": "Preventing Genocide — From Myanmar to Nicaragua",
       "publisher": "Verfassungsblog",
@@ -1030,67 +1040,57 @@
       "summary": "동거·비혼 공동체를 규율하는 일반법 없이 판례에만 의존하는 인도의 현실을 헌법 평등권·자유권으로 비판하고 '혼인 유사성' 대신 실질적 생활 공유 기준 입법을 제안한 칼럼.",
       "url": "https://www.legalserviceindia.com/Legal-Articles/live-in-relationships-constitutional-rights-india/",
       "status": "읽기 전"
-    },
-    {
-      "id": "n20261203_en1",
-      "title": "Whose Security? Race, Police Violence and the Presumption of Lawfulness in France",
-      "publisher": "Verfassungsblog",
-      "date": "2026-12-02",
-      "sub": "영어 칼럼",
-      "summary": "프랑스 상원의 경찰 총기 사용 적법 추정 법안 승인을 두고, 형식적 중립 규칙이 구조적 인종 불평등 속에서 권리 보호의 불평등을 심화시킨다고 비판한 칼럼.",
-      "url": "https://verfassungsblog.de/french-police-weapons/",
-      "status": "읽기 전"
     }
   ],
   "articles": [
     {
-      "id": "n20261205_1",
-      "title": "日법원 \"해외서 맺은 동성 결혼 일본서도 유효\"…인정 첫 사례",
-      "publisher": "연합뉴스",
-      "date": "2026-12-04",
-      "sub": "가족다양성·헌법",
-      "summary": "일본 고베 가정재판소가 해외에서 적법하게 성립한 동성혼의 호적법상 효력을 처음 인정하며 일본 헌법 제24조가 동성혼을 허용한다고 해석한 판결",
-      "url": "https://www.yna.co.kr/view/AKR20261204077500009",
+      "id": "n20261206_1",
+      "title": "조희대 '국민은 법 앞에 평등'... 그 넥타이, 대법관들도 맸다",
+      "publisher": "조선일보",
+      "date": "2026-12-05",
+      "sub": "평등권·헌법",
+      "summary": "헌법 11조 1항 '누구든지 법률 앞에 평등' 문구를 넥타이로 새긴 조희대 대법원장과 대법관들 — 평등권과 사법부 독립을 둘러싼 논의를 짚은 기사.",
+      "url": "https://www.chosun.com/national/court_law/2026/12/05/KVRR52OFAVHGLD5WNHDNYESEJM/",
       "status": "읽기 전"
     },
     {
-      "id": "n20261205_2",
-      "title": "전국법원장회의, 조희대 대법원장 탄핵 추진에 '단호히 반대' 공동 입장",
-      "publisher": "연합뉴스",
-      "date": "2026-12-04",
-      "sub": "헌법·사법",
-      "summary": "각급 법원장 46명이 사법부 독립은 국민의 공정한 재판을 받을 권리를 보장하기 위한 헌법상 원칙이라며 대법원장 탄핵 추진에 반대 입장을 채택",
-      "url": "https://www.yna.co.kr/view/AKR20261204164900004",
+      "id": "n20261206_2",
+      "title": "거여의 폭주인가, 사법부의 독선인가…충돌하는 대한민국 '삼권'",
+      "publisher": "시사저널",
+      "date": "2026-12-05",
+      "sub": "헌법·삼권분립",
+      "summary": "헌법 65·111·103·106조 조문을 따라가며 대통령 탄핵·법원장회의·사법부 독립을 둘러싼 삼권 충돌을 해설하고, 12/9 의원총회와 15일 본회의 가능성을 전망한 기사.",
+      "url": "https://www.sisajournal.com/news/articleView.html?idxno=396477",
       "status": "읽기 전"
     },
     {
-      "id": "h20261205_1",
-      "title": "코스피 5.01% 급락 5,241.55 마감…양 시장 매도 사이드카",
-      "publisher": "연합뉴스",
-      "date": "2026-12-04",
-      "sub": "경제 · 증시 속보",
-      "summary": "오픈AI 매출 목표 미달 보도로 AI 수익성 우려가 커지며 코스피가 5% 넘게 급락하고 양 시장에 매도 사이드카가 발동",
-      "url": "https://www.yna.co.kr/view/AKR20261204125300008",
+      "id": "n20261206_3",
+      "title": "\"차별금지법, 사회적 합의는 돼 있다\"",
+      "publisher": "미디어오늘",
+      "date": "2026-12-05",
+      "sub": "차별금지·평등법",
+      "summary": "12/3 평등법 연속포럼 2차(교육권·건강권) 취재 — 다문화가정 자녀 차별경험 9.2%→2.1%→4.7%, 청소년 성소수자 17.4%가 학교 중단, '성적 지향' 미열거와 복합차별 문제를 다룬 기사.",
+      "url": "https://www.mediatoday.co.kr/news/articleView.html?idxno=338934",
       "status": "읽기 전"
     },
     {
-      "id": "n20261204_1",
-      "title": "성 주류화 제도 20여 년… 성평등 정책 실효성 높이려면",
-      "publisher": "여성신문",
-      "date": "2026-12-03",
-      "sub": "성평등·헌법",
-      "summary": "성인지 예산 분석 대상이 전체의 3%대에 머무는 등 실효성 한계를 짚고 성별영향평가 연계와 관리자 교육 강화를 논의한 기사.",
-      "url": "https://www.womennews.co.kr/news/articleView.html?idxno=285254",
+      "id": "h20261206_1",
+      "title": "11번가, 판매자·고객 7485명 개인정보 유출…\"외부 침입\"",
+      "publisher": "뉴시스",
+      "date": "2026-12-05",
+      "sub": "경제 · 개인정보 유출",
+      "summary": "12/03 인지·차단, 12/04 개인정보위·KISA 신고, 12/05 피해자 통지. 대부분 판매자로 이름·휴대전화·이메일이 유출됐고(고객은 번호 중심, 이름+번호 61건), 아이디·비밀번호·구매내역·카드정보는 유출되지 않았다.",
+      "url": "https://www.newsis.com/view/NISX20261205_0003897169",
       "status": "읽기 전"
     },
     {
-      "id": "n20261204_2",
-      "title": "[TN 현장] \"이주민·성소수자 교육·건강권 침해 여전\"…'차별금지법' 제정 촉구",
-      "publisher": "투데이신문",
-      "date": "2026-12-03",
-      "sub": "차별금지법·인권",
-      "summary": "차별금지법 2차 연속포럼에서 이주민·성소수자 당사자들의 교육·건강권 침해 사례를 짚으며 포괄적 차별금지법 제정을 촉구한 현장 기사.",
-      "url": "https://www.ntoday.co.kr/news/articleView.html?idxno=131342",
+      "id": "h20261206_2",
+      "title": "'평양 무인기' 尹 2심 징역 23년…\"정치적 이익 위해 北 도발\"",
+      "publisher": "KBS",
+      "date": "2026-12-05",
+      "sub": "정치 · 법원 판결",
+      "summary": "서울고법 형사1부가 1심 30년을 파기하고 윤석열·김용현에게 각 23년을 선고(여인형 10년, 김용대 2년6월·집유 4년). 일반이적죄 성립 범위를 좁혔고 상고 예정.",
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730838",
       "status": "읽기 전"
     }
   ]
