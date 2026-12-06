@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "date": "2026-12-06",
-  "updatedAt": "2026-12-06T05:32:07+09:00",
+  "date": "2026-12-07",
+  "updatedAt": "2026-12-07T05:27:40+09:00",
   "counts": {
     "cases": 100,
     "casesUnread": 100,
@@ -1012,6 +1012,16 @@
   ],
   "eng": [
     {
+      "id": "n20261207_en1",
+      "title": "First-Ever Recognition of Same-Sex Marriage Concluded Abroad in Japan: Kōbe Family Court",
+      "publisher": "Conflict of Laws",
+      "date": "2026-12-05",
+      "sub": "영어 칼럼",
+      "summary": "일본 고베 가정재판소가 해외에서 체결된 동성혼을 처음 인정하면서 일본 헌법 제24조의 '양성' 해석과 민법·공서양속 조항을 어떻게 풀었는지 분석한 판결 해설입니다.",
+      "url": "https://conflictoflaws.net/2026/first-ever-recognition-of-same-sex-marriage-concluded-abroad-in-japan-kobe-family-court-amagasaki-branch-decision-of-1-december-2026-case-no-reiwa-5-2023-454/",
+      "status": "읽기 전"
+    },
+    {
       "id": "n20261206_en1",
       "title": "New Delhi in Brasília",
       "publisher": "Verfassungsblog",
@@ -1030,19 +1040,39 @@
       "summary": "ICJ 감비아 v. 미얀마 판결에서 집단살해 의도가 다른 의도와 공존할 수 있다고 본 판단이 니카라과 v. 독일 사건과 가자 방지의무에 미치는 함의를 분석",
       "url": "https://verfassungsblog.de/preventing-genocide/",
       "status": "읽기 전"
-    },
-    {
-      "id": "n20261204_en1",
-      "title": "Cohabitation and Constitutional Rights in India: Liberty, Legitimacy and Legislative Silence",
-      "publisher": "Legal Service India",
-      "date": "2026-12-03",
-      "sub": "영어 칼럼",
-      "summary": "동거·비혼 공동체를 규율하는 일반법 없이 판례에만 의존하는 인도의 현실을 헌법 평등권·자유권으로 비판하고 '혼인 유사성' 대신 실질적 생활 공유 기준 입법을 제안한 칼럼.",
-      "url": "https://www.legalserviceindia.com/Legal-Articles/live-in-relationships-constitutional-rights-india/",
-      "status": "읽기 전"
     }
   ],
   "articles": [
+    {
+      "id": "n20261207_1",
+      "title": "임신중지약 도입 앞서 \"의료진·환자 모두 지킬 진료지침 필요\"",
+      "publisher": "한겨레",
+      "date": "2026-12-06",
+      "sub": "재생산권·의료",
+      "summary": "식약처의 '미프지미소' 허가 심사를 앞두고 의료계·시민단체가 표준진료지침과 원내 처방 원칙 재검토를 촉구했습니다.",
+      "url": "https://www.hani.co.kr/arti/society/women/1290742.html",
+      "status": "읽기 전"
+    },
+    {
+      "id": "n20261207_2",
+      "title": "외국인 없음 마을 멈추는데…아파트엔 '외국인 숙소 거절' 현수막",
+      "publisher": "중앙일보",
+      "date": "2026-12-06",
+      "sub": "다문화·차별",
+      "summary": "청주시 외국인 주민 10년 이상 체류 희망자 38%가 차별을 경험했고, 결혼이민자 차별 경험률은 42.3%에 달한 실태조사가 나왔습니다.",
+      "url": "https://www.joongang.co.kr/article/25485122",
+      "status": "읽기 전"
+    },
+    {
+      "id": "h20261207_1",
+      "title": "'엔비디아 회계쇼크+오픈AI 매출부진' 더블 악재…韓 증시, 또 '블랙 먼데이' 공포",
+      "publisher": "뉴데일리",
+      "date": "2026-12-06",
+      "sub": "경제 · 증시",
+      "summary": "엔비디아 3분기 보고서 제출 연기·내부통제 중대 결함 공시와 오픈AI 매출 정체 소식으로 미 반도체주가 급락하며 국내 증시 경계감이 커졌습니다.",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/06/2026120650021.html",
+      "status": "읽기 전"
+    },
     {
       "id": "n20261206_1",
       "title": "조희대 '국민은 법 앞에 평등'... 그 넥타이, 대법관들도 맸다",
@@ -1061,36 +1091,6 @@
       "sub": "헌법·삼권분립",
       "summary": "헌법 65·111·103·106조 조문을 따라가며 대통령 탄핵·법원장회의·사법부 독립을 둘러싼 삼권 충돌을 해설하고, 12/9 의원총회와 15일 본회의 가능성을 전망한 기사.",
       "url": "https://www.sisajournal.com/news/articleView.html?idxno=396477",
-      "status": "읽기 전"
-    },
-    {
-      "id": "n20261206_3",
-      "title": "\"차별금지법, 사회적 합의는 돼 있다\"",
-      "publisher": "미디어오늘",
-      "date": "2026-12-05",
-      "sub": "차별금지·평등법",
-      "summary": "12/3 평등법 연속포럼 2차(교육권·건강권) 취재 — 다문화가정 자녀 차별경험 9.2%→2.1%→4.7%, 청소년 성소수자 17.4%가 학교 중단, '성적 지향' 미열거와 복합차별 문제를 다룬 기사.",
-      "url": "https://www.mediatoday.co.kr/news/articleView.html?idxno=338934",
-      "status": "읽기 전"
-    },
-    {
-      "id": "h20261206_1",
-      "title": "11번가, 판매자·고객 7485명 개인정보 유출…\"외부 침입\"",
-      "publisher": "뉴시스",
-      "date": "2026-12-05",
-      "sub": "경제 · 개인정보 유출",
-      "summary": "12/03 인지·차단, 12/04 개인정보위·KISA 신고, 12/05 피해자 통지. 대부분 판매자로 이름·휴대전화·이메일이 유출됐고(고객은 번호 중심, 이름+번호 61건), 아이디·비밀번호·구매내역·카드정보는 유출되지 않았다.",
-      "url": "https://www.newsis.com/view/NISX20261205_0003897169",
-      "status": "읽기 전"
-    },
-    {
-      "id": "h20261206_2",
-      "title": "'평양 무인기' 尹 2심 징역 23년…\"정치적 이익 위해 北 도발\"",
-      "publisher": "KBS",
-      "date": "2026-12-05",
-      "sub": "정치 · 법원 판결",
-      "summary": "서울고법 형사1부가 1심 30년을 파기하고 윤석열·김용현에게 각 23년을 선고(여인형 10년, 김용대 2년6월·집유 4년). 일반이적죄 성립 범위를 좁혔고 상고 예정.",
-      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730838",
       "status": "읽기 전"
     }
   ]
