@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "date": "2026-12-07",
-  "updatedAt": "2026-12-07T05:27:40+09:00",
+  "date": "2026-12-08",
+  "updatedAt": "2026-12-08T05:29:32+09:00",
   "counts": {
     "cases": 100,
     "casesUnread": 100,
@@ -1012,6 +1012,16 @@
   ],
   "eng": [
     {
+      "id": "n20261208_en1",
+      "title": "Privy Council ruling on decriminalisation of same-sex intimacy in Trinidad and Tobago: overdue first step",
+      "publisher": "Oxford Human Rights Hub",
+      "date": "2026-12-07",
+      "sub": "영어 칼럼",
+      "summary": "영국 추밀원 사법위원회가 트리니다드토바고의 동성 성관계 처벌 조항을 권리장전 위반으로 판단해 카리브해 첫 LGBTQI+ 권리 인정 판결을 내렸다.",
+      "url": "https://ohrh.law.ox.ac.uk/privy-council-ruling-on-decriminalisation-of-same-sex-intimacy-in-trinidad-and-tobago-overdue-first-step/",
+      "status": "읽기 전"
+    },
+    {
       "id": "n20261207_en1",
       "title": "First-Ever Recognition of Same-Sex Marriage Concluded Abroad in Japan: Kōbe Family Court",
       "publisher": "Conflict of Laws",
@@ -1030,19 +1040,39 @@
       "summary": "브라질 연방대법원이 ADI 7.751에서 사법부 재선을 허용한 헌법개정(134호)을 인도의 '기본구조 원칙'을 원용해 무효화하며 '법원 관련 개정은 법원이 발의해야 한다'는 기준을 세운 것을 judicial self-dealing으로 비판한 영문 칼럼.",
       "url": "https://verfassungsblog.de/new-delhi-in-brasilia/",
       "status": "읽기 전"
-    },
-    {
-      "id": "n20261205_en1",
-      "title": "Preventing Genocide — From Myanmar to Nicaragua",
-      "publisher": "Verfassungsblog",
-      "date": "2026-12-04",
-      "sub": "영어 칼럼",
-      "summary": "ICJ 감비아 v. 미얀마 판결에서 집단살해 의도가 다른 의도와 공존할 수 있다고 본 판단이 니카라과 v. 독일 사건과 가자 방지의무에 미치는 함의를 분석",
-      "url": "https://verfassungsblog.de/preventing-genocide/",
-      "status": "읽기 전"
     }
   ],
   "articles": [
+    {
+      "id": "n20261208_1",
+      "title": "결혼은 선택, 동거는 현실… 비혼 동거를 따라가지 못하는 법",
+      "publisher": "펍뉴스",
+      "date": "2026-12-07",
+      "sub": "가족다양성",
+      "summary": "비혼 동거 가구 17만 4천 가구 시대에도 의료 결정·상속·재산분할의 법적 보호가 비어 있어 생활동반자 관계 포용 입법이 시급하다는 분석.",
+      "url": "https://pubnews.co.kr/nonmarital-cohabitation-legal-rights/",
+      "status": "읽기 전"
+    },
+    {
+      "id": "n20261208_2",
+      "title": "[심층분석] 차별당했는데 어디에 호소해야 하나…인권위 진정부터 평등법까지",
+      "publisher": "피플소사이어티",
+      "date": "2026-12-07",
+      "sub": "평등법·인권",
+      "summary": "평등법이 없어도 인권위법상 '가족 형태·성적 지향' 차별 진정이 가능하지만 1년 시한과 비강제 권고의 한계가 있어 제정 논의가 이어지고 있다.",
+      "url": "https://www.peoplesociety.kr/news/578812",
+      "status": "읽기 전"
+    },
+    {
+      "id": "h20261208_1",
+      "title": "LG엔솔, 사이버공격에 초유의 공장 셧다운 후 재가동 수순",
+      "publisher": "연합뉴스",
+      "date": "2026-12-07",
+      "sub": "경제 · 사이버공격",
+      "summary": "랜섬웨어로 추정되는 공격으로 전 세계 생산시설 15곳의 가동을 중단했다가 약 32시간 만에 미국 7곳부터 순차 재가동에 들어가 총 10곳이 생산을 재개했다. 기술·정보 탈취나 제어권 상실은 없는 것으로 자체 조사됐다.",
+      "url": "https://www.yna.co.kr/view/AKR20261207138751003",
+      "status": "읽기 전"
+    },
     {
       "id": "n20261207_1",
       "title": "임신중지약 도입 앞서 \"의료진·환자 모두 지킬 진료지침 필요\"",
@@ -1061,36 +1091,6 @@
       "sub": "다문화·차별",
       "summary": "청주시 외국인 주민 10년 이상 체류 희망자 38%가 차별을 경험했고, 결혼이민자 차별 경험률은 42.3%에 달한 실태조사가 나왔습니다.",
       "url": "https://www.joongang.co.kr/article/25485122",
-      "status": "읽기 전"
-    },
-    {
-      "id": "h20261207_1",
-      "title": "'엔비디아 회계쇼크+오픈AI 매출부진' 더블 악재…韓 증시, 또 '블랙 먼데이' 공포",
-      "publisher": "뉴데일리",
-      "date": "2026-12-06",
-      "sub": "경제 · 증시",
-      "summary": "엔비디아 3분기 보고서 제출 연기·내부통제 중대 결함 공시와 오픈AI 매출 정체 소식으로 미 반도체주가 급락하며 국내 증시 경계감이 커졌습니다.",
-      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/06/2026120650021.html",
-      "status": "읽기 전"
-    },
-    {
-      "id": "n20261206_1",
-      "title": "조희대 '국민은 법 앞에 평등'... 그 넥타이, 대법관들도 맸다",
-      "publisher": "조선일보",
-      "date": "2026-12-05",
-      "sub": "평등권·헌법",
-      "summary": "헌법 11조 1항 '누구든지 법률 앞에 평등' 문구를 넥타이로 새긴 조희대 대법원장과 대법관들 — 평등권과 사법부 독립을 둘러싼 논의를 짚은 기사.",
-      "url": "https://www.chosun.com/national/court_law/2026/12/05/KVRR52OFAVHGLD5WNHDNYESEJM/",
-      "status": "읽기 전"
-    },
-    {
-      "id": "n20261206_2",
-      "title": "거여의 폭주인가, 사법부의 독선인가…충돌하는 대한민국 '삼권'",
-      "publisher": "시사저널",
-      "date": "2026-12-05",
-      "sub": "헌법·삼권분립",
-      "summary": "헌법 65·111·103·106조 조문을 따라가며 대통령 탄핵·법원장회의·사법부 독립을 둘러싼 삼권 충돌을 해설하고, 12/9 의원총회와 15일 본회의 가능성을 전망한 기사.",
-      "url": "https://www.sisajournal.com/news/articleView.html?idxno=396477",
       "status": "읽기 전"
     }
   ]
