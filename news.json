@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "date": "2026-12-08",
-  "updatedAt": "2026-12-08T05:29:32+09:00",
+  "date": "2026-12-09",
+  "updatedAt": "2026-12-09T05:30:12+09:00",
   "counts": {
     "cases": 100,
     "casesUnread": 100,
@@ -1012,6 +1012,16 @@
   ],
   "eng": [
     {
+      "id": "n20261209_en1",
+      "title": "Protecting Children Without Silencing Them: The Right to Internet Access in India's Digital Age",
+      "publisher": "Oxford Human Rights Hub",
+      "date": "2026-12-08",
+      "sub": "영어 칼럼",
+      "summary": "인도 대법원이 인터넷 접근·이용권을 헌법 제21조·제19조(1)(a)의 기본권으로 인정하고, 아동 성착취물 대응에서 아동의 인터넷 접근을 원천 차단하는 방식을 배격한 판단(2026-10-15 Just Rights for Children Alliance v S Harish)을 분석.",
+      "url": "https://ohrh.law.ox.ac.uk/protecting-children-without-silencing-them-the-right-to-internet-access-in-indias-digital-age/",
+      "status": "읽기 전"
+    },
+    {
       "id": "n20261208_en1",
       "title": "Privy Council ruling on decriminalisation of same-sex intimacy in Trinidad and Tobago: overdue first step",
       "publisher": "Oxford Human Rights Hub",
@@ -1030,19 +1040,39 @@
       "summary": "일본 고베 가정재판소가 해외에서 체결된 동성혼을 처음 인정하면서 일본 헌법 제24조의 '양성' 해석과 민법·공서양속 조항을 어떻게 풀었는지 분석한 판결 해설입니다.",
       "url": "https://conflictoflaws.net/2026/first-ever-recognition-of-same-sex-marriage-concluded-abroad-in-japan-kobe-family-court-amagasaki-branch-decision-of-1-december-2026-case-no-reiwa-5-2023-454/",
       "status": "읽기 전"
-    },
-    {
-      "id": "n20261206_en1",
-      "title": "New Delhi in Brasília",
-      "publisher": "Verfassungsblog",
-      "date": "2026-12-05",
-      "sub": "영어 칼럼",
-      "summary": "브라질 연방대법원이 ADI 7.751에서 사법부 재선을 허용한 헌법개정(134호)을 인도의 '기본구조 원칙'을 원용해 무효화하며 '법원 관련 개정은 법원이 발의해야 한다'는 기준을 세운 것을 judicial self-dealing으로 비판한 영문 칼럼.",
-      "url": "https://verfassungsblog.de/new-delhi-in-brasilia/",
-      "status": "읽기 전"
     }
   ],
   "articles": [
+    {
+      "id": "h20261209_1",
+      "title": "민주 '曺 탄핵안' 오늘 발의…\"이번 주 지체없이 추진\"",
+      "publisher": "연합뉴스TV",
+      "date": "2026-12-09",
+      "sub": "정치 · 탄핵소추",
+      "summary": "민주당이 12/8 심야 최고위에서 법제사법위원회 회부 없이 본회의 직행으로 방침을 확정하고 소추안을 12/9 발의. 12·3 계엄 당일 사법권 수호 부재, 이재명 대통령 선거법 사건 소송지휘권 남용 등 6가지 사유. 9일 오후 본회의 보고 뒤 이르면 10일 표결.",
+      "url": "https://www.yna.co.kr/view/MYH20261209000200038",
+      "status": "읽기 전"
+    },
+    {
+      "id": "n20261209_1",
+      "title": "한국서 태어나도 출생신고 못 하는 아이들…언제까지 외면하나?",
+      "publisher": "리얼아젠다",
+      "date": "2026-12-08",
+      "sub": "출생등록·아동권",
+      "summary": "국회입법조사처 보고서가 헌재 2026-08-27 외국인 아동 출생등록 입법부작위 위헌 결정을 근거로 조속 입법을 촉구. 보편적 출생등록과 출입국 단속과의 분리, 다국어 안내·전담 공무원 등 제도 설계를 제안했다.",
+      "url": "https://realagenda.co.kr/View.aspx?No=4347872",
+      "status": "읽기 전"
+    },
+    {
+      "id": "n20261209_2",
+      "title": "정계선 헌법재판관, 호주 '아시아 헌법학 포럼'서 기조연설",
+      "publisher": "파이낸셜뉴스",
+      "date": "2026-12-08",
+      "sub": "헌법재판",
+      "summary": "멜버른대 로스쿨에서 열린 제11회 아시아헌법학 포럼에서 '변화하는 세계에서의 대한민국 헌법재판소: 역할과 독립성'을 주제로 기조연설. 기후위기·사회적 소수자 기본권 결정, 대통령 탄핵심판, 올해 3월 도입된 재판소원제도를 언급했다.",
+      "url": "https://www.fnnews.com/news/202612081357006008",
+      "status": "읽기 전"
+    },
     {
       "id": "n20261208_1",
       "title": "결혼은 선택, 동거는 현실… 비혼 동거를 따라가지 못하는 법",
@@ -1061,36 +1091,6 @@
       "sub": "평등법·인권",
       "summary": "평등법이 없어도 인권위법상 '가족 형태·성적 지향' 차별 진정이 가능하지만 1년 시한과 비강제 권고의 한계가 있어 제정 논의가 이어지고 있다.",
       "url": "https://www.peoplesociety.kr/news/578812",
-      "status": "읽기 전"
-    },
-    {
-      "id": "h20261208_1",
-      "title": "LG엔솔, 사이버공격에 초유의 공장 셧다운 후 재가동 수순",
-      "publisher": "연합뉴스",
-      "date": "2026-12-07",
-      "sub": "경제 · 사이버공격",
-      "summary": "랜섬웨어로 추정되는 공격으로 전 세계 생산시설 15곳의 가동을 중단했다가 약 32시간 만에 미국 7곳부터 순차 재가동에 들어가 총 10곳이 생산을 재개했다. 기술·정보 탈취나 제어권 상실은 없는 것으로 자체 조사됐다.",
-      "url": "https://www.yna.co.kr/view/AKR20261207138751003",
-      "status": "읽기 전"
-    },
-    {
-      "id": "n20261207_1",
-      "title": "임신중지약 도입 앞서 \"의료진·환자 모두 지킬 진료지침 필요\"",
-      "publisher": "한겨레",
-      "date": "2026-12-06",
-      "sub": "재생산권·의료",
-      "summary": "식약처의 '미프지미소' 허가 심사를 앞두고 의료계·시민단체가 표준진료지침과 원내 처방 원칙 재검토를 촉구했습니다.",
-      "url": "https://www.hani.co.kr/arti/society/women/1290742.html",
-      "status": "읽기 전"
-    },
-    {
-      "id": "n20261207_2",
-      "title": "외국인 없음 마을 멈추는데…아파트엔 '외국인 숙소 거절' 현수막",
-      "publisher": "중앙일보",
-      "date": "2026-12-06",
-      "sub": "다문화·차별",
-      "summary": "청주시 외국인 주민 10년 이상 체류 희망자 38%가 차별을 경험했고, 결혼이민자 차별 경험률은 42.3%에 달한 실태조사가 나왔습니다.",
-      "url": "https://www.joongang.co.kr/article/25485122",
       "status": "읽기 전"
     }
   ]
