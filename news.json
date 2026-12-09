@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "date": "2026-12-09",
-  "updatedAt": "2026-12-09T05:32:17+09:00",
+  "date": "2026-12-10",
+  "updatedAt": "2026-12-10T05:29:04+09:00",
   "counts": {
     "cases": 100,
     "casesUnread": 100,
@@ -1012,6 +1012,16 @@
   ],
   "eng": [
     {
+      "id": "n20261210_en1",
+      "title": "Democratic Self-Defence at Europe's Borders — The Strasbourg Court's Response to the Instrumentalisation of Migration",
+      "publisher": "Verfassungsblog",
+      "date": "2026-12-09",
+      "sub": "영어 칼럼",
+      "summary": "이주민 도구화에 맞선 유럽인권재판소의 '민주적 자기방어' 법리 — 2026-11-24 대재판부 H.M.M.(라트비아)·A.R.(폴란드)·C.O.C.G.(리투아니아) 판단에서 절차적 의무를 확장한 대신 실체적 보장이 약화될 위험을 분석한다.",
+      "url": "https://verfassungsblog.de/democratic-self-defence-at-europes-borders/",
+      "status": "읽기 전"
+    },
+    {
       "id": "n20261209_en1",
       "title": "Protecting Children Without Silencing Them: The Right to Internet Access in India's Digital Age",
       "publisher": "Oxford Human Rights Hub",
@@ -1030,19 +1040,39 @@
       "summary": "영국 추밀원 사법위원회가 트리니다드토바고의 동성 성관계 처벌 조항을 권리장전 위반으로 판단해 카리브해 첫 LGBTQI+ 권리 인정 판결을 내렸다.",
       "url": "https://ohrh.law.ox.ac.uk/privy-council-ruling-on-decriminalisation-of-same-sex-intimacy-in-trinidad-and-tobago-overdue-first-step/",
       "status": "읽기 전"
-    },
-    {
-      "id": "n20261207_en1",
-      "title": "First-Ever Recognition of Same-Sex Marriage Concluded Abroad in Japan: Kōbe Family Court",
-      "publisher": "Conflict of Laws",
-      "date": "2026-12-05",
-      "sub": "영어 칼럼",
-      "summary": "일본 고베 가정재판소가 해외에서 체결된 동성혼을 처음 인정하면서 일본 헌법 제24조의 '양성' 해석과 민법·공서양속 조항을 어떻게 풀었는지 분석한 판결 해설입니다.",
-      "url": "https://conflictoflaws.net/2026/first-ever-recognition-of-same-sex-marriage-concluded-abroad-in-japan-kobe-family-court-amagasaki-branch-decision-of-1-december-2026-case-no-reiwa-5-2023-454/",
-      "status": "읽기 전"
     }
   ],
   "articles": [
+    {
+      "id": "n20261210_1",
+      "title": "법무부, 22대 국회 차별금지법안에 “원칙적 공감”…입법 지원 의견 제출",
+      "publisher": "아이뉴스24",
+      "date": "2026-12-09",
+      "sub": "차별금지법",
+      "summary": "성적지향·성별정체성을 차별금지 사유로 긍정하고 헌법 제11조 평등원칙과 2024년 대법원 동성 동반자 건보 판결을 근거로 입법 지원 의견을 제출했다. 종교단체 예외 규정의 범위·요건 구체화와 인권위 시정명령 권한에는 신중 검토를 요구했다.",
+      "url": "https://www.inews24.com/view/2035571",
+      "status": "읽기 전"
+    },
+    {
+      "id": "n20261210_2",
+      "title": "낙태죄 헌법불합치 7년 만에 '먹는 임신중지약' 정식 허가",
+      "publisher": "연합뉴스",
+      "date": "2026-12-09",
+      "sub": "헌법불합치·임신중지",
+      "summary": "식약처가 임신 9주 이내 '미프지미소정'을 정식 허가했으나 모자보건법 등 입법 공백과 미성년자 보호자 동의 검토 과제가 남아 있다.",
+      "url": "https://www.yna.co.kr/view/AKR20261209055051017",
+      "status": "읽기 전"
+    },
+    {
+      "id": "h20261210_1",
+      "title": "삼성전자, 美 데이터센터 냉각 '모덱서스' 145억 달러 인수 — 역대 최대 M&A",
+      "publisher": "연합뉴스",
+      "date": "2026-12-09",
+      "sub": "경제 · M&A",
+      "summary": "삼성전자가 12/9 임시 이사회에서 미국 데이터센터 냉각·공조업체 모덱서스 솔루션스 지분 100%를 144억6천만 달러(약 19조200억원)에 인수하기로 승인했습니다. 2017년 하만(80억 달러)의 1.8배로 역대 최대 M&A이며, 보유 현금으로 충당해 내년 3분기 인수 절차를 마무리합니다.",
+      "url": "https://www.yna.co.kr/view/AKR20261209022752003",
+      "status": "읽기 전"
+    },
     {
       "id": "h20261209_1",
       "title": "민주 '曺 탄핵안' 오늘 발의…\"이번 주 지체없이 추진\"",
@@ -1061,36 +1091,6 @@
       "sub": "출생등록·아동권",
       "summary": "국회입법조사처 보고서가 헌재 2026-08-27 외국인 아동 출생등록 입법부작위 위헌 결정을 근거로 조속 입법을 촉구. 보편적 출생등록과 출입국 단속과의 분리, 다국어 안내·전담 공무원 등 제도 설계를 제안했다.",
       "url": "https://realagenda.co.kr/View.aspx?No=4347872",
-      "status": "읽기 전"
-    },
-    {
-      "id": "n20261209_2",
-      "title": "정계선 헌법재판관, 호주 '아시아 헌법학 포럼'서 기조연설",
-      "publisher": "파이낸셜뉴스",
-      "date": "2026-12-08",
-      "sub": "헌법재판",
-      "summary": "멜버른대 로스쿨에서 열린 제11회 아시아헌법학 포럼에서 '변화하는 세계에서의 대한민국 헌법재판소: 역할과 독립성'을 주제로 기조연설. 기후위기·사회적 소수자 기본권 결정, 대통령 탄핵심판, 올해 3월 도입된 재판소원제도를 언급했다.",
-      "url": "https://www.fnnews.com/news/202612081357006008",
-      "status": "읽기 전"
-    },
-    {
-      "id": "n20261208_1",
-      "title": "결혼은 선택, 동거는 현실… 비혼 동거를 따라가지 못하는 법",
-      "publisher": "펍뉴스",
-      "date": "2026-12-07",
-      "sub": "가족다양성",
-      "summary": "비혼 동거 가구 17만 4천 가구 시대에도 의료 결정·상속·재산분할의 법적 보호가 비어 있어 생활동반자 관계 포용 입법이 시급하다는 분석.",
-      "url": "https://pubnews.co.kr/nonmarital-cohabitation-legal-rights/",
-      "status": "읽기 전"
-    },
-    {
-      "id": "n20261208_2",
-      "title": "[심층분석] 차별당했는데 어디에 호소해야 하나…인권위 진정부터 평등법까지",
-      "publisher": "피플소사이어티",
-      "date": "2026-12-07",
-      "sub": "평등법·인권",
-      "summary": "평등법이 없어도 인권위법상 '가족 형태·성적 지향' 차별 진정이 가능하지만 1년 시한과 비강제 권고의 한계가 있어 제정 논의가 이어지고 있다.",
-      "url": "https://www.peoplesociety.kr/news/578812",
       "status": "읽기 전"
     }
   ]
