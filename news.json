@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "date": "2026-12-10",
-  "updatedAt": "2026-12-10T05:29:04+09:00",
+  "date": "2026-12-11",
+  "updatedAt": "2026-12-11T05:29:41+09:00",
   "counts": {
     "cases": 100,
     "casesUnread": 100,
@@ -1012,6 +1012,16 @@
   ],
   "eng": [
     {
+      "id": "n20261211_en1",
+      "title": "Presidential Powers and the Oath of Constitutional Judges in Poland",
+      "publisher": "IACL-AIDC Blog",
+      "date": "2026-12-10",
+      "sub": "영어 칼럼",
+      "summary": "대통령이 당선된 헌법재판관의 선서 수령을 거부해 취임을 막을 수 있는지, 베니스위원회 최근 의견을 통해 폴란드 선서 분쟁과 대통령 권한의 한계를 검토.",
+      "url": "https://blog-iacl-aidc.org/2026-posts/2026/12/10/presidential-powers-and-the-oath-of-constitutional-judges-in-poland",
+      "status": "읽기 전"
+    },
+    {
       "id": "n20261210_en1",
       "title": "Democratic Self-Defence at Europe's Borders — The Strasbourg Court's Response to the Instrumentalisation of Migration",
       "publisher": "Verfassungsblog",
@@ -1030,19 +1040,39 @@
       "summary": "인도 대법원이 인터넷 접근·이용권을 헌법 제21조·제19조(1)(a)의 기본권으로 인정하고, 아동 성착취물 대응에서 아동의 인터넷 접근을 원천 차단하는 방식을 배격한 판단(2026-10-15 Just Rights for Children Alliance v S Harish)을 분석.",
       "url": "https://ohrh.law.ox.ac.uk/protecting-children-without-silencing-them-the-right-to-internet-access-in-indias-digital-age/",
       "status": "읽기 전"
-    },
-    {
-      "id": "n20261208_en1",
-      "title": "Privy Council ruling on decriminalisation of same-sex intimacy in Trinidad and Tobago: overdue first step",
-      "publisher": "Oxford Human Rights Hub",
-      "date": "2026-12-07",
-      "sub": "영어 칼럼",
-      "summary": "영국 추밀원 사법위원회가 트리니다드토바고의 동성 성관계 처벌 조항을 권리장전 위반으로 판단해 카리브해 첫 LGBTQI+ 권리 인정 판결을 내렸다.",
-      "url": "https://ohrh.law.ox.ac.uk/privy-council-ruling-on-decriminalisation-of-same-sex-intimacy-in-trinidad-and-tobago-overdue-first-step/",
-      "status": "읽기 전"
     }
   ],
   "articles": [
+    {
+      "id": "h20261211_1",
+      "title": "뉴욕증시, 추가 긴축·AI 투자 불안에 장중 2%대 급락",
+      "publisher": "연합뉴스",
+      "date": "2026-12-11",
+      "sub": "경제 · 증시",
+      "summary": "미 11월 CPI 전년비 3.7%·근원 2.9%로 1월 추가 인상 확률 75.8%. 엔비디아 투자 AI 데이터센터 업체 엔스케일이 자금난으로 웨스트버지니아 데이터센터 공사 중단. 다우 -2.79%·S&P -2.61%·나스닥 -2.76% 장중.",
+      "url": "https://www.yna.co.kr/view/AKR20261211006300072",
+      "status": "읽기 전"
+    },
+    {
+      "id": "n20261211_1",
+      "title": "일본 첫 동성결혼 인정…한국은 해외 결혼도 불인정",
+      "publisher": "허프포스트코리아",
+      "date": "2026-12-10",
+      "sub": "가족구성권",
+      "summary": "고베 가정재판소가 외국에서 성립한 동성혼을 일본 법률상 유효하다고 인정한 첫 결정(12/1)을 한국과 비교. 한국은 전주 완산구청 혼인신고 불수리·동성 배우자 F-6 비자 불허, 서울중앙지법은 '사실혼 유사 생활공동체' 위자료 1,000만 원 판결. 일본 최고재판소는 2027년 3월 24일 변론을 열고 첫 헌법 판단을 내릴 예정.",
+      "url": "https://huffingtonpost.kr/article/262830",
+      "status": "읽기 전"
+    },
+    {
+      "id": "n20261211_2",
+      "title": "제주평화인권헌장 선포 1년…이제는 인권 '선언'에서 '일상'으로",
+      "publisher": "한겨레",
+      "date": "2026-12-10",
+      "sub": "차별·인권",
+      "summary": "세계 인권의 날 1주년. 10장 40조 헌장은 원안의 '성별 정체성'이 보수 기독교 반발로 빠지고 '성적 지향'만 남았고, 조사·구제 전담기구가 없어 실효성 논란. 시민사회는 인권조례 개정·인권보호관 신설(2027 예정)을 요구.",
+      "url": "https://www.hani.co.kr/arti/area/jeju/1291416.html",
+      "status": "읽기 전"
+    },
     {
       "id": "n20261210_1",
       "title": "법무부, 22대 국회 차별금지법안에 “원칙적 공감”…입법 지원 의견 제출",
@@ -1061,36 +1091,6 @@
       "sub": "헌법불합치·임신중지",
       "summary": "식약처가 임신 9주 이내 '미프지미소정'을 정식 허가했으나 모자보건법 등 입법 공백과 미성년자 보호자 동의 검토 과제가 남아 있다.",
       "url": "https://www.yna.co.kr/view/AKR20261209055051017",
-      "status": "읽기 전"
-    },
-    {
-      "id": "h20261210_1",
-      "title": "삼성전자, 美 데이터센터 냉각 '모덱서스' 145억 달러 인수 — 역대 최대 M&A",
-      "publisher": "연합뉴스",
-      "date": "2026-12-09",
-      "sub": "경제 · M&A",
-      "summary": "삼성전자가 12/9 임시 이사회에서 미국 데이터센터 냉각·공조업체 모덱서스 솔루션스 지분 100%를 144억6천만 달러(약 19조200억원)에 인수하기로 승인했습니다. 2017년 하만(80억 달러)의 1.8배로 역대 최대 M&A이며, 보유 현금으로 충당해 내년 3분기 인수 절차를 마무리합니다.",
-      "url": "https://www.yna.co.kr/view/AKR20261209022752003",
-      "status": "읽기 전"
-    },
-    {
-      "id": "h20261209_1",
-      "title": "민주 '曺 탄핵안' 오늘 발의…\"이번 주 지체없이 추진\"",
-      "publisher": "연합뉴스TV",
-      "date": "2026-12-09",
-      "sub": "정치 · 탄핵소추",
-      "summary": "민주당이 12/8 심야 최고위에서 법제사법위원회 회부 없이 본회의 직행으로 방침을 확정하고 소추안을 12/9 발의. 12·3 계엄 당일 사법권 수호 부재, 이재명 대통령 선거법 사건 소송지휘권 남용 등 6가지 사유. 9일 오후 본회의 보고 뒤 이르면 10일 표결.",
-      "url": "https://www.yna.co.kr/view/MYH20261209000200038",
-      "status": "읽기 전"
-    },
-    {
-      "id": "n20261209_1",
-      "title": "한국서 태어나도 출생신고 못 하는 아이들…언제까지 외면하나?",
-      "publisher": "리얼아젠다",
-      "date": "2026-12-08",
-      "sub": "출생등록·아동권",
-      "summary": "국회입법조사처 보고서가 헌재 2026-08-27 외국인 아동 출생등록 입법부작위 위헌 결정을 근거로 조속 입법을 촉구. 보편적 출생등록과 출입국 단속과의 분리, 다국어 안내·전담 공무원 등 제도 설계를 제안했다.",
-      "url": "https://realagenda.co.kr/View.aspx?No=4347872",
       "status": "읽기 전"
     }
   ]
