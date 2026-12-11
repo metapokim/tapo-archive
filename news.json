@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "date": "2026-12-11",
-  "updatedAt": "2026-12-11T05:29:41+09:00",
+  "date": "2026-12-12",
+  "updatedAt": "2026-12-12T05:30:25+09:00",
   "counts": {
     "cases": 100,
     "casesUnread": 100,
@@ -1012,6 +1012,16 @@
   ],
   "eng": [
     {
+      "id": "n20261212_en1",
+      "title": "Why the Court of Justice Should Say Yes to EU Accession to the ECHR — A Reply to Graham Butler on Opinion 1/25",
+      "publisher": "Verfassungsblog",
+      "date": "2026-12-11",
+      "sub": "영어 칼럼",
+      "summary": "EU 사법재판소(CJEU)의 ECHR 가입 심사(Opinion 1/25)를 앞두고, 공동외교안보정책(CFSP)의 사법 공백은 2024년 판례로 이미 좁혀졌으므로 조약 개정 없이도 가입을 승인해야 한다고 논증한 글.",
+      "url": "https://verfassungsblog.de/yes-to-eu-accession-to-the-echr/",
+      "status": "읽기 전"
+    },
+    {
       "id": "n20261211_en1",
       "title": "Presidential Powers and the Oath of Constitutional Judges in Poland",
       "publisher": "IACL-AIDC Blog",
@@ -1030,19 +1040,39 @@
       "summary": "이주민 도구화에 맞선 유럽인권재판소의 '민주적 자기방어' 법리 — 2026-11-24 대재판부 H.M.M.(라트비아)·A.R.(폴란드)·C.O.C.G.(리투아니아) 판단에서 절차적 의무를 확장한 대신 실체적 보장이 약화될 위험을 분석한다.",
       "url": "https://verfassungsblog.de/democratic-self-defence-at-europes-borders/",
       "status": "읽기 전"
-    },
-    {
-      "id": "n20261209_en1",
-      "title": "Protecting Children Without Silencing Them: The Right to Internet Access in India's Digital Age",
-      "publisher": "Oxford Human Rights Hub",
-      "date": "2026-12-08",
-      "sub": "영어 칼럼",
-      "summary": "인도 대법원이 인터넷 접근·이용권을 헌법 제21조·제19조(1)(a)의 기본권으로 인정하고, 아동 성착취물 대응에서 아동의 인터넷 접근을 원천 차단하는 방식을 배격한 판단(2026-10-15 Just Rights for Children Alliance v S Harish)을 분석.",
-      "url": "https://ohrh.law.ox.ac.uk/protecting-children-without-silencing-them-the-right-to-internet-access-in-indias-digital-age/",
-      "status": "읽기 전"
     }
   ],
   "articles": [
+    {
+      "id": "n20261212_1",
+      "title": "\"응급실에선 남이고 병동에선 배우자\"…동성부부가 겪는 일상의 차별",
+      "publisher": "울산저널",
+      "date": "2026-12-11",
+      "sub": "혼인평등 · 생활동반자법",
+      "summary": "세계인권선언 78주년 울산대 인권토크콘서트에서 혼인평등소송 원고 등이 응급실 수술 동의서 불가·구청 혼인신고 창구 거부 등 동성부부의 일상 차별과 생활동반자법의 한계를 증언했다.",
+      "url": "https://www.usjournal.kr/news/newsview.php?ncode=1065561765632651",
+      "status": "읽기 전"
+    },
+    {
+      "id": "n20261212_2",
+      "title": "국적 취득 전엔 지원 '사각지대'…전진숙, 아동 복지 3법 발의",
+      "publisher": "베타뉴스",
+      "date": "2026-12-11",
+      "sub": "가족다양성 · 사회보장",
+      "summary": "전진숙 의원이 한국인 부모와 친자관계가 확인된 국적 미취득 아동과 양육 부모를 기초생활보장·의료급여·긴급복지 대상에 포함하는 '아동 복지 3법' 개정안을 대표발의했다.",
+      "url": "https://www.betanews.net/article/view/beta202612110069",
+      "status": "읽기 전"
+    },
+    {
+      "id": "h20261212_1",
+      "title": "허울만 남는 日 비핵 원칙…\"갖지도, 만들지도 않되 반입은 예외\"",
+      "publisher": "서울신문",
+      "date": "2026-12-11",
+      "sub": "국제 · 일본",
+      "summary": "일본 다카이치 정권이 유사시 핵 탑재 함정 일시 기항·영역 통과를 예외로 인정하는 내용을 국가안보전략(NSS) 개정 초안에 명문화하기로 해 59년 비핵 3원칙 후퇴 논란이 일고 있다.",
+      "url": "https://www.seoul.co.kr/news/international/japan/2026/12/11/20261211011007",
+      "status": "읽기 전"
+    },
     {
       "id": "h20261211_1",
       "title": "뉴욕증시, 추가 긴축·AI 투자 불안에 장중 2%대 급락",
@@ -1061,36 +1091,6 @@
       "sub": "가족구성권",
       "summary": "고베 가정재판소가 외국에서 성립한 동성혼을 일본 법률상 유효하다고 인정한 첫 결정(12/1)을 한국과 비교. 한국은 전주 완산구청 혼인신고 불수리·동성 배우자 F-6 비자 불허, 서울중앙지법은 '사실혼 유사 생활공동체' 위자료 1,000만 원 판결. 일본 최고재판소는 2027년 3월 24일 변론을 열고 첫 헌법 판단을 내릴 예정.",
       "url": "https://huffingtonpost.kr/article/262830",
-      "status": "읽기 전"
-    },
-    {
-      "id": "n20261211_2",
-      "title": "제주평화인권헌장 선포 1년…이제는 인권 '선언'에서 '일상'으로",
-      "publisher": "한겨레",
-      "date": "2026-12-10",
-      "sub": "차별·인권",
-      "summary": "세계 인권의 날 1주년. 10장 40조 헌장은 원안의 '성별 정체성'이 보수 기독교 반발로 빠지고 '성적 지향'만 남았고, 조사·구제 전담기구가 없어 실효성 논란. 시민사회는 인권조례 개정·인권보호관 신설(2027 예정)을 요구.",
-      "url": "https://www.hani.co.kr/arti/area/jeju/1291416.html",
-      "status": "읽기 전"
-    },
-    {
-      "id": "n20261210_1",
-      "title": "법무부, 22대 국회 차별금지법안에 “원칙적 공감”…입법 지원 의견 제출",
-      "publisher": "아이뉴스24",
-      "date": "2026-12-09",
-      "sub": "차별금지법",
-      "summary": "성적지향·성별정체성을 차별금지 사유로 긍정하고 헌법 제11조 평등원칙과 2024년 대법원 동성 동반자 건보 판결을 근거로 입법 지원 의견을 제출했다. 종교단체 예외 규정의 범위·요건 구체화와 인권위 시정명령 권한에는 신중 검토를 요구했다.",
-      "url": "https://www.inews24.com/view/2035571",
-      "status": "읽기 전"
-    },
-    {
-      "id": "n20261210_2",
-      "title": "낙태죄 헌법불합치 7년 만에 '먹는 임신중지약' 정식 허가",
-      "publisher": "연합뉴스",
-      "date": "2026-12-09",
-      "sub": "헌법불합치·임신중지",
-      "summary": "식약처가 임신 9주 이내 '미프지미소정'을 정식 허가했으나 모자보건법 등 입법 공백과 미성년자 보호자 동의 검토 과제가 남아 있다.",
-      "url": "https://www.yna.co.kr/view/AKR20261209055051017",
       "status": "읽기 전"
     }
   ]
