@@ -1541,6 +1541,8 @@
   .memo-body font[size="4"],.lk-memo-body font[size="4"],.memo-rte font[size="4"],.cm-body font[size="4"]{font-size:16.5px}
   .memo-body font[size="5"],.lk-memo-body font[size="5"],.memo-rte font[size="5"],.cm-body font[size="5"]{font-size:20px}
   .st-memo:focus{background:#fff;border-color:var(--lemon-2);box-shadow:0 0 0 4px rgba(255,230,0,.24)}
+  /* 2026-12-12 — 공부 메모 안의 원문 주소(https://…)는 밑줄로 보이고 눌러서 바로 연다 */
+  .st-memo a{color:var(--green-2);text-decoration:underline;text-underline-offset:2px;cursor:pointer;-webkit-user-drag:none}
   /* 2026-11-27 — 메모 서식 바(글씨 크기 · 굵게 · 글자색 · 형광펜).
      공부 메모는 메모를 탭했을 때만, 메모 팝업에서는 늘 보인다. */
   .rte-bar{display:flex;align-items:center;gap:1px;flex-wrap:wrap;padding:3px 4px;
@@ -2573,6 +2575,7 @@
   var studyAdvisor1209Synced = false;  /* 공부 탭에 12/8 면담 뒤 정리 카드 4개(면담·공무원·영어·독일) 1회 추가 */
   var studyImpeach1210Synced = false;  /* 공부 탭에 조희대 대법원장 탄핵 일지·쟁점 카드(st20261210_1) 1회 추가 */
   var studyImpeachConst1210Synced = false;  /* 같은 카드에 '헌법학계 입장 정리' 구획과 기사 2건 연결 1회 반영 */
+  var studyPapers1212Synced = false;  /* 공부 탭에 '영어 정독 논문 3편' 카드(st20261212_1) 1회 추가 */
   /* 되살린 네 권은 다른 기기에 남은 옛 '지움' 기록이 다시 지우지 못하게 지킨다.
      은유 님이 이 기기에서 직접 지운 뒤(pinKeepOff)에는 평소대로 지운 대로 둔다. */
   var PIN_KEEP = { 'bn20261121_57': 1, 'bn20261121_58': 1, 'bn20261121_67': 1, 'bn20261121_68': 1 };
@@ -2698,46 +2701,18 @@
   /* ────────────────────────── 메모·공부 카테고리 (2026-12-12 은유 님 요청) ──────────────────────────
      "메모랑 공부는 모든 카드가 다 보이잖아, 이거 안에 카테고리 내가 추가해서 분류할 수 있게 해줄래?"
      · CAT_BASE — 탭을 처음 열었을 때의 기본 카테고리. 은유 님이 추가·지우면 state.catList 가 그 자리를 맡는다.
-     · 카드의 분류는 state.cardCat[id] 에 { n, at } 로 남긴다. 값이 없으면 아래 기본 배치(CAT_SEED → CAT_GUESS)를 쓴다.
-       기본 배치는 아는 카드 id 를 먼저 보고, 모르는 카드(새로 쓴 메모·주제)는 제목·부제의 낱말로 짐작한다.
-     · 목록에 없는 카테고리(지운 카테고리)에 놓인 카드는 '기타'로 보인다. */
-  var CAT_OTHER = '기타';
-  var CAT_BASE = {
-    memo: ['수업·강의', '논문·과제', '법·판례', '세미나·포럼', '진로·대학원', '영어·공부', '여행·일상'],
-    study: ['헌법', '가족법', '젠더', '국문학', '대학원·진로', '영어']
-  };
-  /* 처음 배치 — id 로 정확히 아는 카드 */
-  var CAT_SEED = {
-    'm20261212_1': '논문·과제', 'm20261117_2': '논문·과제', 'm20261202_1': '논문·과제',
-    'm20261116_2': '수업·강의', 'm20261119_2': '수업·강의', 'm20261119_3': '수업·강의',
-    'm20261119_4': '수업·강의', 'm20261119_5': '수업·강의',
-    'm20261105_fam1': '수업·강의', 'm20261112_fam2': '수업·강의',
-    'm20261119_fam3': '수업·강의', 'm20261126_fam4': '수업·강의',
-    'm20261029_kor0': '수업·강의', 'm20261103_kor1': '수업·강의', 'm20261105_kor2': '수업·강의',
-    'm20261110_kor3': '수업·강의', 'm20261112_kor4': '수업·강의', 'm20261117_kor5': '수업·강의',
-    'm20261124_kor6': '수업·강의', 'm20261126_kor7': '수업·강의',
-    'm20261116_1': '법·판례', 'm20261118_1': '법·판례', 'm20261119_1': '법·판례', 'm20261121_1': '법·판례',
-    'm20261129_1': '법·판례', 'm20261129_2': '법·판례', 'm20261207_1': '법·판례',
-    'mmwp6vzku': '세미나·포럼', 'mmwn6zhsm': '세미나·포럼',
-    'm20261117_1': '진로·대학원',
-    'm20261124_1': '영어·공부',
-    'm20261122_1': '여행·일상', 'm20261205_1': '여행·일상',
-    'st20261126_1': '젠더', 'st20261127_1': '가족법', 'st20261127_2': '국문학',
-    'st20261129_1': '헌법', 'st20261210_1': '헌법',
-    'st20261129_2': '대학원·진로', 'st20261207_1': '대학원·진로', 'st20261207_2': '대학원·진로',
-    'st20261209_1': '대학원·진로', 'st20261209_2': '대학원·진로', 'st20261209_4': '대학원·진로',
-    'st20261209_3': '영어'
-  };
-  /* 모르는 카드의 짐작 — 앞의 규칙이 이긴다 */
-  var CAT_GUESS = {
-    memo: [[/대학원|진학|면담|교수|유학/, '진로·대학원'], [/영어|독해|영문법/, '영어·공부'],
-           [/여행|문학기행|도쿄|일상/, '여행·일상'], [/논문|기말|과제|구상|개요|발표/, '논문·과제'],
-           [/포럼|세미나|학회|강연/, '세미나·포럼'],
-           [/강의|주차|수업|국문|문학|젠더/, '수업·강의'], [/판례|판결|법|헌법|조약/, '법·판례']],
-    study: [[/대학원|진학|면담|교수|공무원|유학|진로/, '대학원·진로'], [/영어|독해|toefl|ielts|토플|아이엘츠/i, '영어'],
-            [/헌법|헌재|탄핵|기본권/, '헌법'], [/가족법|주임법|혼인|상속|이혼/, '가족법'],
-            [/젠더|여성|가족구성|동성|퀴어/, '젠더'], [/국문|문학|소설|시가|고전/, '국문학']]
-  };
+     · 카드의 분류는 state.cardCat[id] 에 { n, at } 로 남긴다. 값이 없으면 '미분류'다.
+     · 목록에 없는 카테고리(지운 카테고리)에 놓인 카드도 '미분류'로 보인다.
+     2026-12-12 저녁 — 은유 님 "분류는 내가 할테니까 저거 다 지워줘".
+       기본 카테고리 목록과 카드 id·낱말로 짐작하던 자동 분류를 전부 없앴다. 처음에는 분류가 하나도 없고
+       (전체·미분류·+ 카테고리만), 모든 메모·공부 카드가 미분류로 뜬다. 분류는 은유 님이 직접 만든다. */
+  var CAT_OTHER = '미분류';
+  var CAT_BASE = { memo: [], study: [] };
+  /* 2026-12-12 이전 배포본이 깔아 둔 임의 분류 이름 — 저장본·Gist 에 남아 있어도 화면에 다시 올리지 않는다.
+     만든 시각(at)이 없는 이름만 걷어 내므로, 은유 님이 같은 이름으로 직접 만든 분류는 그대로 남는다. */
+  var CAT_OLD = { '수업·강의': 1, '논문·과제': 1, '법·판례': 1, '세미나·포럼': 1, '진로·대학원': 1,
+    '영어·공부': 1, '여행·일상': 1, '헌법': 1, '가족법': 1, '젠더': 1, '국문학': 1, '대학원·진로': 1,
+    '영어': 1, '기타': 1 };
   function catListOf(tab){
     var arr = state.catList ? state.catList[tab] : null, base, out = [], k;
     if (arr) return arr;                      /* [] 이면 은유 님이 모두 지운 것 */
@@ -2758,33 +2733,22 @@
     if (tab === 'memo') state.memoCat = name || '';
     else state.studyCat = name || '';
   }
-  function catTextOf(tab, it){
-    if (!it) return '';
-    return (tab === 'memo')
-      ? [it.title, it.sub, it.summary].join(' ')
-      : [it.title, it.sub].join(' ');
-  }
-  function catGuess(tab, id, text){
-    if (CAT_SEED[id]) return CAT_SEED[id];
-    var rules = CAT_GUESS[tab] || [], s = String(text || '').toLowerCase(), k;
-    for (k = 0; k < rules.length; k++) { if (rules[k][0].test(s)) return rules[k][1]; }
-    return '';
-  }
-  function catOf(tab, id, text){
+  /* 카드의 분류 — 은유 님이 배지로 고른 값만 쓴다(자동 분류 없음). 고른 적이 없으면 '' */
+  function catOf(tab, id){
     var e = state.cardCat ? state.cardCat[id] : null;
     if (e && typeof e === 'object') {
       if (Object.prototype.hasOwnProperty.call(e, 'n')) return String(e.n == null ? '' : e.n);
     } else if (typeof e === 'string') {
       return e;                              /* 옛 모양(문자열)도 받아 준다 */
     }
-    return catGuess(tab, id, text);
+    return '';
   }
   function catShown(tab, name){
     return (name && catNames(tab).indexOf(name) >= 0) ? name : CAT_OTHER;
   }
   function catOfCard(tab, it){
     if (!it) return CAT_OTHER;
-    return catShown(tab, catOf(tab, it.id, catTextOf(tab, it)));
+    return catShown(tab, catOf(tab, it.id));
   }
   function putCardCat(id, name, at){
     if (!state.cardCat) state.cardCat = {};
@@ -2848,18 +2812,16 @@
     return h;
   }
   function catTab(v){ return (v === 'study') ? 'study' : 'memo'; }
-  /* 메모·공부 작성 창의 카테고리 선택지 — 새로 쓸 때는 '자동'(제목으로 짐작)을 맨 앞에 둔다 */
-  function fillCatSelect(sel, tab, cur, auto){
+  /* 메모·공부 작성 창의 카테고리 선택지 — 자동 분류를 없앴으므로 '미분류'와 은유 님이 만든 분류만 둔다 */
+  function fillCatSelect(sel, tab, cur){
     if (!sel) return;
     var names = catNames(catTab(tab)).concat([CAT_OTHER]), h = '', k, hit = false;
-    if (auto) h += '<option value="__auto">자동 — 제목을 보고 분류</option>';
     for (k = 0; k < names.length; k++) {
       h += '<option value="' + esc(names[k]) + '">' + esc(names[k]) + '</option>';
       if (names[k] === cur) hit = true;
     }
     sel.innerHTML = h;
-    if (auto && (!cur || cur === CAT_OTHER)) sel.value = '__auto';
-    else sel.value = hit ? cur : CAT_OTHER;
+    sel.value = hit ? cur : CAT_OTHER;
   }
   /* 새로 쓸 때 미리 골라 둠 분류 — 지금 보고 있는 카테고리(전체면 기타) */
   function defaultNewCat(tab){
@@ -2997,7 +2959,8 @@
         e = arr[k];
         name = (e && typeof e === 'object') ? String(e.n == null ? '' : e.n) : String(e == null ? '' : e);
         at = (e && typeof e === 'object') ? String(e.at || '') : '';
-        if (name && name !== CAT_OTHER) out.push({ n: name, at: at });
+        /* 이전 배포본이 깔아 둔 임의 분류(만든 시각 없음)는 되살리지 않는다 */
+        if (name && name !== CAT_OTHER && !(CAT_OLD[name] && !at)) out.push({ n: name, at: at });
       }
       state.catList[tab] = out;
     });
@@ -3061,6 +3024,7 @@
           name = (e && typeof e === 'object') ? String(e.n == null ? '' : e.n) : String(e == null ? '' : e);
           at = (e && typeof e === 'object') ? String(e.at || '') : '';
           if (!name || name === CAT_OTHER || have[name]) continue;
+          if (CAT_OLD[name] && !at) continue;      /* 이전 배포본의 임의 분류는 다른 기기에서 와도 두지 않는다 */
           if (dl[name] && String(dl[name]) >= at) continue;
           list.push({ n: name, at: at });
           have[name] = 1; tabChanged = true;
@@ -3249,7 +3213,8 @@
     studyAdvisor1209: '2026-12-09T08:20:00.000Z', /* 공부 탭에 12/8 면담 결과·2027 공무원 시험·영어 로드맵·독일 유학 카드 4개 추가 배포(2026-12-09 17:20 KST) */
     loanBought1210: '2026-12-10T11:55:00.000Z', /* 성곡도서관 대출로 읽던 《가족신분사회》를 알라딘 소장 구매로 바꿔 서재 카드로 전환 배포(2026-12-10 20:55 KST) */
     studyImpeach1210: '2026-12-10T13:20:00.000Z' /* 공부 탭에 조희대 대법원장 탄핵 일지·쟁점 카드(st20261210_1) 추가 배포(2026-12-10 22:20 KST) */,
-    studyImpeachConst1210: '2026-12-10T13:40:00.000Z' /* 같은 카드에 헌법학계 입장 정리 구획과 기사 2건(n20261205_2·n20261206_1) 연결 배포(2026-12-10 22:40 KST) */
+    studyImpeachConst1210: '2026-12-10T13:40:00.000Z' /* 같은 카드에 헌법학계 입장 정리 구획과 기사 2건(n20261205_2·n20261206_1) 연결 배포(2026-12-10 22:40 KST) */,
+    studyPapers1212: '2026-12-12T14:10:00.000Z' /* 공부 탭에 영어 정독 논문 3편 카드(st20261212_1) 추가 배포(2026-12-12 23:10 KST) */
   };
   function migTouch(it, stamp){
     if (!it) return;
@@ -4097,6 +4062,31 @@
   })();
 
 
+  /* ── 2026-12-12 은유 님 요청 — 영어 8개월 반 트래커 3단계(6~8월)의 무료 공개 논문 3편을 아카이브에도 모아 둔다.
+     카드 본문의 https:// 주소는 그릴 때마다 링크로 바뀌어 눌러서 원문을 바로 열 수 있다.
+     (2026-12-12 세 주소 모두 브라우저로 열리는 것을 확인 — NLSIR PDF 13면 · I·CON 461~465면 · Ohio State L.J. PDF 62면) */
+  var STUDY_PAPERS_MEMO1212 = [
+    '[영어 정독 논문 3편 · 6~8월 · 모두 무료 원문]',
+    '영어 8개월 반 로드맵 3단계(원서 정독)에 넣은 글 셋. 비싼 단행본 《Responsive Judicial Review》 대신 무료로 전문을 볼 수 있는 논문으로 잡았다',
+    '',
+    '1) Rosalind Dixon, "In Defense of Responsive Judicial Review"',
+    '· National Law School of India Review 34(2), 2023 · 13면 PDF',
+    "· 사법심사론의 핵심. 딕슨이 같은 제목의 책(OUP 2023)에서 편 내용을 논문 한 편으로 압축했다 — 사법부가 민주적 정치와 어떻게 대화하며 심사해야 하는지를 'responsive'라는 말로 정리한다",
+    'https://repository.nls.ac.in/cgi/viewcontent.cgi?article=1407&context=nlsir',
+    '',
+    '2) Chao-ju Chen, "Single equality in the age of marriage equality"',
+    '· International Journal of Constitutional Law(I·CON) 18(2), 2020 · 461~465면 · 무료 공개',
+    "· 혼인 평등을 넘어 '하나의 평등'으로. 혼인을 이상적 가족 형태로 헌법화하는 흐름을 비판하며, 혼인·관계·가족·부모 여부와 무관한 평등(single equality)을 주장한다 — 가족구성권·생활동반자법 논의에 바로 닿는 글",
+    'https://academic.oup.com/icon/article/18/2/461/5880185',
+    '',
+    '3) Susan Frelich Appleton, "Obergefell’s Liberties: All in the Family"',
+    '· Ohio State Law Journal, 2018 · 62면 PDF',
+    "· 가족법과 헌법적 자유·평등권이 만나는 지점. 오버게펠(Obergefell) 판결이 연 '가족의 자유'를 네 가지 독법으로 나눠 읽고, 헌법의 자유 판결이 가족법을 어떻게 바꾸는지를 본다",
+    'https://williamsinstitute.law.ucla.edu/wp-content/uploads/Obergefell%E2%80%99s-Liberties-All-in-the-Family.pdf',
+    '',
+    '※ 셋 다 출판사·기관이 무료로 공개한 원문이다. PDF는 폰에서 바로 열리고, I·CON 글은 페이지에서 전문을 볼 수 있다'
+  ].join('\n');
+
   var STUDY_SEED = [{
     id: 'st20261125_1',
     title: '로힝야',
@@ -4224,6 +4214,16 @@
       memo: STUDY_IMPEACH_MEMO1210F,
       created: '2026-12-10T13:10:00.000Z',
       updated: '2026-12-10T13:40:00.000Z'
+    }, {
+      /* 2026-12-12 은유 님 요청 — "영어 저 논문들 아카이빙 탭에도 넣어줘!"
+         영어 트래커 3단계의 무료 논문 3편을 제목·저자·핵심 설명·원문 링크로 모은 카드. */
+      id: 'st20261212_1',
+      title: '📘 영어 정독 논문 3편 (6~8월 · 무료 원문)',
+      sub: 'Dixon 사법심사 · Chen 혼인 평등을 넘은 평등 · Appleton 가족의 자유 — 셋 다 무료 원문',
+      linkedIds: [],
+      memo: STUDY_PAPERS_MEMO1212,
+      created: '2026-12-12T14:10:00.000Z',
+      updated: '2026-12-12T14:10:00.000Z'
     }];
 
   /* 2026-11-29 — 공부 카드 순서: state.study 배열은 그대로 두고, 길게 눌러 옮긴
@@ -4767,6 +4767,17 @@
     window.visualViewport.addEventListener('resize', function(){ if (rteFloatIsOn()) rteFloatPlace(); });
     window.visualViewport.addEventListener('scroll', function(){ if (rteFloatIsOn()) rteFloatPlace(); });
   }
+  /* 2026-12-12 — 공부 메모의 https:// 주소를 카드 안에서 눌러 바로 열 수 있게 링크로 그린다.
+     주소는 평문 memo 에 그대로 남아 있으므로 메모를 고친 뒤에도 다시 그릴 때마다 링크가 살아난다. */
+  function studyMemoLinkHTML(txt){
+    var s = esc(String(txt == null ? '' : txt));
+    s = s.replace(/(https?:\/\/[^\s<>"']+)/g, function(u){
+      var tail = '';
+      while (u.length && /[.,:!?]$/.test(u)) { tail = u.slice(-1) + tail; u = u.slice(0, -1); }
+      return '<a href="' + u + '" target="_blank" rel="noopener noreferrer">' + u + '</a>' + tail;
+    });
+    return s.replace(/\n/g, '<br>');
+  }
   function studyCardHTML(t){
     var made = studyDate(t.created), upd = studyDate(t.updated);
     var when = made ? ('만든 날 ' + made + (upd && upd !== made ? ' · 고침 ' + upd : '')) : '';
@@ -4795,7 +4806,7 @@
     h += '<div class="st-memo" id="stm-' + esc(t.id) + '" data-study-memo="' + esc(t.id) + '"'
       + ' contenteditable="true" role="textbox" aria-multiline="true" aria-labelledby="stml-' + esc(t.id) + '"'
       + ' spellcheck="false" data-ph="읽은 것 · 질문 · 다음에 볼 것을 적어 두세요. 입력하면 자동 저장됩니다.">'
-      + (stRteSanitizeHtml(t.memoHtml || '') || esc(t.memo)) + '</div>';
+      + (stRteSanitizeHtml(t.memoHtml || '') || studyMemoLinkHTML(t.memo)) + '</div>';
     h += '<button class="st-toggle" type="button" data-act="study-fold" aria-expanded="' + (open ? 'true' : 'false')
       + '" aria-controls="' + esc(boxId) + '" title="' + (open ? '자료 목록 접기' : '자료 목록 펼치기') + '">'
       + '자료 ' + n + '건 <span class="tri" aria-hidden="true">' + (open ? '▴' : '▾') + '</span></button>';
@@ -6793,6 +6804,28 @@
       studyImpeach1210Synced = true;
     }
 
+    /* 2026-12-12 — 공부 탭에 영어 정독 논문 3편 카드(st20261212_1)를 한 번 추가한다.
+       이미 같은 id나 같은 이름의 주제를 만들어 둔 기기는 새로 만들지 않는다(멱등). */
+    if (!(ui && ui.studyPapers20261212)) {
+      var spDef = null, spK;
+      for (spK = 0; spK < STUDY_SEED.length; spK++) {
+        if (STUDY_SEED[spK].id === 'st20261212_1') { spDef = STUDY_SEED[spK]; break; }
+      }
+      var spIt = studyById('st20261212_1');
+      if (!spIt && spDef && state.deleted.indexOf('st20261212_1') < 0) {
+        spIt = studyTwin(spDef.title);
+        if (spIt) {
+          if (studyAdopt(spIt, spDef)) loadChanged = true;
+        } else {
+          state.study.push(studyNorm(spDef));
+          spIt = studyById('st20261212_1');
+          loadChanged = true;
+        }
+      }
+      if (spIt && String(spIt.updated || '') < MIG_STAMP.studyPapers1212) spIt.updated = MIG_STAMP.studyPapers1212;
+      studyPapers1212Synced = true;
+    }
+
     /* 2026-12-10 — 위 카드를 이미 열어 본 기기의 저장본에 '헌법학계 입장 정리' 구획과
        기사·뉴스레터의 관련 기사 2건 연결을 한 번 반영한다.
        본문은 은유 님이 공부 메모를 손대지 않은 카드에만 넣는다 — 서식 편집 흔적(memoHtml)이 있거나
@@ -6850,7 +6883,7 @@
     /* 전체·메모는 필터 줄을 감추므로, 그 상태에선 서가 필터를 꺼 둔다(보이지 않는 필터 방지) */
     if (state.cat !== 'book') state.own = 'all';
 
-    if (backup2Synced || notebookCoversSynced || notebookSynced || bjSynced || forumSynced || posterSynced || booksShelfSynced || bookReworkSynced || libSubMemoSynced || ynaSynced || ynaSubSynced || gradAdmSynced || caseNotesSynced || hdMemoSynced || hdMemoSynced2 || mediaSplitSynced || ewhaSynced || briefMeetSynced || briefMeetMoveSynced || settopSynced || bp68SplitSynced || bookSync22 || pinInfoSynced || pinFixSynced || bookFix22bSynced || poemPubSynced || playGenreSynced || userBooks24Synced || engKindSynced || engKind29Synced || pdfCard26Synced || pdfCard26_9pSynced || genderScriptSynced || pdfCard26_10pSynced || genderScript28Synced || genderScript28bSynced || courseMemos27Synced || jaimMemoSynced || studyConstRef29Synced || studyLifePartner29bSynced || studyGradLecture29Synced || klWorksTable26Synced || klMythAnswerSynced || klAfter26Synced || klFilmFixSynced || paperDueSynced || paperOutlineSynced || paperOutline2Synced || forumBoostSynced || klFam1204Synced || parkMail1206Synced || kobeLinksSynced || studyAdvisor1209Synced || studyImpeach1210Synced || studyImpeachConst1210Synced || loanBought1210Synced) saveUIPrefs();   /* 동기화 완료 표시를 함께 저장 */
+    if (backup2Synced || notebookCoversSynced || notebookSynced || bjSynced || forumSynced || posterSynced || booksShelfSynced || bookReworkSynced || libSubMemoSynced || ynaSynced || ynaSubSynced || gradAdmSynced || caseNotesSynced || hdMemoSynced || hdMemoSynced2 || mediaSplitSynced || ewhaSynced || briefMeetSynced || briefMeetMoveSynced || settopSynced || bp68SplitSynced || bookSync22 || pinInfoSynced || pinFixSynced || bookFix22bSynced || poemPubSynced || playGenreSynced || userBooks24Synced || engKindSynced || engKind29Synced || pdfCard26Synced || pdfCard26_9pSynced || genderScriptSynced || pdfCard26_10pSynced || genderScript28Synced || genderScript28bSynced || courseMemos27Synced || jaimMemoSynced || studyConstRef29Synced || studyLifePartner29bSynced || studyGradLecture29Synced || klWorksTable26Synced || klMythAnswerSynced || klAfter26Synced || klFilmFixSynced || paperDueSynced || paperOutlineSynced || paperOutline2Synced || forumBoostSynced || klFam1204Synced || parkMail1206Synced || kobeLinksSynced || studyAdvisor1209Synced || studyImpeach1210Synced || studyImpeachConst1210Synced || studyPapers1212Synced || loanBought1210Synced) saveUIPrefs();   /* 동기화 완료 표시를 함께 저장 */
   }
 
   var saveTimer = null;
@@ -6910,6 +6943,7 @@
       studyAdvisor20261209: (studyAdvisor1209Synced || prev.studyAdvisor20261209) ? 1 : 0,
       studyImpeach20261210: (studyImpeach1210Synced || prev.studyImpeach20261210) ? 1 : 0,
       studyImpeachConst20261210: (studyImpeachConst1210Synced || prev.studyImpeachConst20261210) ? 1 : 0,
+      studyPapers20261212: (studyPapers1212Synced || prev.studyPapers20261212) ? 1 : 0,
       bp68Split20261121: (bp68SplitSynced || prev.bp68Split20261121) ? 1 : 0,
       caseNotes20261117: (caseNotesSynced || prev.caseNotes20261117) ? 1 : 0,
       memoHduk20261119: (hdMemoSynced || prev.memoHduk20261119) ? 1 : 0,
@@ -9726,9 +9760,16 @@ var MUNHAK_NOT = ["8954670474"];
     bstatEl.addEventListener('click', function(e){ if (e.target === bstatEl) closeBookStats(); });   /* 배경을 누르면 닫는다 */
   }
   sectionsEl.addEventListener('click', function(e){
+    var a = (e.target && e.target.closest) ? e.target.closest('.st-memo a[href]') : null;
+    if (a && (a.getAttribute('href') || '').indexOf('http') === 0) {
+      e.preventDefault();
+      e.stopPropagation();
+      window.open(a.getAttribute('href'), '_blank');
+      return;
+    }
     var b = (e.target && e.target.closest) ? e.target.closest('[data-act="bstats"]') : null;
     if (b) openBookStats();
-  });
+  }, true);
   /* 책꽂이 확대·캡처 (2026-11-23) — 섬션 헤더 안이라 카드 클릭 처리보다 먼저 받는다 */
   sectionsEl.addEventListener('click', function(e){
     if (!e.target || !e.target.closest) return;
@@ -11864,8 +11905,8 @@ var MUNHAK_NOT = ["8954670474"];
     var it = id ? byId(id) : null;
     document.getElementById('memoFormTitle').textContent = it ? '메모 편집' : '새 메모';
     document.getElementById('mTitle').value = it ? String(it.title || '') : '';
-    /* 2026-12-12 — 카테고리 고르기: 고치는 메모는 지금 분류, 새 메모는 보고 있던 카테고리 */
-    fillCatSelect(document.getElementById('mCat'), 'memo', it ? catOfCard('memo', it) : defaultNewCat('memo'), !it);
+    /* 2026-12-12 — 카테고리 고르기: 고치는 메모는 지금 분류, 새 메모는 보고 있던 분류(없으면 미분류) */
+    fillCatSelect(document.getElementById('mCat'), 'memo', it ? catOfCard('memo', it) : defaultNewCat('memo'));
     if (it) stRteSet(document.getElementById('mBody'), it.bodyHtml, it.body);
     else stRteSet(document.getElementById('mBody'), '', '');
     memoModalEl.hidden = false;
@@ -13307,8 +13348,8 @@ var MUNHAK_NOT = ["8954670474"];
     document.getElementById('studyFormTitle').textContent = t ? '주제 고치기' : '새 공부 주제';
     document.getElementById('stTitleIn').value = t ? t.title : '';
     document.getElementById('stSubIn').value = t ? (t.sub || '') : '';
-    /* 2026-12-12 — 카테고리 고르기: 고치는 주제는 지금 분류, 새 주제는 보고 있던 카테고리 */
-    fillCatSelect(document.getElementById('stCat'), 'study', t ? catOfCard('study', t) : defaultNewCat('study'), !t);
+    /* 2026-12-12 — 카테고리 고르기: 고치는 주제는 지금 분류, 새 주제는 보고 있던 분류(없으면 미분류) */
+    fillCatSelect(document.getElementById('stCat'), 'study', t ? catOfCard('study', t) : defaultNewCat('study'));
     if (studyModalEl) studyModalEl.hidden = false;
     setTimeout(function(){ var el = document.getElementById('stTitleIn'); if (el) el.focus(); }, 30);
   }
