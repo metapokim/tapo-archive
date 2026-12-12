@@ -539,6 +539,28 @@
   .tab .n,.chip .n{font-size:10.5px;font-weight:700;opacity:.55;font-variant-numeric:tabular-nums}
   .tab[aria-pressed="true"] .n,.chip[aria-pressed="true"] .n{opacity:.75}
   .chip--shelf[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
+  /* ───────────── 메모·공부 탭 카테고리 (2026-12-12 은유 님 요청) ─────────────
+     카드 목록 바로 위 한 줄. 다른 탭의 필터 칩(.chip)과 같은 모양을 그대로 쓴다. */
+  .catbar{display:flex;align-items:center;gap:6px;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none;padding:1px 0 14px;min-width:0}
+  .catbar::-webkit-scrollbar{display:none}
+  .catbar .cat-add{border-style:dashed;color:#71717A;background:#fff;font-weight:700}
+  .catbar .cat-add:hover{border-color:#A1A1AA;color:var(--ink)}
+  .catbar .cat-x{flex:0 0 auto;width:20px;height:20px;margin-left:-3px;padding:0;border:1px solid #E4E4E7;border-radius:50%;background:#fff;color:#A1A1AA;font-size:11px;line-height:1;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;-webkit-tap-highlight-color:transparent}
+  .catbar .cat-x:hover{color:#B91C1C;border-color:#FCA5A5;background:#FEF2F2}
+  .catin{display:flex;align-items:center;gap:6px;padding:0 0 14px}
+  .catin[hidden]{display:none}
+  .catin input{flex:1 1 auto;min-width:0;height:34px;border:1px solid var(--line-2);border-radius:12px;padding:0 12px;font:inherit;font-size:13px;background:#fff;color:var(--ink)}
+  .catin input:focus{outline:none;border-color:var(--lemon-2);box-shadow:0 0 0 3px rgba(255,230,0,.24)}
+  .catin .btn{flex:0 0 auto;height:34px;padding:0 14px;font-size:12.5px}
+  .cat-empty{margin:0 0 14px;font-size:12.5px;line-height:1.55;color:#71717A}
+  .cat-empty b{color:var(--ink);font-weight:800}
+  /* 카드 위의 카테고리 배지 — 누르면 이 카드의 분류를 고르는 작은 메뉴가 열린다 */
+  .catpill{flex:0 0 auto;display:inline-flex;align-items:center;gap:4px;font:inherit;font-size:10px;font-weight:800;letter-spacing:.02em;color:#3F3F46;background:#fff;border:1px solid var(--line-2);border-radius:999px;padding:3px 9px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+  .catpill:hover{border-color:#D4D4D8}
+  .catpill::after{content:'▾';font-size:8px;color:#A1A1AA;line-height:1}
+  .catpill.is-none{color:#A1A1AA;font-weight:700}
+  .catpill[aria-expanded="true"]{background:var(--lemon);border-color:var(--lemon-2);color:#18181B}
+  .catpill[aria-expanded="true"]::after{color:#713F12}
   /* 책 카드 하단의 소장(서재)/대여 칩 — 작은 분절 단추 (2026-11-21) */
   .ownsel{display:inline-flex;flex:0 0 auto;border:1px solid var(--line-2);border-radius:999px;overflow:hidden;background:#fff;align-items:center}
   .ownbtn{font:inherit;font-size:10.5px;font-weight:700;color:#A1A1AA;background:none;border:0;padding:4px 8px;cursor:pointer;letter-spacing:.01em;-webkit-tap-highlight-color:transparent}
@@ -1984,6 +2006,11 @@
       <label for="mTitle">제목 (선택)</label>
       <input id="mTitle" type="text" placeholder="예: 가족구성권 포럼에서 들은 말">
     </div>
+    <!-- 2026-12-12 — 메모를 쓸 때 카테고리도 함께 고른다 -->
+    <div class="field full">
+      <label for="mCat">카테고리 (선택)</label>
+      <select id="mCat"></select>
+    </div>
     <div class="field full">
       <label for="mBody">본문</label>
       <!-- 2026-11-27 — 드래그한 부분에만 글씨 크기·굵기·색·형광펜을 주도록 편집칸을 리치 텍스트로 -->
@@ -2168,6 +2195,11 @@
     <div class="field full">
       <label for="stSubIn">한 줄 설명 (선택)</label>
       <input id="stSubIn" type="text" placeholder="예: ICJ 집단학살 판결 · 성폭력 보고서 · 미얀마 배경">
+    </div>
+    <!-- 2026-12-12 — 주제를 만들·고칠 때 카테고리도 함께 고른다 -->
+    <div class="field full">
+      <label for="stCat">카테고리 (선택)</label>
+      <select id="stCat"></select>
     </div>
     <div class="sheet-foot">
       <button class="btn btn--ghost" type="button" id="stCancel">취소</button>
@@ -2642,6 +2674,14 @@
     /* 2026-11-29 — 공부 카드 길게 눌러 옮긴 순서(공부 주제 id 배열). customOrderAt 처럼
        마지막으로 옮긴 시각을 함께 두어 기기 간 동기화에서 나중에 옮긴 쪽을 따른다. */
     studyOrder: [], studyOrderAt: '',
+    /* 2026-12-12 — 메모·공부 탭 카테고리 (은유 님 요청).
+       catList: 탭별 카테고리 목록(null 이면 아래 CAT_BASE 기본값을 그대로 쓴다) · catDel: 지운 카테고리의 흔적 ·
+       cardCat: 카드 id → { n: 카테고리, at: 바꾼 시각 }. 셋 다 저장·Gist 동기화에 함께 간다. */
+    catList: { memo: null, study: null },
+    catDel: { memo: {}, study: {} },
+    cardCat: {},
+    /* 2026-12-12 — 지금 고른 카테고리 칩('' = 전체). 이 화면을 보는 동안만 기억한다 */
+    memoCat: '', studyCat: '',
     bookView: 'card',   /* 책 탭 보기 — card | shelf (2026-11-21) */
     studyCols: 1,       /* 공부 탭 카드 보기 — 1개 보기(1) | 2개 보기(2), 2026-11-26 */
     bookZoom: 1,        /* 책꽂이 배율 — 1 | 1.6, 확대 단추 (2026-11-23) */
@@ -2654,6 +2694,380 @@
   /* 검색 중에만 쓰는 임시 접힘 상태 (cat → 1) — 저장하지 않으므로 검색어를 지우면 사라진다 */
   var searchFold = {};
   var loadChanged = false;   /* 저장본 병합·정리로 내용이 바뀌었는지 */
+
+  /* ────────────────────────── 메모·공부 카테고리 (2026-12-12 은유 님 요청) ──────────────────────────
+     "메모랑 공부는 모든 카드가 다 보이잖아, 이거 안에 카테고리 내가 추가해서 분류할 수 있게 해줄래?"
+     · CAT_BASE — 탭을 처음 열었을 때의 기본 카테고리. 은유 님이 추가·지우면 state.catList 가 그 자리를 맡는다.
+     · 카드의 분류는 state.cardCat[id] 에 { n, at } 로 남긴다. 값이 없으면 아래 기본 배치(CAT_SEED → CAT_GUESS)를 쓴다.
+       기본 배치는 아는 카드 id 를 먼저 보고, 모르는 카드(새로 쓴 메모·주제)는 제목·부제의 낱말로 짐작한다.
+     · 목록에 없는 카테고리(지운 카테고리)에 놓인 카드는 '기타'로 보인다. */
+  var CAT_OTHER = '기타';
+  var CAT_BASE = {
+    memo: ['수업·강의', '논문·과제', '법·판례', '세미나·포럼', '진로·대학원', '영어·공부', '여행·일상'],
+    study: ['헌법', '가족법', '젠더', '국문학', '대학원·진로', '영어']
+  };
+  /* 처음 배치 — id 로 정확히 아는 카드 */
+  var CAT_SEED = {
+    'm20261212_1': '논문·과제', 'm20261117_2': '논문·과제', 'm20261202_1': '논문·과제',
+    'm20261116_2': '수업·강의', 'm20261119_2': '수업·강의', 'm20261119_3': '수업·강의',
+    'm20261119_4': '수업·강의', 'm20261119_5': '수업·강의',
+    'm20261105_fam1': '수업·강의', 'm20261112_fam2': '수업·강의',
+    'm20261119_fam3': '수업·강의', 'm20261126_fam4': '수업·강의',
+    'm20261029_kor0': '수업·강의', 'm20261103_kor1': '수업·강의', 'm20261105_kor2': '수업·강의',
+    'm20261110_kor3': '수업·강의', 'm20261112_kor4': '수업·강의', 'm20261117_kor5': '수업·강의',
+    'm20261124_kor6': '수업·강의', 'm20261126_kor7': '수업·강의',
+    'm20261116_1': '법·판례', 'm20261118_1': '법·판례', 'm20261119_1': '법·판례', 'm20261121_1': '법·판례',
+    'm20261129_1': '법·판례', 'm20261129_2': '법·판례', 'm20261207_1': '법·판례',
+    'mmwp6vzku': '세미나·포럼', 'mmwn6zhsm': '세미나·포럼',
+    'm20261117_1': '진로·대학원',
+    'm20261124_1': '영어·공부',
+    'm20261122_1': '여행·일상', 'm20261205_1': '여행·일상',
+    'st20261126_1': '젠더', 'st20261127_1': '가족법', 'st20261127_2': '국문학',
+    'st20261129_1': '헌법', 'st20261210_1': '헌법',
+    'st20261129_2': '대학원·진로', 'st20261207_1': '대학원·진로', 'st20261207_2': '대학원·진로',
+    'st20261209_1': '대학원·진로', 'st20261209_2': '대학원·진로', 'st20261209_4': '대학원·진로',
+    'st20261209_3': '영어'
+  };
+  /* 모르는 카드의 짐작 — 앞의 규칙이 이긴다 */
+  var CAT_GUESS = {
+    memo: [[/대학원|진학|면담|교수|유학/, '진로·대학원'], [/영어|독해|영문법/, '영어·공부'],
+           [/여행|문학기행|도쿄|일상/, '여행·일상'], [/논문|기말|과제|구상|개요|발표/, '논문·과제'],
+           [/포럼|세미나|학회|강연/, '세미나·포럼'],
+           [/강의|주차|수업|국문|문학|젠더/, '수업·강의'], [/판례|판결|법|헌법|조약/, '법·판례']],
+    study: [[/대학원|진학|면담|교수|공무원|유학|진로/, '대학원·진로'], [/영어|독해|toefl|ielts|토플|아이엘츠/i, '영어'],
+            [/헌법|헌재|탄핵|기본권/, '헌법'], [/가족법|주임법|혼인|상속|이혼/, '가족법'],
+            [/젠더|여성|가족구성|동성|퀴어/, '젠더'], [/국문|문학|소설|시가|고전/, '국문학']]
+  };
+  function catListOf(tab){
+    var arr = state.catList ? state.catList[tab] : null, base, out = [], k;
+    if (arr) return arr;                      /* [] 이면 은유 님이 모두 지운 것 */
+    base = CAT_BASE[tab] || [];
+    for (k = 0; k < base.length; k++) out.push({ n: base[k], at: '' });
+    return out;
+  }
+  function catNames(tab){
+    return catListOf(tab).map(function(e){ return e.n; });
+  }
+  function catActive(tab){
+    var v = (tab === 'memo') ? state.memoCat : state.studyCat;
+    if (!v) return '';
+    if (v !== CAT_OTHER && catNames(tab).indexOf(v) < 0) return '';   /* 지운 카테고리를 고른 채면 전체로 */
+    return v;
+  }
+  function setCatActive(tab, name){
+    if (tab === 'memo') state.memoCat = name || '';
+    else state.studyCat = name || '';
+  }
+  function catTextOf(tab, it){
+    if (!it) return '';
+    return (tab === 'memo')
+      ? [it.title, it.sub, it.summary].join(' ')
+      : [it.title, it.sub].join(' ');
+  }
+  function catGuess(tab, id, text){
+    if (CAT_SEED[id]) return CAT_SEED[id];
+    var rules = CAT_GUESS[tab] || [], s = String(text || '').toLowerCase(), k;
+    for (k = 0; k < rules.length; k++) { if (rules[k][0].test(s)) return rules[k][1]; }
+    return '';
+  }
+  function catOf(tab, id, text){
+    var e = state.cardCat ? state.cardCat[id] : null;
+    if (e && typeof e === 'object') {
+      if (Object.prototype.hasOwnProperty.call(e, 'n')) return String(e.n == null ? '' : e.n);
+    } else if (typeof e === 'string') {
+      return e;                              /* 옛 모양(문자열)도 받아 준다 */
+    }
+    return catGuess(tab, id, text);
+  }
+  function catShown(tab, name){
+    return (name && catNames(tab).indexOf(name) >= 0) ? name : CAT_OTHER;
+  }
+  function catOfCard(tab, it){
+    if (!it) return CAT_OTHER;
+    return catShown(tab, catOf(tab, it.id, catTextOf(tab, it)));
+  }
+  function putCardCat(id, name, at){
+    if (!state.cardCat) state.cardCat = {};
+    state.cardCat[id] = { n: String(name || ''), at: at || new Date().toISOString() };
+  }
+  /* 지금 탭의 카테고리별 카드 수 — 칩 옆 숫자 */
+  function catCounts(tab){
+    var out = {}, names = catNames(tab), k, it, arr;
+    out[CAT_OTHER] = 0;
+    for (k = 0; k < names.length; k++) out[names[k]] = 0;
+    if (tab === 'memo') {
+      for (k = 0; k < state.items.length; k++) {
+        it = state.items[k];
+        if (!it || it.cat !== 'memo') continue;
+        if (!matchQuery(it, state.q)) continue;
+        out[catOfCard('memo', it)]++;
+      }
+    } else {
+      arr = isSearching() ? state.study.filter(function(t){ return studyMatch(t, state.q); }) : state.study;
+      for (k = 0; k < arr.length; k++) out[catOfCard('study', arr[k])]++;
+    }
+    return out;
+  }
+  /* 카드 위의 카테고리 배지 — 누르면 분류 메뉴가 열린다 */
+  function catPillHTML(tab, it){
+    var name = catOfCard(tab, it);
+    return '<button class="catpill' + (name === CAT_OTHER ? ' is-none' : '') + '" type="button" data-act="cat-pick"'
+      + ' data-tab="' + tab + '" data-id="' + esc(it.id) + '" aria-haspopup="menu" aria-expanded="false"'
+      + ' title="이 카드의 카테고리 바꾸기">' + esc(name) + '</button>';
+  }
+  /* 카드 목록 바로 위의 카테고리 칩 바 */
+  function catBarHTML(tab){
+    var names = catNames(tab), cur = catActive(tab), counts = catCounts(tab), total = 0, h = '', k, name, n;
+    for (k = 0; k < names.length; k++) total += counts[names[k]] || 0;
+    total += counts[CAT_OTHER] || 0;
+    h += '<div class="catbar" data-catbar="' + tab + '" role="group" aria-label="카테고리 필터">';
+    h += '<button class="chip" type="button" data-act="cat-filter" data-tab="' + tab + '" data-cat=""'
+      + ' aria-pressed="' + (cur === '' ? 'true' : 'false') + '">전체 <span class="n">' + total + '</span></button>';
+    for (k = 0; k < names.length; k++) {
+      name = names[k]; n = counts[name] || 0;
+      h += '<button class="chip" type="button" data-act="cat-filter" data-tab="' + tab + '" data-cat="' + esc(name) + '"'
+        + ' aria-pressed="' + (cur === name ? 'true' : 'false') + '">' + esc(name)
+        + ' <span class="n">' + n + '</span></button>';
+      /* 지금 고른 카테고리 옆에만 작은 × — 그 카테고리를 지운다(카드는 기타로) */
+      if (cur === name) {
+        h += '<button class="cat-x" type="button" data-act="cat-del" data-tab="' + tab + '" data-cat="' + esc(name) + '"'
+          + ' aria-label="‘' + esc(name) + '’ 카테고리 지우기" title="‘' + esc(name) + '’ 카테고리 지우기">&#10005;</button>';
+      }
+    }
+    h += '<button class="chip" type="button" data-act="cat-filter" data-tab="' + tab + '" data-cat="' + CAT_OTHER + '"'
+      + ' aria-pressed="' + (cur === CAT_OTHER ? 'true' : 'false') + '">' + CAT_OTHER
+      + ' <span class="n">' + (counts[CAT_OTHER] || 0) + '</span></button>';
+    h += '<button class="chip cat-add" type="button" data-act="cat-add" data-tab="' + tab + '">+ 카테고리</button>';
+    h += '</div>';
+    h += '<div class="catin" data-catin="' + tab + '" hidden>'
+      + '<input type="text" maxlength="16" autocomplete="off" aria-label="새 카테고리 이름"'
+      + ' placeholder="새 카테고리 이름 (예: ' + (tab === 'memo' ? '판례' : '국제법') + ')">'
+      + '<button class="btn btn--ghost" type="button" data-act="cat-add-cancel" data-tab="' + tab + '">취소</button>'
+      + '<button class="btn btn--dark" type="button" data-act="cat-add-ok" data-tab="' + tab + '">추가</button>'
+      + '</div>';
+    return h;
+  }
+  function catTab(v){ return (v === 'study') ? 'study' : 'memo'; }
+  /* 메모·공부 작성 창의 카테고리 선택지 */
+  function fillCatSelect(sel, tab, cur){
+    if (!sel) return;
+    var names = catNames(catTab(tab)).concat([CAT_OTHER]), h = '', k, hit = false;
+    for (k = 0; k < names.length; k++) {
+      h += '<option value="' + esc(names[k]) + '">' + esc(names[k]) + '</option>';
+      if (names[k] === cur) hit = true;
+    }
+    sel.innerHTML = h;
+    sel.value = hit ? cur : CAT_OTHER;
+  }
+  /* 새로 쓸 때 미리 골라 둠 분류 — 지금 보고 있는 카테고리(전체면 기타) */
+  function defaultNewCat(tab){
+    var a = catActive(catTab(tab));
+    return (a && a !== CAT_OTHER) ? a : CAT_OTHER;
+  }
+  function openCatInput(tab){
+    tab = catTab(tab);
+    if (!sectionsEl) return;
+    var open = sectionsEl.querySelectorAll('.catin'), k;
+    for (k = 0; k < open.length; k++) open[k].hidden = true;
+    var box = sectionsEl.querySelector('.catin[data-catin="' + tab + '"]');
+    if (!box) return;
+    box.hidden = false;
+    var inp = box.querySelector('input');
+    if (inp) {
+      inp.value = '';
+      setTimeout(function(){ try { inp.focus(); } catch (e) {} }, 20);
+    }
+  }
+  function closeCatInput(tab){
+    tab = catTab(tab);
+    if (!sectionsEl) return;
+    var box = sectionsEl.querySelector('.catin[data-catin="' + tab + '"]');
+    if (box) box.hidden = true;
+  }
+  function addCatFromInput(tab){
+    tab = catTab(tab);
+    if (!sectionsEl) return;
+    var box = sectionsEl.querySelector('.catin[data-catin="' + tab + '"]');
+    var inp = box ? box.querySelector('input') : null;
+    var name = inp ? String(inp.value || '').replace(/\s+/g, ' ').trim() : '';
+    if (!name) { if (inp) inp.focus(); return; }
+    if (name.length > 16) name = name.slice(0, 16);
+    if (name === CAT_OTHER) { toast('‘' + CAT_OTHER + '’는 늘 있는 분류예요'); return; }
+    if (catNames(tab).indexOf(name) >= 0) {
+      toast('이미 있는 카테고리입니다 · ' + name);
+      if (inp) inp.focus();
+      return;
+    }
+    var list = catListOf(tab).slice();
+    list.push({ n: name, at: new Date().toISOString() });
+    state.catList[tab] = list;
+    if (state.catDel[tab]) delete state.catDel[tab][name];   /* 다시 만든 이름은 지운 흔적을 풀어 준다 */
+    persist();
+    render();
+    toast('‘' + name + '’ 카테고리를 만들었어요 · 카드의 배지로 옮겨 보세요');
+  }
+  /* 카테고리를 지우면 그 안의 카드는 기타로 보인다 — 되돌리기로 목록을 그대로 살릴 수 있다 */
+  function removeCat(tab, name){
+    tab = catTab(tab);
+    name = String(name || '');
+    if (!name || name === CAT_OTHER) return;
+    var list = catListOf(tab), keep = [], pos = 0, k, n = catCounts(tab)[name] || 0;
+    for (k = 0; k < list.length; k++) {
+      if (list[k].n === name) { pos = k; continue; }
+      keep.push(list[k]);
+    }
+    if (keep.length === list.length) return;   /* 이미 없는 이름 */
+    state.catList[tab] = keep;
+    if (!state.catDel[tab]) state.catDel[tab] = {};
+    state.catDel[tab][name] = new Date().toISOString();
+    if (catActive(tab) === name) setCatActive(tab, '');
+    persist();
+    render();
+    toast('‘' + name + '’ 카테고리를 지웠습니다' + (n ? ' · 카드 ' + n + '장은 기타로' : ''), '되돌리기', function(){
+      var back = catListOf(tab).slice();
+      back.splice(Math.min(pos, back.length), 0, { n: name, at: new Date().toISOString() });
+      state.catList[tab] = back;
+      if (state.catDel[tab]) delete state.catDel[tab][name];
+      persist();
+      render();
+      toast('‘' + name + '’ 카테고리를 되살렸습니다');
+    });
+  }
+  function setCardCat(tab, id, name){
+    tab = catTab(tab);
+    if (!id) return;
+    putCardCat(id, (name === CAT_OTHER ? '' : String(name || '')), new Date().toISOString());
+    closeMenu();
+    persist();
+    render();
+    toast(name ? ('‘' + name + '’로 분류했습니다') : '분류를 비웠습니다 · ' + CAT_OTHER);
+  }
+  /* 카드 배지를 누르면 열리는 작은 분류 메뉴 — 상태 메뉴(.menu)와 같은 모양·자리걸이를 쓴다 */
+  function openCatMenu(anchor, tab, id){
+    if (!anchor || !id) return;
+    tab = catTab(tab);
+    var it = (tab === 'memo') ? byId(id) : studyById(id);
+    if (!it) return;
+    closeMenu();
+    var cur = catOfCard(tab, it);
+    var names = catNames(tab).concat([CAT_OTHER]);
+    var m = document.createElement('div');
+    m.className = 'menu';
+    m.setAttribute('role', 'menu');
+    m.setAttribute('aria-label', '이 카드의 카테고리');
+    m.style.visibility = 'hidden';
+    names.forEach(function(name){
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.setAttribute('role', 'menuitemradio');
+      b.setAttribute('aria-checked', name === cur ? 'true' : 'false');
+      b.textContent = name;
+      b.addEventListener('click', function(){ setCardCat(tab, id, name); });
+      m.appendChild(b);
+    });
+    document.body.appendChild(m);
+    menuEl = m;
+    menuAnchor = anchor;
+    anchor.setAttribute('aria-expanded', 'true');
+    var r = anchor.getBoundingClientRect();
+    var mw = m.offsetWidth, mh = m.offsetHeight;
+    var left = Math.min(Math.max(10, r.left), window.innerWidth - mw - 10);
+    var top = r.bottom + 6;
+    if (top + mh > window.innerHeight - 10) top = Math.max(10, r.top - mh - 6);
+    m.style.left = left + 'px';
+    m.style.top = top + 'px';
+    m.style.visibility = 'visible';
+    var first = m.querySelector('button');
+    if (first) first.focus();
+  }
+  /* 저장본·백업에서 카테고리 상태를 되살린다 — 없던 옛 저장본이면 기본값(CAT_BASE) 그대로 */
+  function loadCatState(src){
+    state.catList = { memo: null, study: null };
+    state.catDel = { memo: {}, study: {} };
+    state.cardCat = {};
+    state.memoCat = ''; state.studyCat = '';
+    if (!src || typeof src !== 'object') return;
+    ['memo', 'study'].forEach(function(tab){
+      var arr = src.catList ? src.catList[tab] : null;
+      if (!Array.isArray(arr)) return;
+      var out = [], k, e, name, at;
+      for (k = 0; k < arr.length; k++) {
+        e = arr[k];
+        name = (e && typeof e === 'object') ? String(e.n == null ? '' : e.n) : String(e == null ? '' : e);
+        at = (e && typeof e === 'object') ? String(e.at || '') : '';
+        if (name && name !== CAT_OTHER) out.push({ n: name, at: at });
+      }
+      state.catList[tab] = out;
+    });
+    if (src.catDel && typeof src.catDel === 'object') {
+      ['memo', 'study'].forEach(function(tab){
+        var d = src.catDel[tab], n;
+        if (!d || typeof d !== 'object') return;
+        for (n in d) {
+          if (!Object.prototype.hasOwnProperty.call(d, n)) continue;
+          if (typeof d[n] === 'string' && d[n]) state.catDel[tab][n] = d[n];
+        }
+      });
+    }
+    if (src.cardCat && typeof src.cardCat === 'object') {
+      var id;
+      for (id in src.cardCat) {
+        if (!Object.prototype.hasOwnProperty.call(src.cardCat, id)) continue;
+        var v = src.cardCat[id];
+        if (v && typeof v === 'object') state.cardCat[id] = { n: String(v.n == null ? '' : v.n), at: String(v.at || '') };
+        else if (typeof v === 'string') state.cardCat[id] = { n: v, at: '' };
+      }
+    }
+  }
+  /* 다른 기기(Gist)의 카테고리 상태를 합친다 — 카드별 분류는 마지막에 바꾼(at) 쪽,
+     카테고리 목록은 두 기기의 합집합에서 지운 흔적(catDel)보다 뒤에 만든 것만 남긴다. */
+  function mergeCats(remote){
+    var changed = false, id;
+    var rcc = (remote && remote.cardCat && typeof remote.cardCat === 'object') ? remote.cardCat : {};
+    for (id in rcc) {
+      if (!Object.prototype.hasOwnProperty.call(rcc, id)) continue;
+      var r = rcc[id], l = state.cardCat[id];
+      var rn = (r && typeof r === 'object') ? String(r.n == null ? '' : r.n) : String(r == null ? '' : r);
+      var rat = (r && typeof r === 'object') ? String(r.at || '') : '';
+      if (!l) { state.cardCat[id] = { n: rn, at: rat }; changed = true; continue; }
+      var lat = (typeof l === 'object') ? String(l.at || '') : '';
+      if (rat > lat) { state.cardCat[id] = { n: rn, at: rat }; changed = true; }
+    }
+    ['memo', 'study'].forEach(function(tab){
+      var tabChanged = false, k, n, e, name, at;
+      var rlist = (remote && remote.catList && Array.isArray(remote.catList[tab])) ? remote.catList[tab] : null;
+      var rdel = (remote && remote.catDel && remote.catDel[tab] && typeof remote.catDel[tab] === 'object') ? remote.catDel[tab] : {};
+      var list = catListOf(tab).slice(), have = {};
+      for (k = 0; k < list.length; k++) have[list[k].n] = 1;
+      if (!state.catDel[tab]) state.catDel[tab] = {};
+      var dl = state.catDel[tab];
+      for (n in rdel) {
+        if (!Object.prototype.hasOwnProperty.call(rdel, n)) continue;
+        if (String(rdel[n] || '') > String(dl[n] || '')) { dl[n] = String(rdel[n]); tabChanged = true; }
+      }
+      /* 지운 흔적이 더 나중이면 목록에서 걷어 낸다 */
+      var keep = [];
+      for (k = 0; k < list.length; k++) {
+        e = list[k];
+        if (dl[e.n] && String(dl[e.n]) >= String(e.at || '')) { tabChanged = true; continue; }
+        keep.push(e);
+      }
+      list = keep;
+      if (rlist) {
+        for (k = 0; k < rlist.length; k++) {
+          e = rlist[k];
+          name = (e && typeof e === 'object') ? String(e.n == null ? '' : e.n) : String(e == null ? '' : e);
+          at = (e && typeof e === 'object') ? String(e.at || '') : '';
+          if (!name || name === CAT_OTHER || have[name]) continue;
+          if (dl[name] && String(dl[name]) >= at) continue;
+          list.push({ n: name, at: at });
+          have[name] = 1; tabChanged = true;
+        }
+      }
+      if (tabChanged) { state.catList[tab] = list; changed = true; }
+    });
+    return changed;
+  }
 
   /* 화면 폭이 바뀌면(아이패드에서 폰으로, 웹뷰가 늦게 폭을 확정한 경우 등) 카드 몇 개를
      먼저 보일지도 다시 정한다 — 폰 폭인데 데스크톱 값(24건)이 남아 탭마다 5건이 안 되던 문제
@@ -4358,6 +4772,8 @@
     var lOn = lemonOn(t.id);
     var h = '<article class="card card--study' + (lOn ? ' is-lemon' : '') + '" data-study="' + esc(t.id) + '">';
     h += '<div class="card-top"><span class="tag tag--study">공부</span>';
+    /* 2026-12-12 — 이 주제의 카테고리 배지(누르면 분류 메뉴) */
+    h += catPillHTML('study', t);
     if (when) h += '<span class="study-when">' + when + '</span>';
     /* 2026-11-29 — 다른 탭 카드와 같은 작은 레몬 단추. 공부 메모·연결·접기 누름과 겹치지 않게
        카드 상단 오른쪽 끝에 둔다 */
@@ -4422,12 +4838,15 @@
     var inAll = !!withFold;
     var all = studyOrdered();
     var list = searching ? all.filter(function(t){ return studyMatch(t, state.q); }) : all;
+    /* 2026-12-12 — 공부 탭에서 카테고리 칩을 골랐으면 그 분류의 주제만 그린다('전체' 보기에는 칩을 두지 않는다) */
+    var sAct = inAll ? '' : catActive('study');
+    if (sAct) list = list.filter(function(t){ return catOfCard('study', t) === sAct; });
     /* '전체' 보기에서는 맞는 주제가 없으면 다른 섹션처럼 이 섹션을 그리지 않는다 */
     if (inAll && searching && !list.length) return '';
     var h = '<section class="sec' + (folded ? ' is-collapsed' : '') + '" data-cat="study">';
     h += '<div class="sec-head"><span class="sec-num" aria-hidden="true">' + (NAV_ICONS.study || '08') + '</span>'
       + '<h2 class="sec-title">' + META.study.label + '</h2>'
-      + '<span class="sec-count">' + (searching && list.length !== all.length ? list.length + ' / ' + all.length + '개 주제' : all.length + '개 주제') + '</span>'
+      + '<span class="sec-count">' + (list.length !== all.length ? list.length + ' / ' + all.length + '개 주제' : all.length + '개 주제') + '</span>'
       + (inAll ? '' : '<button class="btn btn--dark study-new" type="button" data-act="study-new">+ 새 주제</button>')
       + studyColsHTML(inAll)
       + (withFold
@@ -4441,8 +4860,11 @@
       return h + '</section>';
     }
     /* 2026-11-30 — 검색어에 맞는 주제가 하나도 없을 때(전체 보기는 위에서 섹션을 감췄다) */
+    if (!inAll) h += catBarHTML('study');
     if (!list.length) {
-      h += '<div class="empty"><b>&lsquo;' + esc(String(state.q || '').trim()) + '&rsquo;에 맞는 공부 주제가 없습니다</b>검색어를 지우면 전체 주제가 다시 보입니다.</div>';
+      h += sAct
+        ? '<div class="empty"><b>&lsquo;' + esc(sAct) + '&rsquo; 카테고리에 주제가 없습니다</b>카드의 카테고리 배지로 이 분류에 옮기거나, 위의 <b>전체</b>를 눌러 보세요.</div>'
+        : '<div class="empty"><b>&lsquo;' + esc(String(state.q || '').trim()) + '&rsquo;에 맞는 공부 주제가 없습니다</b>검색어를 지우면 전체 주제가 다시 보입니다.</div>';
       return h + '</section>';
     }
     h += '<div class="grid grid--study' + (state.studyCols === 2 ? ' is-2' : '') + '">' + list.map(studyCardHTML).join('') + '</div>';
@@ -4645,6 +5067,9 @@
         if (typeof hu0 === 'string' && hu0 && state.hiddenUpcoming.indexOf(hu0) < 0) state.hiddenUpcoming.push(hu0);
       }
     }
+
+    /* 2026-12-12 — 메모·공부 탭 카테고리. 저장본에 없던 옛 기기면 기본값(CAT_BASE)을 그대로 쓴다. */
+    loadCatState(saved);
 
     /* 북적북적 반영: 이 기기에 남아 있던 상태를 완독으로 한 번만 맞춘다 (메모는 그대로) */
     if (saved && saved.items && saved.items.length && !(ui && ui.bjSynced20261115)) {
@@ -6512,7 +6937,11 @@
       studyOrder: state.studyOrder,        /* 2026-11-29 — 공부 카드 길게 눌러 옮긴 순서 */
       studyOrderAt: state.studyOrderAt,
       calev: state.calev,                  /* 2026-11-25 — '다가오는 일정'에 직접 추가한 일정 */
-      hiddenUpcoming: state.hiddenUpcoming /* 2026-12-02 — 스와이프로 숨긴 '다가오는 일정' 키 */
+      hiddenUpcoming: state.hiddenUpcoming, /* 2026-12-02 — 스와이프로 숨긴 '다가오는 일정' 키 */
+      /* 2026-12-12 — 메모·공부 탭 카테고리 목록·지운 흔적·카드별 분류 */
+      catList: state.catList,
+      catDel: state.catDel,
+      cardCat: state.cardCat
     };
     var ok = writeStore(STORE, JSON.stringify(payload));
     if (ok) stampSaved();
@@ -7077,6 +7506,8 @@
     var h = '<article class="card card--memo' + (lemonOn(it.id) ? ' is-lemon' : '') + '" data-id="' + esc(it.id) + '">';
     h += '<div class="card-head"><div class="card-main">';
     h += '<div class="card-top"><span class="tag tag--memo">메모</span>';
+    /* 2026-12-12 — 이 메모의 카테고리 배지(누르면 분류 메뉴) */
+    h += catPillHTML('memo', it);
     if (when) h += '<span class="when">' + when + '</span>';
     h += lemonDot(it);
     h += '</div>';
@@ -7625,7 +8056,12 @@
     var html = '', idx = 0;
     order.forEach(function(cat){
       var list = sortList(res[cat], cat);
-      if (!list.length) return;
+      /* 2026-12-12 — 메모 탭에서 카테고리 칩을 골랐으면 그 분류의 메모만 그린다 */
+      var mAct = (cat === 'memo' && state.cat === 'memo') ? catActive('memo') : '';
+      var mAll = list.length;
+      if (mAct) list = list.filter(function(x){ return catOfCard('memo', x) === mAct; });
+      /* 2026-12-12 — 고른 카테고리에 메모가 하나도 없어도 섹션(과 칩 바)은 남긴다 */
+      if (!list.length && !(cat === 'memo' && mAll)) return;
       idx++;
       /* 책 탭의 '책꽂이' 보기 — 필터는 그대로 두고 보여 주는 방식만 바꾼다 (2026-11-21) */
       var shelfView = (cat === 'book' && state.cat === 'book' && state.bookView === 'shelf');
@@ -7652,6 +8088,12 @@
                + '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 15 12 9l6 6"/></svg></button>'
              : '')
            + '</div>';
+      if (cat === 'memo' && state.cat === 'memo') {
+        html += catBarHTML('memo');
+        if (!list.length) {
+          html += '<p class="cat-empty">‘' + esc(mAct) + '’ 카테고리에 메모가 없습니다 — 카드의 카테고리 배지로 이 분류에 옮기거나, <b>전체</b>를 눌러 보세요.</p>';
+        }
+      }
       if (shelfView) {
         /* 선반은 폭을 재서 단을 나눠야 하므로 뼈대만 두고 그린 뒤에 채운다 */
         html += '<div class="bshelf" id="bookShelf" data-cat="book"></div>';
@@ -10771,6 +11213,21 @@ var MUNHAK_NOT = ["8954670474"];
       document.getElementById('q').focus();
     }
   });
+  /* 2026-12-12 — 새 카테고리 입력줄: Enter로 추가, Esc로 닫기 */
+  document.addEventListener('keydown', function(e){
+    if (e.key !== 'Enter' && e.key !== 'Escape') return;
+    var t = e.target;
+    if (!t || !t.closest) return;
+    var box = t.closest('.catin');
+    if (!box) return;
+    var tab = box.getAttribute('data-catin') || 'memo';
+    if (e.key === 'Enter') {
+      e.preventDefault();
+      addCatFromInput(tab);
+    } else {
+      box.hidden = true;
+    }
+  });
   window.addEventListener('scroll', function(){ if (menuEl) closeMenu(); }, true);
   window.addEventListener('resize', function(){ if (menuEl) closeMenu(); fitUpList(); upFade(); });
   /* 폰 폭(≤640px)에 들어오고 나갈 때는 카드 몇 개를 먼저 보일지도 다시 계산해 그린다 */
@@ -11128,6 +11585,20 @@ var MUNHAK_NOT = ["8954670474"];
       renderSections(filtered());
       return;
     }
+    /* 2026-12-12 — 메모·공부 탭 카테고리: 칩 고르기·추가·지우기, 카드 배지의 분류 메뉴 */
+    if (act === 'cat-filter') {
+      var fTab = (actEl.getAttribute('data-tab') === 'study') ? 'study' : 'memo';
+      setCatActive(fTab, actEl.getAttribute('data-cat') || '');
+      var fIn = sectionsEl.querySelector('.catin');
+      if (fIn) fIn.hidden = true;
+      render();
+      return;
+    }
+    if (act === 'cat-add') { openCatInput(actEl.getAttribute('data-tab')); return; }
+    if (act === 'cat-add-ok') { addCatFromInput(actEl.getAttribute('data-tab')); return; }
+    if (act === 'cat-add-cancel') { closeCatInput(actEl.getAttribute('data-tab')); return; }
+    if (act === 'cat-del') { removeCat(actEl.getAttribute('data-tab'), actEl.getAttribute('data-cat') || ''); return; }
+    if (act === 'cat-pick') { openCatMenu(actEl, actEl.getAttribute('data-tab'), actEl.getAttribute('data-id')); return; }
     var card = actEl.closest('.card');
     if (!card) return;
     var id = card.getAttribute('data-id');
@@ -11223,6 +11694,10 @@ var MUNHAK_NOT = ["8954670474"];
   function pickCat(cat){
     if (!cat) return;
     state.cat = cat;
+    /* 2026-12-12 — 탭을 새로 열면 메모·공부의 카테고리는 '전체'부터
+       (다른 분류가 걸린 채라서 카드가 비어 보이는 일이 없도록) */
+    if (cat === 'memo') state.memoCat = '';
+    if (cat === 'study') state.studyCat = '';
     state.status = 'all';
     state.kind = 'all';
     if (state.cat !== 'book') state.own = 'all';   /* 소장/대여·장르 필터는 책에서만 */
@@ -11387,6 +11862,8 @@ var MUNHAK_NOT = ["8954670474"];
     var it = id ? byId(id) : null;
     document.getElementById('memoFormTitle').textContent = it ? '메모 편집' : '새 메모';
     document.getElementById('mTitle').value = it ? String(it.title || '') : '';
+    /* 2026-12-12 — 카테고리 고르기: 고치는 메모는 지금 분류, 새 메모는 보고 있던 카테고리 */
+    fillCatSelect(document.getElementById('mCat'), 'memo', it ? catOfCard('memo', it) : defaultNewCat('memo'));
     if (it) stRteSet(document.getElementById('mBody'), it.bodyHtml, it.body);
     else stRteSet(document.getElementById('mBody'), '', '');
     memoModalEl.hidden = false;
@@ -11409,6 +11886,7 @@ var MUNHAK_NOT = ["8954670474"];
         return;
       }
       var now = new Date().toISOString();
+      var memoCatVal = String((document.getElementById('mCat') || {}).value || CAT_OTHER);
       if (memoEditingId) {
         var it = byId(memoEditingId);
         if (it) {
@@ -11418,6 +11896,7 @@ var MUNHAK_NOT = ["8954670474"];
           it.updated = now;
           it.updatedAt = now;
           delete it._hay;
+          putCardCat(it.id, memoCatVal === CAT_OTHER ? '' : memoCatVal, now);
           persist();
           closeMemoForm();
           render();
@@ -11428,6 +11907,7 @@ var MUNHAK_NOT = ["8954670474"];
       var memo = norm({ id: 'm' + Date.now().toString(36), cat: 'memo', title: title, body: body, bodyHtml: bodyHtml,
         created: now, updated: now, updatedAt: now, status: '메모' });
       state.items.unshift(memo);
+      putCardCat(memo.id, memoCatVal === CAT_OTHER ? '' : memoCatVal, now);
       persist();
       closeMemoForm();
       state.cat = 'memo';
@@ -12246,7 +12726,11 @@ var MUNHAK_NOT = ["8954670474"];
       /* 2026-11-25 — '다가오는 일정'에 직접 추가한 일정도 기기 간에 함께 간다 */
       calev: state.calev,
       /* 2026-12-02 — 스와이프로 숨긴 '다가오는 일정' 키도 기기 간에 함께 간다 */
-      hiddenUpcoming: state.hiddenUpcoming.slice() };
+      hiddenUpcoming: state.hiddenUpcoming.slice(),
+      /* 2026-12-12 — 메모·공부 탭 카테고리(목록·지운 흔적·카드별 분류)도 함께 간다 */
+      catList: state.catList,
+      catDel: state.catDel,
+      cardCat: state.cardCat };
   }
 
   /* Gist 내용을 이 기기에 병합 — 항목은 updatedAt 이 큰 쪽, 삭제 목록은 합집합 */
@@ -12254,7 +12738,7 @@ var MUNHAK_NOT = ["8954670474"];
     if (!remote || remote.app !== APP_ID) return false;
     if (!remote.items && !remote.ov && !remote.deleted && !remote.brief && !remote.lemon
         && !remote.customOrder && !remote.study && !remote.studyOrder && !remote.calev
-        && !remote.hiddenUpcoming) return false;
+        && !remote.hiddenUpcoming && !remote.cardCat && !remote.catList) return false;
     var changed = false, k, idx, f, id, local, r, stamp;
     var del = remote.deleted || [];
     /* 2026-11-22 현대문학 네 권 복구 — 다른 기기에 남은 옛 '지움' 기록이 되살린 카드를 다시 지우지 못하게 한다.
@@ -12447,6 +12931,8 @@ var MUNHAK_NOT = ["8954670474"];
       led[edk] = { text: retxt, updatedAt: String(rev.updatedAt == null ? '' : rev.updatedAt) };
       changed = true;
     }
+    /* 2026-12-12 — 메모·공부 카테고리도 기기 간에 합친다 */
+    if (mergeCats(remote)) changed = true;
     return changed;
   }
 
@@ -12681,7 +13167,9 @@ var MUNHAK_NOT = ["8954670474"];
       studyOrder: state.studyOrder,        /* 2026-11-29 — 공부 카드 순서 */
       studyOrderAt: state.studyOrderAt,
       calev: state.calev,                  /* 2026-11-25 — '다가오는 일정'에 직접 추가한 일정 */
-      hiddenUpcoming: state.hiddenUpcoming /* 2026-12-02 — 스와이프로 숨긴 '다가오는 일정' 키 */
+      hiddenUpcoming: state.hiddenUpcoming, /* 2026-12-02 — 스와이프로 숨긴 '다가오는 일정' 키 */
+      /* 2026-12-12 — 메모·공부 탭 카테고리 */
+      catList: state.catList, catDel: state.catDel, cardCat: state.cardCat
     };
     var text = JSON.stringify(payload, null, 1);
     var blob = new Blob([text], { type: 'application/json' });
@@ -12749,6 +13237,8 @@ var MUNHAK_NOT = ["8954670474"];
           /* 2026-12-02 — 스와이프로 숨긴 '다가오는 일정' 키도 백업과 함께 복원한다 */
           state.hiddenUpcoming = (parsed && Array.isArray(parsed.hiddenUpcoming))
             ? parsed.hiddenUpcoming.filter(function(x){ return typeof x === 'string' && x; }) : [];
+          /* 2026-12-12 — 메모·공부 카테고리도 백업과 함께 복원한다(없는 옛 백업이면 기본값) */
+          loadCatState(parsed);
           normBrief();
           persist();
           render();
@@ -12814,6 +13304,8 @@ var MUNHAK_NOT = ["8954670474"];
     document.getElementById('studyFormTitle').textContent = t ? '주제 고치기' : '새 공부 주제';
     document.getElementById('stTitleIn').value = t ? t.title : '';
     document.getElementById('stSubIn').value = t ? (t.sub || '') : '';
+    /* 2026-12-12 — 카테고리 고르기: 고치는 주제는 지금 분류, 새 주제는 보고 있던 카테고리 */
+    fillCatSelect(document.getElementById('stCat'), 'study', t ? catOfCard('study', t) : defaultNewCat('study'));
     if (studyModalEl) studyModalEl.hidden = false;
     setTimeout(function(){ var el = document.getElementById('stTitleIn'); if (el) el.focus(); }, 30);
   }
@@ -12830,13 +13322,19 @@ var MUNHAK_NOT = ["8954670474"];
     var sub = String(document.getElementById('stSubIn').value || '').replace(/\s+/g, ' ').trim();
     if (!title) { titleEl.focus(); return; }
     var now = new Date().toISOString();
+    var stCatVal = String((document.getElementById('stCat') || {}).value || CAT_OTHER);
     if (studyEditing) {
       var t = studyById(studyEditing);
-      if (t) { t.title = title; t.sub = sub; t.updated = now; }
+      if (t) {
+        t.title = title; t.sub = sub; t.updated = now;
+        putCardCat(t.id, stCatVal === CAT_OTHER ? '' : stCatVal, now);
+      }
       toast('주제를 고쳤습니다');
     } else {
-      state.study.push({ id: 'st' + Date.now().toString(36) + Math.random().toString(36).slice(2, 4),
+      var nid = 'st' + Date.now().toString(36) + Math.random().toString(36).slice(2, 4);
+      state.study.push({ id: nid,
         title: title, sub: sub, linkedIds: [], memo: '', created: now, updated: now });
+      putCardCat(nid, stCatVal === CAT_OTHER ? '' : stCatVal, now);
       toast('새 주제를 만들었습니다 · ' + title);
     }
     closeStudyForm();
