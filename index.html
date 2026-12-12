@@ -9760,16 +9760,31 @@ var MUNHAK_NOT = ["8954670474"];
     bstatEl.addEventListener('click', function(e){ if (e.target === bstatEl) closeBookStats(); });   /* 배경을 누르면 닫는다 */
   }
   sectionsEl.addEventListener('click', function(e){
-    var a = (e.target && e.target.closest) ? e.target.closest('.st-memo a[href]') : null;
-    if (a && (a.getAttribute('href') || '').indexOf('http') === 0) {
-      e.preventDefault();
-      e.stopPropagation();
-      window.open(a.getAttribute('href'), '_blank');
-      return;
-    }
     var b = (e.target && e.target.closest) ? e.target.closest('[data-act="bstats"]') : null;
     if (b) openBookStats();
   }, true);
+  /* 2026-12-12 — 공부 메모 안의 원문 링크(https://…). 메모가 편집칸(contenteditable)이라 그냥 두면
+     눌러도 링크가 열리지 않고, 누르는 순간 서식 바가 떠서 글이 밀리면 click 이 링크에 닿지도 않는다.
+     그래서 누르기 시작한 링크를 기억해 두었다가 손을 뗄 때 그 링크를 연다(폰·데스크톱 둘 다). */
+  var memoLinkTap = null;
+  function memoLinkDown(e){
+    var t = e.target;
+    memoLinkTap = (t && t.closest) ? t.closest('.st-memo a[href]') : null;
+  }
+  function memoLinkUp(e){
+    var a = memoLinkTap;
+    memoLinkTap = null;
+    if (!a || !a.getAttribute) return;
+    var u = a.getAttribute('href') || '';
+    if (u.indexOf('http') !== 0) return;
+    e.preventDefault();
+    e.stopPropagation();
+    window.open(u, '_blank');
+  }
+  sectionsEl.addEventListener('mousedown', memoLinkDown, true);
+  sectionsEl.addEventListener('touchstart', memoLinkDown, true);
+  sectionsEl.addEventListener('mouseup', memoLinkUp, true);
+  sectionsEl.addEventListener('touchend', memoLinkUp, true);
   /* 책꽂이 확대·캡처 (2026-11-23) — 섬션 헤더 안이라 카드 클릭 처리보다 먼저 받는다 */
   sectionsEl.addEventListener('click', function(e){
     if (!e.target || !e.target.closest) return;
