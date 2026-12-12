@@ -2792,7 +2792,7 @@
       h += '<button class="chip" type="button" data-act="cat-filter" data-tab="' + tab + '" data-cat="' + esc(name) + '"'
         + ' aria-pressed="' + (cur === name ? 'true' : 'false') + '">' + esc(name)
         + ' <span class="n">' + n + '</span></button>';
-      /* 지금 고른 카테고리 옆에만 작은 × — 그 카테고리를 지운다(카드는 기타로) */
+      /* 지금 고른 카테고리 옆에만 작은 × — 그 카테고리를 지운다(카드는 미분류로) */
       if (cur === name) {
         h += '<button class="cat-x" type="button" data-act="cat-del" data-tab="' + tab + '" data-cat="' + esc(name) + '"'
           + ' aria-label="‘' + esc(name) + '’ 카테고리 지우기" title="‘' + esc(name) + '’ 카테고리 지우기">&#10005;</button>';
@@ -2870,7 +2870,7 @@
     render();
     toast('‘' + name + '’ 카테고리를 만들었어요 · 카드의 배지로 옮겨 보세요');
   }
-  /* 카테고리를 지우면 그 안의 카드는 기타로 보인다 — 되돌리기로 목록을 그대로 살릴 수 있다 */
+  /* 카테고리를 지우면 그 안의 카드는 미분류로 보인다 — 되돌리기로 목록을 그대로 살릴 수 있다 */
   function removeCat(tab, name){
     tab = catTab(tab);
     name = String(name || '');
@@ -2887,7 +2887,7 @@
     if (catActive(tab) === name) setCatActive(tab, '');
     persist();
     render();
-    toast('‘' + name + '’ 카테고리를 지웠습니다' + (n ? ' · 카드 ' + n + '장은 기타로' : ''), '되돌리기', function(){
+    toast('‘' + name + '’ 카테고리를 지웠습니다' + (n ? ' · 카드 ' + n + '장은 ' + CAT_OTHER + '로' : ''), '되돌리기', function(){
       var back = catListOf(tab).slice();
       back.splice(Math.min(pos, back.length), 0, { n: name, at: new Date().toISOString() });
       state.catList[tab] = back;
