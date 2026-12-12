@@ -2848,16 +2848,18 @@
     return h;
   }
   function catTab(v){ return (v === 'study') ? 'study' : 'memo'; }
-  /* 메모·공부 작성 창의 카테고리 선택지 */
-  function fillCatSelect(sel, tab, cur){
+  /* 메모·공부 작성 창의 카테고리 선택지 — 새로 쓸 때는 '자동'(제목으로 짐작)을 맨 앞에 둔다 */
+  function fillCatSelect(sel, tab, cur, auto){
     if (!sel) return;
     var names = catNames(catTab(tab)).concat([CAT_OTHER]), h = '', k, hit = false;
+    if (auto) h += '<option value="__auto">자동 — 제목을 보고 분류</option>';
     for (k = 0; k < names.length; k++) {
       h += '<option value="' + esc(names[k]) + '">' + esc(names[k]) + '</option>';
       if (names[k] === cur) hit = true;
     }
     sel.innerHTML = h;
-    sel.value = hit ? cur : CAT_OTHER;
+    if (auto && (!cur || cur === CAT_OTHER)) sel.value = '__auto';
+    else sel.value = hit ? cur : CAT_OTHER;
   }
   /* 새로 쓸 때 미리 골라 둠 분류 — 지금 보고 있는 카테고리(전체면 기타) */
   function defaultNewCat(tab){
@@ -11863,7 +11865,7 @@ var MUNHAK_NOT = ["8954670474"];
     document.getElementById('memoFormTitle').textContent = it ? '메모 편집' : '새 메모';
     document.getElementById('mTitle').value = it ? String(it.title || '') : '';
     /* 2026-12-12 — 카테고리 고르기: 고치는 메모는 지금 분류, 새 메모는 보고 있던 카테고리 */
-    fillCatSelect(document.getElementById('mCat'), 'memo', it ? catOfCard('memo', it) : defaultNewCat('memo'));
+    fillCatSelect(document.getElementById('mCat'), 'memo', it ? catOfCard('memo', it) : defaultNewCat('memo'), !it);
     if (it) stRteSet(document.getElementById('mBody'), it.bodyHtml, it.body);
     else stRteSet(document.getElementById('mBody'), '', '');
     memoModalEl.hidden = false;
@@ -11886,7 +11888,8 @@ var MUNHAK_NOT = ["8954670474"];
         return;
       }
       var now = new Date().toISOString();
-      var memoCatVal = String((document.getElementById('mCat') || {}).value || CAT_OTHER);
+      var memoCatVal = String((document.getElementById('mCat') || {}).value || '');
+      var memoCatPick = (memoCatVal && memoCatVal !== '__auto') ? memoCatVal : '';
       if (memoEditingId) {
         var it = byId(memoEditingId);
         if (it) {
@@ -11896,7 +11899,7 @@ var MUNHAK_NOT = ["8954670474"];
           it.updated = now;
           it.updatedAt = now;
           delete it._hay;
-          putCardCat(it.id, memoCatVal === CAT_OTHER ? '' : memoCatVal, now);
+          if (memoCatPick) putCardCat(it.id, memoCatPick === CAT_OTHER ? '' : memoCatPick, now);
           persist();
           closeMemoForm();
           render();
@@ -11907,7 +11910,7 @@ var MUNHAK_NOT = ["8954670474"];
       var memo = norm({ id: 'm' + Date.now().toString(36), cat: 'memo', title: title, body: body, bodyHtml: bodyHtml,
         created: now, updated: now, updatedAt: now, status: '메모' });
       state.items.unshift(memo);
-      putCardCat(memo.id, memoCatVal === CAT_OTHER ? '' : memoCatVal, now);
+      if (memoCatPick) putCardCat(memo.id, memoCatPick === CAT_OTHER ? '' : memoCatPick, now);
       persist();
       closeMemoForm();
       state.cat = 'memo';
@@ -13305,7 +13308,7 @@ var MUNHAK_NOT = ["8954670474"];
     document.getElementById('stTitleIn').value = t ? t.title : '';
     document.getElementById('stSubIn').value = t ? (t.sub || '') : '';
     /* 2026-12-12 — 카테고리 고르기: 고치는 주제는 지금 분류, 새 주제는 보고 있던 카테고리 */
-    fillCatSelect(document.getElementById('stCat'), 'study', t ? catOfCard('study', t) : defaultNewCat('study'));
+    fillCatSelect(document.getElementById('stCat'), 'study', t ? catOfCard('study', t) : defaultNewCat('study'), !t);
     if (studyModalEl) studyModalEl.hidden = false;
     setTimeout(function(){ var el = document.getElementById('stTitleIn'); if (el) el.focus(); }, 30);
   }
@@ -13322,19 +13325,20 @@ var MUNHAK_NOT = ["8954670474"];
     var sub = String(document.getElementById('stSubIn').value || '').replace(/\s+/g, ' ').trim();
     if (!title) { titleEl.focus(); return; }
     var now = new Date().toISOString();
-    var stCatVal = String((document.getElementById('stCat') || {}).value || CAT_OTHER);
+    var stCatVal = String((document.getElementById('stCat') || {}).value || '');
+    var stCatPick = (stCatVal && stCatVal !== '__auto') ? stCatVal : '';
     if (studyEditing) {
       var t = studyById(studyEditing);
       if (t) {
         t.title = title; t.sub = sub; t.updated = now;
-        putCardCat(t.id, stCatVal === CAT_OTHER ? '' : stCatVal, now);
+        if (stCatPick) putCardCat(t.id, stCatPick === CAT_OTHER ? '' : stCatPick, now);
       }
       toast('주제를 고쳤습니다');
     } else {
       var nid = 'st' + Date.now().toString(36) + Math.random().toString(36).slice(2, 4);
       state.study.push({ id: nid,
         title: title, sub: sub, linkedIds: [], memo: '', created: now, updated: now });
-      putCardCat(nid, stCatVal === CAT_OTHER ? '' : stCatVal, now);
+      if (stCatPick) putCardCat(nid, stCatPick === CAT_OTHER ? '' : stCatPick, now);
       toast('새 주제를 만들었습니다 · ' + title);
     }
     closeStudyForm();
