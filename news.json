@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "date": "2026-12-13",
-  "updatedAt": "2026-12-13T05:26:45+09:00",
+  "date": "2026-12-14",
+  "updatedAt": "2026-12-14T05:26:42+09:00",
   "counts": {
     "cases": 100,
     "casesUnread": 100,
@@ -1012,6 +1012,16 @@
   ],
   "eng": [
     {
+      "id": "n20261214_en1",
+      "title": "Court hears argument arising from man’s attempt to have Jewish services in his home",
+      "publisher": "SCOTUSblog",
+      "date": "2026-12-10",
+      "sub": "영어 칼럼",
+      "summary": "자택 내 종교 예배를 시 당국이 불허한 사건(Grand v. University Heights)에서 미국 연방대법원이 소의 이익(mootness)과 수정헌법 제1조 종교의 자유 침해 성립 시점을 심리한 구두변론 해설.",
+      "url": "https://www.scotusblog.com/2026/12/court-hears-argument-stemming-from-mans-attempt-to-have-jewish-services-in-his-home/",
+      "status": "읽기 전"
+    },
+    {
       "id": "n20261213_en1",
       "title": "Liberation",
       "publisher": "Verfassungsblog",
@@ -1030,19 +1040,39 @@
       "summary": "EU 사법재판소(CJEU)의 ECHR 가입 심사(Opinion 1/25)를 앞두고, 공동외교안보정책(CFSP)의 사법 공백은 2024년 판례로 이미 좁혀졌으므로 조약 개정 없이도 가입을 승인해야 한다고 논증한 글.",
       "url": "https://verfassungsblog.de/yes-to-eu-accession-to-the-echr/",
       "status": "읽기 전"
-    },
-    {
-      "id": "n20261211_en1",
-      "title": "Presidential Powers and the Oath of Constitutional Judges in Poland",
-      "publisher": "IACL-AIDC Blog",
-      "date": "2026-12-10",
-      "sub": "영어 칼럼",
-      "summary": "대통령이 당선된 헌법재판관의 선서 수령을 거부해 취임을 막을 수 있는지, 베니스위원회 최근 의견을 통해 폴란드 선서 분쟁과 대통령 권한의 한계를 검토.",
-      "url": "https://blog-iacl-aidc.org/2026-posts/2026/12/10/presidential-powers-and-the-oath-of-constitutional-judges-in-poland",
-      "status": "읽기 전"
     }
   ],
   "articles": [
+    {
+      "id": "n20261214_1",
+      "title": "‘마지막 한 건’ 남았다…동성부부 혼인평등소송, 다른 결론 나올까",
+      "publisher": "중앙일보",
+      "date": "2026-12-13",
+      "sub": "가족구성권",
+      "summary": "2024년 동성 부부 11쌍이 제기한 혼인평등소송 중 인천가정법원 부천지원 사건만 4월 심문 이후 7개월째 판단을 앞두고 있으며, 위헌법률심판제청 여부와 내년 48개 가정법원 추가 소송 준비에 관심이 쏠린다.",
+      "url": "https://www.joongang.co.kr/article/25487001",
+      "status": "읽기 전"
+    },
+    {
+      "id": "n20261214_2",
+      "title": "비혼이 곧 고독사로 이어지는 시대는 끝났다",
+      "publisher": "시사저널",
+      "date": "2026-12-13",
+      "sub": "가족다양성",
+      "summary": "5년 새 비친족가구가 77.2% 급증하고 정서적 유대로 결합한 ‘선택적 가족’이 확산되면서 혈연·혼인 중심 가족 패키지를 넘어선 새로운 관계망이 자리 잡고 있다는 분석이다.",
+      "url": "https://www.sisajournal.com/news/articleView.html?idxno=396003",
+      "status": "읽기 전"
+    },
+    {
+      "id": "h20261214_1",
+      "title": "조희대 탄핵심판 본격화…헌재, 오늘 첫 재판관회의",
+      "publisher": "연합뉴스",
+      "date": "2026-12-13",
+      "sub": "헌법·사법",
+      "summary": "헌법재판소가 조희대 대법원장 탄핵소추의결서 접수 후 주심 배정을 마치고 오늘(14일) 첫 재판관회의를 열어 전담연구팀 구성과 향후 일정을 논의한다.",
+      "url": "https://www.yna.co.kr/view/AKR20261213030800004",
+      "status": ""
+    },
     {
       "id": "n20261213_1",
       "title": "임신중지약 먹으려면 병원에 최소 세 번…건강보험도 안 돼",
@@ -1062,36 +1092,6 @@
       "summary": "샵풀무원 외부 침해로 휴면회원 39만3천 명을 포함한 57만 명의 이름·주소·공동현관 비밀번호 등 9개 항목이 유출돼 비밀번호 변경과 스미싱 주의가 당부됐습니다.",
       "url": "https://www.yna.co.kr/view/AKR20261212033451030",
       "status": ""
-    },
-    {
-      "id": "n20261212_1",
-      "title": "\"응급실에선 남이고 병동에선 배우자\"…동성부부가 겪는 일상의 차별",
-      "publisher": "울산저널",
-      "date": "2026-12-11",
-      "sub": "혼인평등 · 생활동반자법",
-      "summary": "세계인권선언 78주년 울산대 인권토크콘서트에서 혼인평등소송 원고 등이 응급실 수술 동의서 불가·구청 혼인신고 창구 거부 등 동성부부의 일상 차별과 생활동반자법의 한계를 증언했다.",
-      "url": "https://www.usjournal.kr/news/newsview.php?ncode=1065561765632651",
-      "status": "읽기 전"
-    },
-    {
-      "id": "n20261212_2",
-      "title": "국적 취득 전엔 지원 '사각지대'…전진숙, 아동 복지 3법 발의",
-      "publisher": "베타뉴스",
-      "date": "2026-12-11",
-      "sub": "가족다양성 · 사회보장",
-      "summary": "전진숙 의원이 한국인 부모와 친자관계가 확인된 국적 미취득 아동과 양육 부모를 기초생활보장·의료급여·긴급복지 대상에 포함하는 '아동 복지 3법' 개정안을 대표발의했다.",
-      "url": "https://www.betanews.net/article/view/beta202612110069",
-      "status": "읽기 전"
-    },
-    {
-      "id": "n20261213_2",
-      "title": "日 대법원, 동성혼 소송 6건 묶어 내년 3월 24일 변론…5건은 고법서 위헌 판단",
-      "publisher": "위키트리",
-      "date": "2026-12-11",
-      "sub": "혼인평등·비교헌법",
-      "summary": "일본 최고재판소가 재판관 15명 전원 대법정에서 동성혼 금지 위헌 소송 6건을 묶어 2027년 3월 24일 변론을 열고 봄 통일 판결을 내릴 예정입니다.",
-      "url": "https://www.wikitree.co.kr/articles/1182406",
-      "status": "읽기 전"
     }
   ]
 }
