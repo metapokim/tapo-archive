@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "date": "2026-12-14",
-  "updatedAt": "2026-12-14T05:26:42+09:00",
+  "date": "2026-12-15",
+  "updatedAt": "2026-12-15T05:31:53+09:00",
   "counts": {
     "cases": 100,
     "casesUnread": 100,
@@ -1012,6 +1012,16 @@
   ],
   "eng": [
     {
+      "id": "n20261215_en1",
+      "title": "Court declines to hear cases on Ten Commandments in public schools",
+      "publisher": "SCOTUSblog",
+      "date": "2026-12-14",
+      "sub": "영어 칼럼",
+      "summary": "미국 연방대법원이 공립학교 교실 내 십계명 게시 법률과 교사의 학생 성정체성·대명사 지침 거부 사건에 대한 상고를 모두 기각하며 1심·항소심 판단을 유지했다.",
+      "url": "https://www.scotusblog.com/2026/12/court-declines-to-hear-cases-on-ten-commandments-in-public-schools/",
+      "status": "읽기 전"
+    },
+    {
       "id": "n20261214_en1",
       "title": "Court hears argument arising from man’s attempt to have Jewish services in his home",
       "publisher": "SCOTUSblog",
@@ -1030,19 +1040,29 @@
       "summary": "아사드 정권 붕괴 2주년을 맞은 다마스쿠스의 해방 풍경과 실종 인권활동가 사미라 알할릴 추모상 시상식을 통해 과도기 정의와 법치의 의미를 짚은 에세이입니다.",
       "url": "https://verfassungsblog.de/liberation/",
       "status": "읽기 전"
-    },
-    {
-      "id": "n20261212_en1",
-      "title": "Why the Court of Justice Should Say Yes to EU Accession to the ECHR — A Reply to Graham Butler on Opinion 1/25",
-      "publisher": "Verfassungsblog",
-      "date": "2026-12-11",
-      "sub": "영어 칼럼",
-      "summary": "EU 사법재판소(CJEU)의 ECHR 가입 심사(Opinion 1/25)를 앞두고, 공동외교안보정책(CFSP)의 사법 공백은 2024년 판례로 이미 좁혀졌으므로 조약 개정 없이도 가입을 승인해야 한다고 논증한 글.",
-      "url": "https://verfassungsblog.de/yes-to-eu-accession-to-the-echr/",
-      "status": "읽기 전"
     }
   ],
   "articles": [
+    {
+      "id": "n20261215_1",
+      "title": "[단독] 크린토피아 세탁공장 여성만 저임금, 법원 \"성차별\"",
+      "publisher": "매일노동뉴스",
+      "date": "2026-12-14",
+      "sub": "평등권 · 성차별",
+      "summary": "서울행정법원이 크린토피아 안성공장 여성 노동자들에게만 낮은 기본급 체계를 적용한 것은 동일가치노동 동일임금 원칙에 반하는 성차별이라며 노동위원회 시정명령을 유지했다.",
+      "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238218",
+      "status": "읽기 전"
+    },
+    {
+      "id": "h20261215_1",
+      "title": "이상민 징역 9년 확정…12·3 계엄 741일만에 내란사건 첫 결론",
+      "publisher": "연합뉴스",
+      "date": "2026-12-14",
+      "sub": "헌법·사법",
+      "summary": "대법원 2부가 12·3 비상계엄 당시 언론사 단전·단수 지시를 전달한 혐의 등으로 기소된 이상민 전 행안부 장관에게 징역 9년을 선고한 원심을 확정해 내란 사건 첫 확정판결이 나왔다.",
+      "url": "https://www.yna.co.kr/view/AKR20261214062252004",
+      "status": ""
+    },
     {
       "id": "n20261214_1",
       "title": "‘마지막 한 건’ 남았다…동성부부 혼인평등소송, 다른 결론 나올까",
@@ -1064,34 +1084,14 @@
       "status": "읽기 전"
     },
     {
-      "id": "h20261214_1",
-      "title": "조희대 탄핵심판 본격화…헌재, 오늘 첫 재판관회의",
-      "publisher": "연합뉴스",
-      "date": "2026-12-13",
-      "sub": "헌법·사법",
-      "summary": "헌법재판소가 조희대 대법원장 탄핵소추의결서 접수 후 주심 배정을 마치고 오늘(14일) 첫 재판관회의를 열어 전담연구팀 구성과 향후 일정을 논의한다.",
-      "url": "https://www.yna.co.kr/view/AKR20261213030800004",
-      "status": ""
-    },
-    {
-      "id": "n20261213_1",
-      "title": "임신중지약 먹으려면 병원에 최소 세 번…건강보험도 안 돼",
+      "id": "n20261215_2",
+      "title": "‘숫자 너머’를 보라 [한겨레 프리즘]",
       "publisher": "한겨레",
-      "date": "2026-12-12",
-      "sub": "헌법불합치·건강권",
-      "summary": "낙태죄 헌법불합치 7년 만에 정식 허가된 임신중지약 미프지미소정이 최소 3회 원내 방문 요건과 건강보험 미적용·모자보건법 개정 지연으로 실제 접근성이 막혀 있다는 분석입니다.",
-      "url": "https://www.hani.co.kr/arti/society/rights/1291699.html",
+      "date": "2026-12-13",
+      "sub": "성평등 · 제도",
+      "summary": "국무회의에서 보류된 정부 부처 성평등정책담당관 확대안을 짚으며, 단순한 남녀 인원 숫자 비교를 넘어 구조적 성차별과 권력관계를 조정하는 제도의 본질을 강조한 칼럼.",
+      "url": "https://www.hani.co.kr/arti/opinion/column/1291812.html",
       "status": "읽기 전"
-    },
-    {
-      "id": "h20261213_1",
-      "title": "풀무원 고객 57만명 개인정보 유출…공동현관 비밀번호까지 털려",
-      "publisher": "연합뉴스",
-      "date": "2026-12-12",
-      "sub": "",
-      "summary": "샵풀무원 외부 침해로 휴면회원 39만3천 명을 포함한 57만 명의 이름·주소·공동현관 비밀번호 등 9개 항목이 유출돼 비밀번호 변경과 스미싱 주의가 당부됐습니다.",
-      "url": "https://www.yna.co.kr/view/AKR20261212033451030",
-      "status": ""
     }
   ]
 }
