@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "date": "2026-12-15",
-  "updatedAt": "2026-12-15T05:31:53+09:00",
+  "date": "2026-12-16",
+  "updatedAt": "2026-12-16T05:27:10+09:00",
   "counts": {
     "cases": 100,
     "casesUnread": 100,
@@ -1012,6 +1012,16 @@
   ],
   "eng": [
     {
+      "id": "n20261216_en1",
+      "title": "Justices debate whether parents’ challenge to gender transition policies for children in shelters may proceed",
+      "publisher": "SCOTUSblog",
+      "date": "2026-12-08",
+      "sub": "영어 칼럼",
+      "summary": "부모 동의 없이 쉼터 청소년의 성전환 관련 상담을 허용한 워싱턴주 법령에 대해, 부모와 단체가 종교·양육권 침해를 주장하며 소송할 원고적격(standing)이 있는지를 다룬 미 연방대법원 변론 해설.",
+      "url": "https://www.scotusblog.com/2026/12/justices-debate-whether-parents-challenge-to-gender-transition-policies-for-children-in-shelters/",
+      "status": "읽기 전"
+    },
+    {
       "id": "n20261215_en1",
       "title": "Court declines to hear cases on Ten Commandments in public schools",
       "publisher": "SCOTUSblog",
@@ -1030,19 +1040,39 @@
       "summary": "자택 내 종교 예배를 시 당국이 불허한 사건(Grand v. University Heights)에서 미국 연방대법원이 소의 이익(mootness)과 수정헌법 제1조 종교의 자유 침해 성립 시점을 심리한 구두변론 해설.",
       "url": "https://www.scotusblog.com/2026/12/court-hears-argument-stemming-from-mans-attempt-to-have-jewish-services-in-his-home/",
       "status": "읽기 전"
-    },
-    {
-      "id": "n20261213_en1",
-      "title": "Liberation",
-      "publisher": "Verfassungsblog",
-      "date": "2026-12-11",
-      "sub": "영어 칼럼",
-      "summary": "아사드 정권 붕괴 2주년을 맞은 다마스쿠스의 해방 풍경과 실종 인권활동가 사미라 알할릴 추모상 시상식을 통해 과도기 정의와 법치의 의미를 짚은 에세이입니다.",
-      "url": "https://verfassungsblog.de/liberation/",
-      "status": "읽기 전"
     }
   ],
   "articles": [
+    {
+      "id": "n20261216_1",
+      "title": "20년 묵은 '뜨거운 감자' 차별금지법 군불…'동성애' 등 뇌관",
+      "publisher": "머니S",
+      "date": "2026-12-15",
+      "sub": "평등권 · 차별금지법",
+      "summary": "박주민·정춘생·손솔·용혜인 의원 등 범여권 4당이 15일 차별금지법·평등법 논의 촉구 기자회견을 열고 헌법 제11조 제1항을 근거로 한 3개 제정안 심사를 촉구한 가운데, 성적 지향과 입증책임 전환 등 핵심 쟁점을 짚은 보도.",
+      "url": "https://www.sidae.com/article/2026121514133383222",
+      "status": "읽기 전"
+    },
+    {
+      "id": "n20261216_2",
+      "title": "파도 속에서 숨쉬기 [세상읽기]",
+      "publisher": "한겨레",
+      "date": "2026-12-15",
+      "sub": "성평등 · 칼럼",
+      "summary": "'다시 뛰는 여성정치'가 꼽은 2026년 여성정치 10대 뉴스를 짚으며, 가정폭력법 전면 개정과 여성긴급전화 1366·피해자 연대 전시 등 일상에서 이어갈 수 있는 성평등 실천을 제안한 칼럼.",
+      "url": "https://www.hani.co.kr/arti/opinion/column/1292184.html",
+      "status": "읽기 전"
+    },
+    {
+      "id": "h20261216_1",
+      "title": "코스피, 2.4% 내린 5,010 마감…간신히 '5천피' 사수(종합)",
+      "publisher": "연합뉴스",
+      "date": "2026-12-15",
+      "sub": "경제 · 증시",
+      "summary": "외국인 8거래일 연속 순매도와 AI 투자 불확실성·추가 긴축 우려로 코스피가 장중 4,899선까지 밀렸다가 5,010.04로 마감하며 5,000선을 간신히 지켰다.",
+      "url": "https://www.yna.co.kr/view/AKR20261215140351008",
+      "status": ""
+    },
     {
       "id": "n20261215_1",
       "title": "[단독] 크린토피아 세탁공장 여성만 저임금, 법원 \"성차별\"",
@@ -1062,36 +1092,6 @@
       "summary": "대법원 2부가 12·3 비상계엄 당시 언론사 단전·단수 지시를 전달한 혐의 등으로 기소된 이상민 전 행안부 장관에게 징역 9년을 선고한 원심을 확정해 내란 사건 첫 확정판결이 나왔다.",
       "url": "https://www.yna.co.kr/view/AKR20261214062252004",
       "status": ""
-    },
-    {
-      "id": "n20261214_1",
-      "title": "‘마지막 한 건’ 남았다…동성부부 혼인평등소송, 다른 결론 나올까",
-      "publisher": "중앙일보",
-      "date": "2026-12-13",
-      "sub": "가족구성권",
-      "summary": "2024년 동성 부부 11쌍이 제기한 혼인평등소송 중 인천가정법원 부천지원 사건만 4월 심문 이후 7개월째 판단을 앞두고 있으며, 위헌법률심판제청 여부와 내년 48개 가정법원 추가 소송 준비에 관심이 쏠린다.",
-      "url": "https://www.joongang.co.kr/article/25487001",
-      "status": "읽기 전"
-    },
-    {
-      "id": "n20261214_2",
-      "title": "비혼이 곧 고독사로 이어지는 시대는 끝났다",
-      "publisher": "시사저널",
-      "date": "2026-12-13",
-      "sub": "가족다양성",
-      "summary": "5년 새 비친족가구가 77.2% 급증하고 정서적 유대로 결합한 ‘선택적 가족’이 확산되면서 혈연·혼인 중심 가족 패키지를 넘어선 새로운 관계망이 자리 잡고 있다는 분석이다.",
-      "url": "https://www.sisajournal.com/news/articleView.html?idxno=396003",
-      "status": "읽기 전"
-    },
-    {
-      "id": "n20261215_2",
-      "title": "‘숫자 너머’를 보라 [한겨레 프리즘]",
-      "publisher": "한겨레",
-      "date": "2026-12-13",
-      "sub": "성평등 · 제도",
-      "summary": "국무회의에서 보류된 정부 부처 성평등정책담당관 확대안을 짚으며, 단순한 남녀 인원 숫자 비교를 넘어 구조적 성차별과 권력관계를 조정하는 제도의 본질을 강조한 칼럼.",
-      "url": "https://www.hani.co.kr/arti/opinion/column/1291812.html",
-      "status": "읽기 전"
     }
   ]
 }
