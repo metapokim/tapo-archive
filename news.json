@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "date": "2026-12-16",
-  "updatedAt": "2026-12-16T12:40:56+09:00",
+  "date": "2026-12-17",
+  "updatedAt": "2026-12-17T05:30:02+09:00",
   "counts": {
     "cases": 100,
     "casesUnread": 100,
@@ -1012,6 +1012,16 @@
   ],
   "eng": [
     {
+      "id": "n20261217_en1",
+      "title": "Court declines request from female wrestler seeking to avoid competing against transgender girls",
+      "publisher": "SCOTUSblog",
+      "date": "2026-12-16",
+      "sub": "영어 칼럼",
+      "summary": "미 연방대법원이 워싱턴주 여고생 레슬링 선수의 트랜스젠더 선수 출전 배제 긴급가처분 신청을 기각(Alito·Thomas 대법관 반대의견)한 결정과 Title IX·주 차별금지법 쟁점을 정리한 글.",
+      "url": "https://www.scotusblog.com/2026/12/court-declines-request-from-female-wrestler-seeking-to-avoid-competing-against-transgender-girls/",
+      "status": "읽기 전"
+    },
+    {
       "id": "n20261216_en1",
       "title": "Justices debate whether parents’ challenge to gender transition policies for children in shelters may proceed",
       "publisher": "SCOTUSblog",
@@ -1030,19 +1040,29 @@
       "summary": "미국 연방대법원이 공립학교 교실 내 십계명 게시 법률과 교사의 학생 성정체성·대명사 지침 거부 사건에 대한 상고를 모두 기각하며 1심·항소심 판단을 유지했다.",
       "url": "https://www.scotusblog.com/2026/12/court-declines-to-hear-cases-on-ten-commandments-in-public-schools/",
       "status": "읽기 전"
-    },
-    {
-      "id": "n20261214_en1",
-      "title": "Court hears argument arising from man’s attempt to have Jewish services in his home",
-      "publisher": "SCOTUSblog",
-      "date": "2026-12-10",
-      "sub": "영어 칼럼",
-      "summary": "자택 내 종교 예배를 시 당국이 불허한 사건(Grand v. University Heights)에서 미국 연방대법원이 소의 이익(mootness)과 수정헌법 제1조 종교의 자유 침해 성립 시점을 심리한 구두변론 해설.",
-      "url": "https://www.scotusblog.com/2026/12/court-hears-argument-stemming-from-mans-attempt-to-have-jewish-services-in-his-home/",
-      "status": "읽기 전"
     }
   ],
   "articles": [
+    {
+      "id": "h20261217_1",
+      "title": "조희대 탄핵심판 논의 본격화…헌재, 전원재판부 평의 개최",
+      "publisher": "연합뉴스",
+      "date": "2026-12-17",
+      "sub": "헌법·사법",
+      "summary": "헌법재판소가 17일 오전 10시 재판관 9명 전원이 참여하는 첫 전원재판부 평의를 열고 조희대 대법원장 탄핵심판 진행 방향을 논의하며, 대법원은 정기 대법관회의를 연다.",
+      "url": "https://www.yna.co.kr/view/AKR20261216172200004",
+      "status": ""
+    },
+    {
+      "id": "n20261217_2",
+      "title": "장애인 교육 죽이는 한국 판사, 살리는 미국 판사 [세상읽기]",
+      "publisher": "한겨레",
+      "date": "2026-12-16",
+      "sub": "평등권 · 사법",
+      "summary": "미국의 적합성 원칙·최소 제한 환경 판례가 장애인교육법 입법을 이끈 반면, 한국 법원은 정원·행정지침 부재를 이유로 특수교육 지원과 대안평가 청구를 기각해 왔다고 비판한 차성안 교수의 칼럼.",
+      "url": "https://www.hani.co.kr/arti/opinion/column/1292347.html",
+      "status": "읽기 전"
+    },
     {
       "id": "n20261216_1",
       "title": "20년 묵은 '뜨거운 감자' 차별금지법 군불…'동성애' 등 뇌관",
@@ -1064,34 +1084,14 @@
       "status": "읽기 전"
     },
     {
-      "id": "h20261216_1",
-      "title": "코스피, 2.4% 내린 5,010 마감…간신히 '5천피' 사수(종합)",
-      "publisher": "연합뉴스",
+      "id": "n20261217_1",
+      "title": "日지자체, '해외 동성혼 첫 인정' 판결에 불복…\"호적제도에 영향\"",
+      "publisher": "파이낸셜뉴스",
       "date": "2026-12-15",
-      "sub": "경제 · 증시",
-      "summary": "외국인 8거래일 연속 순매도와 AI 투자 불확실성·추가 긴축 우려로 코스피가 장중 4,899선까지 밀렸다가 5,010.04로 마감하며 5,000선을 간신히 지켰다.",
-      "url": "https://www.yna.co.kr/view/AKR20261215140351008",
-      "status": ""
-    },
-    {
-      "id": "n20261215_1",
-      "title": "[단독] 크린토피아 세탁공장 여성만 저임금, 법원 \"성차별\"",
-      "publisher": "매일노동뉴스",
-      "date": "2026-12-14",
-      "sub": "평등권 · 성차별",
-      "summary": "서울행정법원이 크린토피아 안성공장 여성 노동자들에게만 낮은 기본급 체계를 적용한 것은 동일가치노동 동일임금 원칙에 반하는 성차별이라며 노동위원회 시정명령을 유지했다.",
-      "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238218",
+      "sub": "동성혼 · 일본",
+      "summary": "고베가정재판소 아마가사키지부가 해외 동성혼을 일본 호적법상 유효하다고 첫 인정한 심판에 대해, 아마가사키시가 호적제도 영향을 이유로 오사카고등재판소에 즉시 항고했다.",
+      "url": "https://www.fnnews.com/news/202612151553339400",
       "status": "읽기 전"
-    },
-    {
-      "id": "h20261215_1",
-      "title": "이상민 징역 9년 확정…12·3 계엄 741일만에 내란사건 첫 결론",
-      "publisher": "연합뉴스",
-      "date": "2026-12-14",
-      "sub": "헌법·사법",
-      "summary": "대법원 2부가 12·3 비상계엄 당시 언론사 단전·단수 지시를 전달한 혐의 등으로 기소된 이상민 전 행안부 장관에게 징역 9년을 선고한 원심을 확정해 내란 사건 첫 확정판결이 나왔다.",
-      "url": "https://www.yna.co.kr/view/AKR20261214062252004",
-      "status": ""
     }
   ]
 }
