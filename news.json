@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "date": "2026-12-17",
-  "updatedAt": "2026-12-17T05:30:02+09:00",
+  "date": "2026-12-18",
+  "updatedAt": "2026-12-18T05:28:20+09:00",
   "counts": {
     "cases": 100,
     "casesUnread": 100,
@@ -1012,6 +1012,16 @@
   ],
   "eng": [
     {
+      "id": "n20261218_en1",
+      "title": "Guiding the lower courts?",
+      "publisher": "SCOTUSblog",
+      "date": "2026-12-10",
+      "sub": "영어 칼럼",
+      "summary": "미 연방대법원이 수정헌법 제14조 적법절차 조항상 부모의 양육·교육권을 인정한 Mahmoud v. Taylor와 학교 내 성정체성 전환 통보 사건 Mirabelli v. Bonta 등을 심리하며, 하급심에 구체적 기준을 남기지 않는 긴급안건(shadow docket) 관행의 혼선을 짚은 칼럼.",
+      "url": "https://www.scotusblog.com/2026/12/guiding-the-lower-courts/",
+      "status": "읽기 전"
+    },
+    {
       "id": "n20261217_en1",
       "title": "Court declines request from female wrestler seeking to avoid competing against transgender girls",
       "publisher": "SCOTUSblog",
@@ -1030,19 +1040,29 @@
       "summary": "부모 동의 없이 쉼터 청소년의 성전환 관련 상담을 허용한 워싱턴주 법령에 대해, 부모와 단체가 종교·양육권 침해를 주장하며 소송할 원고적격(standing)이 있는지를 다룬 미 연방대법원 변론 해설.",
       "url": "https://www.scotusblog.com/2026/12/justices-debate-whether-parents-challenge-to-gender-transition-policies-for-children-in-shelters/",
       "status": "읽기 전"
-    },
-    {
-      "id": "n20261215_en1",
-      "title": "Court declines to hear cases on Ten Commandments in public schools",
-      "publisher": "SCOTUSblog",
-      "date": "2026-12-14",
-      "sub": "영어 칼럼",
-      "summary": "미국 연방대법원이 공립학교 교실 내 십계명 게시 법률과 교사의 학생 성정체성·대명사 지침 거부 사건에 대한 상고를 모두 기각하며 1심·항소심 판단을 유지했다.",
-      "url": "https://www.scotusblog.com/2026/12/court-declines-to-hear-cases-on-ten-commandments-in-public-schools/",
-      "status": "읽기 전"
     }
   ],
   "articles": [
+    {
+      "id": "n20261218_2",
+      "title": "원민경 \"청소년 임신중지약 사용시 보호자 동의 여부 검토\"",
+      "publisher": "연합뉴스",
+      "date": "2026-12-17",
+      "sub": "성평등 · 가족정책",
+      "summary": "성평등가족부 장관 인터뷰. 청소년 임신중지약 보호자 동의 예외 검토와 관계성 폭력 사망검토제 도입, 법무부 입장에 따른 차별금지법 논의 진전 기대, 내년 다문화가족 차별 실태조사 계획을 다룸.",
+      "url": "https://www.yna.co.kr/view/AKR20261216116600530",
+      "status": "읽기 전"
+    },
+    {
+      "id": "h20261218_1",
+      "title": "4대 은행 모두 해킹 피해…AI 공격 진화에 금융권 비상(종합)",
+      "publisher": "연합뉴스",
+      "date": "2026-12-17",
+      "sub": "",
+      "summary": "우리은행 제휴서비스 신청 시스템 해킹(1만4천여 건 유출)으로 4대 시중은행 모두 해킹 피해를 겪으면서, AI 기반 고도화 공격에 대응하는 제로 트러스트 보안 전환이 과제로 떠올랐습니다.",
+      "url": "https://www.yna.co.kr/view/AKR20261217145451002",
+      "status": ""
+    },
     {
       "id": "h20261217_1",
       "title": "조희대 탄핵심판 논의 본격화…헌재, 전원재판부 평의 개최",
@@ -1064,33 +1084,13 @@
       "status": "읽기 전"
     },
     {
-      "id": "n20261216_1",
-      "title": "20년 묵은 '뜨거운 감자' 차별금지법 군불…'동성애' 등 뇌관",
-      "publisher": "머니S",
-      "date": "2026-12-15",
-      "sub": "평등권 · 차별금지법",
-      "summary": "박주민·정춘생·손솔·용혜인 의원 등 범여권 4당이 15일 차별금지법·평등법 논의 촉구 기자회견을 열고 헌법 제11조 제1항을 근거로 한 3개 제정안 심사를 촉구한 가운데, 성적 지향과 입증책임 전환 등 핵심 쟁점을 짚은 보도.",
-      "url": "https://www.sidae.com/article/2026121514133383222",
-      "status": "읽기 전"
-    },
-    {
-      "id": "n20261216_2",
-      "title": "파도 속에서 숨쉬기 [세상읽기]",
+      "id": "n20261218_1",
+      "title": "갈등 회피 비용, 누가 치르나 [한채윤의 비 온 뒤 무지개]",
       "publisher": "한겨레",
-      "date": "2026-12-15",
-      "sub": "성평등 · 칼럼",
-      "summary": "'다시 뛰는 여성정치'가 꼽은 2026년 여성정치 10대 뉴스를 짚으며, 가정폭력법 전면 개정과 여성긴급전화 1366·피해자 연대 전시 등 일상에서 이어갈 수 있는 성평등 실천을 제안한 칼럼.",
-      "url": "https://www.hani.co.kr/arti/opinion/column/1292184.html",
-      "status": "읽기 전"
-    },
-    {
-      "id": "n20261217_1",
-      "title": "日지자체, '해외 동성혼 첫 인정' 판결에 불복…\"호적제도에 영향\"",
-      "publisher": "파이낸셜뉴스",
-      "date": "2026-12-15",
-      "sub": "동성혼 · 일본",
-      "summary": "고베가정재판소 아마가사키지부가 해외 동성혼을 일본 호적법상 유효하다고 첫 인정한 심판에 대해, 아마가사키시가 호적제도 영향을 이유로 오사카고등재판소에 즉시 항고했다.",
-      "url": "https://www.fnnews.com/news/202612151553339400",
+      "date": "2026-12-16",
+      "sub": "차별금지법 · 평등권",
+      "summary": "서울시교육청 강사 교체와 법무부의 차별금지법 검토의견서(대법원 동성동반자 피부양자 판결 근거 추가, 성적 지향 공론화 요구 삭제)를 짚으며, 공적 기관의 갈등 회피 비용이 소수자에게 전가되는 구조를 비판한 칼럼.",
+      "url": "https://www.hani.co.kr/arti/opinion/column/1292341.html",
       "status": "읽기 전"
     }
   ]
