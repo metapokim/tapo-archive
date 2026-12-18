@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "date": "2026-12-18",
-  "updatedAt": "2026-12-18T05:28:20+09:00",
+  "date": "2026-12-19",
+  "updatedAt": "2026-12-19T05:26:35+09:00",
   "counts": {
     "cases": 100,
     "casesUnread": 100,
@@ -1012,6 +1012,16 @@
   ],
   "eng": [
     {
+      "id": "n20261219_en1",
+      "title": "Please Mind the Gap Between the Rich and the Poor",
+      "publisher": "Verfassungsblog",
+      "date": "2026-12-18",
+      "sub": "영어 칼럼",
+      "summary": "독일 연정이 난민 신청 아동에 대한 아동긴급보조금(Kindersofortzuschlag)만 폐지하기로 한 예산 합의를 헌법상 평등권과 국제인권법 관점에서 비판한 칼럼.",
+      "url": "https://verfassungsblog.de/please-mind-the-gap-between-the-rich-and-the-poor/",
+      "status": "읽기 전"
+    },
+    {
       "id": "n20261218_en1",
       "title": "Guiding the lower courts?",
       "publisher": "SCOTUSblog",
@@ -1030,19 +1040,39 @@
       "summary": "미 연방대법원이 워싱턴주 여고생 레슬링 선수의 트랜스젠더 선수 출전 배제 긴급가처분 신청을 기각(Alito·Thomas 대법관 반대의견)한 결정과 Title IX·주 차별금지법 쟁점을 정리한 글.",
       "url": "https://www.scotusblog.com/2026/12/court-declines-request-from-female-wrestler-seeking-to-avoid-competing-against-transgender-girls/",
       "status": "읽기 전"
-    },
-    {
-      "id": "n20261216_en1",
-      "title": "Justices debate whether parents’ challenge to gender transition policies for children in shelters may proceed",
-      "publisher": "SCOTUSblog",
-      "date": "2026-12-08",
-      "sub": "영어 칼럼",
-      "summary": "부모 동의 없이 쉼터 청소년의 성전환 관련 상담을 허용한 워싱턴주 법령에 대해, 부모와 단체가 종교·양육권 침해를 주장하며 소송할 원고적격(standing)이 있는지를 다룬 미 연방대법원 변론 해설.",
-      "url": "https://www.scotusblog.com/2026/12/justices-debate-whether-parents-challenge-to-gender-transition-policies-for-children-in-shelters/",
-      "status": "읽기 전"
     }
   ],
   "articles": [
+    {
+      "id": "n20261219_1",
+      "title": "직접 소송 나선 트랜스젠더 변호사 \"수술 안 해도, 못 해도 성별정정 가능해야\"",
+      "publisher": "한국일보",
+      "date": "2026-12-19",
+      "sub": "성별정정·기본권",
+      "summary": "박한희 변호사가 성별확정수술 없는 성별정정 기각에 불복해 대법원에 재항고하며, 2006년 대법원 지침과 일본 최고재판소 사례를 들어 수술 강제의 기본권 침해 문제를 짚은 인터뷰.",
+      "url": "https://www.hankookilbo.com/news/article/A2026121613590000950",
+      "status": "읽기 전"
+    },
+    {
+      "id": "n20261219_2",
+      "title": "울산 남구 사회복지공무원, 공공복지정책 아이디어 공모전 수상",
+      "publisher": "울산신문",
+      "date": "2026-12-18",
+      "sub": "생활동반자·복지",
+      "summary": "1인 가구와 비혈연 동거인으로 복지서비스 대상을 넓히기 위해 일본 시부야구 사례를 참고한 '생활동반자 지원 조례' 국가 표준 가이드라인을 제안해 장려상을 수상한 소식.",
+      "url": "https://www.ujnews.co.kr/news/newsview.php?ncode=1065578567100647",
+      "status": "읽기 전"
+    },
+    {
+      "id": "h20261219_1",
+      "title": "\"심장 분리\" 총재 이어 간부·사원도 반발 격화…한은, 사상 첫 총파업 가나",
+      "publisher": "매일경제",
+      "date": "2026-12-18",
+      "sub": "경제·사회",
+      "summary": "한국은행 본점 지방 이전설을 둘러싸고 총재와 부서장에 이어 일반 직원들까지 반대 성명을 내고 노조가 사상 첫 총파업 투표를 추진하며 갈등이 커지고 있다.",
+      "url": "https://www.mk.co.kr/news/economy/12237806",
+      "status": ""
+    },
     {
       "id": "n20261218_2",
       "title": "원민경 \"청소년 임신중지약 사용시 보호자 동의 여부 검토\"",
@@ -1062,36 +1092,6 @@
       "summary": "우리은행 제휴서비스 신청 시스템 해킹(1만4천여 건 유출)으로 4대 시중은행 모두 해킹 피해를 겪으면서, AI 기반 고도화 공격에 대응하는 제로 트러스트 보안 전환이 과제로 떠올랐습니다.",
       "url": "https://www.yna.co.kr/view/AKR20261217145451002",
       "status": ""
-    },
-    {
-      "id": "h20261217_1",
-      "title": "조희대 탄핵심판 논의 본격화…헌재, 전원재판부 평의 개최",
-      "publisher": "연합뉴스",
-      "date": "2026-12-17",
-      "sub": "헌법·사법",
-      "summary": "헌법재판소가 17일 오전 10시 재판관 9명 전원이 참여하는 첫 전원재판부 평의를 열고 조희대 대법원장 탄핵심판 진행 방향을 논의하며, 대법원은 정기 대법관회의를 연다.",
-      "url": "https://www.yna.co.kr/view/AKR20261216172200004",
-      "status": ""
-    },
-    {
-      "id": "n20261217_2",
-      "title": "장애인 교육 죽이는 한국 판사, 살리는 미국 판사 [세상읽기]",
-      "publisher": "한겨레",
-      "date": "2026-12-16",
-      "sub": "평등권 · 사법",
-      "summary": "미국의 적합성 원칙·최소 제한 환경 판례가 장애인교육법 입법을 이끈 반면, 한국 법원은 정원·행정지침 부재를 이유로 특수교육 지원과 대안평가 청구를 기각해 왔다고 비판한 차성안 교수의 칼럼.",
-      "url": "https://www.hani.co.kr/arti/opinion/column/1292347.html",
-      "status": "읽기 전"
-    },
-    {
-      "id": "n20261218_1",
-      "title": "갈등 회피 비용, 누가 치르나 [한채윤의 비 온 뒤 무지개]",
-      "publisher": "한겨레",
-      "date": "2026-12-16",
-      "sub": "차별금지법 · 평등권",
-      "summary": "서울시교육청 강사 교체와 법무부의 차별금지법 검토의견서(대법원 동성동반자 피부양자 판결 근거 추가, 성적 지향 공론화 요구 삭제)를 짚으며, 공적 기관의 갈등 회피 비용이 소수자에게 전가되는 구조를 비판한 칼럼.",
-      "url": "https://www.hani.co.kr/arti/opinion/column/1292341.html",
-      "status": "읽기 전"
     }
   ]
 }
