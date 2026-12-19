@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "date": "2026-12-19",
-  "updatedAt": "2026-12-19T05:26:35+09:00",
+  "date": "2026-12-20",
+  "updatedAt": "2026-12-20T05:29:54+09:00",
   "counts": {
     "cases": 100,
     "casesUnread": 100,
@@ -1012,6 +1012,16 @@
   ],
   "eng": [
     {
+      "id": "n20261220_en1",
+      "title": "EMSB v Quebec – A Lack of Courage, Not Law, in Interpreting Canada's Notwithstanding Clause",
+      "publisher": "Oxford Human Rights Hub",
+      "date": "2026-12-18",
+      "sub": "영어 칼럼",
+      "summary": "캐나다 대법원이 4:3으로 퀘벡 공립학교 종교상징 금지(무슬림 여성 교사 다수 영향)를 예외조항(제33조)으로 유지한 판결을 제28조 성평등 조항 취지와 함께 비판.",
+      "url": "https://ohrh.law.ox.ac.uk/emsb-v-quebec-a-lack-of-courage-not-law-in-interpreting-canadas-notwithstanding-clause/",
+      "status": "읽기 전"
+    },
+    {
       "id": "n20261219_en1",
       "title": "Please Mind the Gap Between the Rich and the Poor",
       "publisher": "Verfassungsblog",
@@ -1030,19 +1040,19 @@
       "summary": "미 연방대법원이 수정헌법 제14조 적법절차 조항상 부모의 양육·교육권을 인정한 Mahmoud v. Taylor와 학교 내 성정체성 전환 통보 사건 Mirabelli v. Bonta 등을 심리하며, 하급심에 구체적 기준을 남기지 않는 긴급안건(shadow docket) 관행의 혼선을 짚은 칼럼.",
       "url": "https://www.scotusblog.com/2026/12/guiding-the-lower-courts/",
       "status": "읽기 전"
-    },
-    {
-      "id": "n20261217_en1",
-      "title": "Court declines request from female wrestler seeking to avoid competing against transgender girls",
-      "publisher": "SCOTUSblog",
-      "date": "2026-12-16",
-      "sub": "영어 칼럼",
-      "summary": "미 연방대법원이 워싱턴주 여고생 레슬링 선수의 트랜스젠더 선수 출전 배제 긴급가처분 신청을 기각(Alito·Thomas 대법관 반대의견)한 결정과 Title IX·주 차별금지법 쟁점을 정리한 글.",
-      "url": "https://www.scotusblog.com/2026/12/court-declines-request-from-female-wrestler-seeking-to-avoid-competing-against-transgender-girls/",
-      "status": "읽기 전"
     }
   ],
   "articles": [
+    {
+      "id": "n20261220_2",
+      "title": "격랑 한가운데 선 헌재…대통령·대법원장 운명 '들었다 놨다'",
+      "publisher": "더팩트",
+      "date": "2026-12-20",
+      "sub": "헌법·사법",
+      "summary": "조희대 대법원장 탄핵심판(12/21 재판관회의·12/29 첫 변론준비기일), 조작기소 특검법 위헌 심판, 재판소원 등 헌재 핵심 현안을 정리.",
+      "url": "https://news.tf.co.kr/read/life/2403226.htm",
+      "status": "읽기 전"
+    },
     {
       "id": "n20261219_1",
       "title": "직접 소송 나선 트랜스젠더 변호사 \"수술 안 해도, 못 해도 성별정정 가능해야\"",
@@ -1054,6 +1064,26 @@
       "status": "읽기 전"
     },
     {
+      "id": "n20261220_1",
+      "title": "고령인구 1,100만, 韓 행복지수 67위, 작은 장례식, 황혼이혼…",
+      "publisher": "크리스천투데이",
+      "date": "2026-12-19",
+      "sub": "가족다양성",
+      "summary": "하이패밀리 '2026 가정 10대 뉴스' 선정. 제5차 건강가정기본계획 확정·가족 법적 정의 개정 추진(비혼동거 등 확대 검토), 남성 육아휴직 33.7%, 황혼이혼 역전 등을 다룸.",
+      "url": "https://www.christiantoday.co.kr/news/379448",
+      "status": "읽기 전"
+    },
+    {
+      "id": "h20261220_1",
+      "title": "李대통령 핵잠·원자력 논의가속 당부…靑 \"내년초 실무협의 진전\"(종합)",
+      "publisher": "연합뉴스",
+      "date": "2026-12-19",
+      "sub": "정치·외교",
+      "summary": "마러라고 한미정상회담(약 2시간). 핵추진잠수함·원자력·조선 협력 가속, 내년 초 실무협의 추진.",
+      "url": "https://www.yna.co.kr/view/AKR20261219044800001",
+      "status": ""
+    },
+    {
       "id": "n20261219_2",
       "title": "울산 남구 사회복지공무원, 공공복지정책 아이디어 공모전 수상",
       "publisher": "울산신문",
@@ -1062,36 +1092,6 @@
       "summary": "1인 가구와 비혈연 동거인으로 복지서비스 대상을 넓히기 위해 일본 시부야구 사례를 참고한 '생활동반자 지원 조례' 국가 표준 가이드라인을 제안해 장려상을 수상한 소식.",
       "url": "https://www.ujnews.co.kr/news/newsview.php?ncode=1065578567100647",
       "status": "읽기 전"
-    },
-    {
-      "id": "h20261219_1",
-      "title": "\"심장 분리\" 총재 이어 간부·사원도 반발 격화…한은, 사상 첫 총파업 가나",
-      "publisher": "매일경제",
-      "date": "2026-12-18",
-      "sub": "경제·사회",
-      "summary": "한국은행 본점 지방 이전설을 둘러싸고 총재와 부서장에 이어 일반 직원들까지 반대 성명을 내고 노조가 사상 첫 총파업 투표를 추진하며 갈등이 커지고 있다.",
-      "url": "https://www.mk.co.kr/news/economy/12237806",
-      "status": ""
-    },
-    {
-      "id": "n20261218_2",
-      "title": "원민경 \"청소년 임신중지약 사용시 보호자 동의 여부 검토\"",
-      "publisher": "연합뉴스",
-      "date": "2026-12-17",
-      "sub": "성평등 · 가족정책",
-      "summary": "성평등가족부 장관 인터뷰. 청소년 임신중지약 보호자 동의 예외 검토와 관계성 폭력 사망검토제 도입, 법무부 입장에 따른 차별금지법 논의 진전 기대, 내년 다문화가족 차별 실태조사 계획을 다룸.",
-      "url": "https://www.yna.co.kr/view/AKR20261216116600530",
-      "status": "읽기 전"
-    },
-    {
-      "id": "h20261218_1",
-      "title": "4대 은행 모두 해킹 피해…AI 공격 진화에 금융권 비상(종합)",
-      "publisher": "연합뉴스",
-      "date": "2026-12-17",
-      "sub": "",
-      "summary": "우리은행 제휴서비스 신청 시스템 해킹(1만4천여 건 유출)으로 4대 시중은행 모두 해킹 피해를 겪으면서, AI 기반 고도화 공격에 대응하는 제로 트러스트 보안 전환이 과제로 떠올랐습니다.",
-      "url": "https://www.yna.co.kr/view/AKR20261217145451002",
-      "status": ""
     }
   ]
 }
