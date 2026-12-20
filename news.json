@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "date": "2026-12-20",
-  "updatedAt": "2026-12-20T05:29:54+09:00",
+  "date": "2026-12-21",
+  "updatedAt": "2026-12-21T05:29:36+09:00",
   "counts": {
     "cases": 100,
     "casesUnread": 100,
@@ -1012,6 +1012,16 @@
   ],
   "eng": [
     {
+      "id": "n20261221_en1",
+      "title": "Beyond the 60% Ceiling: Disability, Functional Capacity and Equality in India",
+      "publisher": "Oxford Human Rights Hub",
+      "date": "2026-12-16",
+      "sub": "영어 칼럼",
+      "summary": "인도 대법원이 90% 지체장애 변호사의 공직 임용을 '장애 60% 초과' 요건으로 거부한 것을 헌법 제14·16조 평등권과 장애인권법 위반으로 판단해 임용을 명령한 판결 해설.",
+      "url": "https://ohrh.law.ox.ac.uk/beyond-the-60-ceiling-disability-functional-capacity-and-equality-in-india/",
+      "status": "읽기 전"
+    },
+    {
       "id": "n20261220_en1",
       "title": "EMSB v Quebec – A Lack of Courage, Not Law, in Interpreting Canada's Notwithstanding Clause",
       "publisher": "Oxford Human Rights Hub",
@@ -1030,16 +1040,6 @@
       "summary": "독일 연정이 난민 신청 아동에 대한 아동긴급보조금(Kindersofortzuschlag)만 폐지하기로 한 예산 합의를 헌법상 평등권과 국제인권법 관점에서 비판한 칼럼.",
       "url": "https://verfassungsblog.de/please-mind-the-gap-between-the-rich-and-the-poor/",
       "status": "읽기 전"
-    },
-    {
-      "id": "n20261218_en1",
-      "title": "Guiding the lower courts?",
-      "publisher": "SCOTUSblog",
-      "date": "2026-12-10",
-      "sub": "영어 칼럼",
-      "summary": "미 연방대법원이 수정헌법 제14조 적법절차 조항상 부모의 양육·교육권을 인정한 Mahmoud v. Taylor와 학교 내 성정체성 전환 통보 사건 Mirabelli v. Bonta 등을 심리하며, 하급심에 구체적 기준을 남기지 않는 긴급안건(shadow docket) 관행의 혼선을 짚은 칼럼.",
-      "url": "https://www.scotusblog.com/2026/12/guiding-the-lower-courts/",
-      "status": "읽기 전"
     }
   ],
   "articles": [
@@ -1054,6 +1054,36 @@
       "status": "읽기 전"
     },
     {
+      "id": "n20261221_1",
+      "title": "갈 길 먼 '아동 중심' 입양…친생부모 알권리에 소극적",
+      "publisher": "연합뉴스",
+      "date": "2026-12-20",
+      "sub": "가족다양성",
+      "summary": "예비 양부모 160명 조사에서 '가족은 심리적 유대' 91.9%인 반면 '선택·구성 가능한 관계' 동의는 48.8%에 그쳐, 탈혈연 인식이 가족 다양성까지 확장되지 않는 이중성을 짚음.",
+      "url": "https://www.yna.co.kr/view/AKR20261219041700530",
+      "status": "읽기 전"
+    },
+    {
+      "id": "n20261221_2",
+      "title": "프랑스, 부부간 성관계 의무 없앴다…민법 개정안 통과",
+      "publisher": "한겨레",
+      "date": "2026-12-20",
+      "sub": "가족법·인권",
+      "summary": "프랑스 상원이 민법 제215조를 개정해 배우자 간 성관계 의무가 없음을 명시. 결혼이 성관계에 대한 포괄적 동의가 아님을 못 박았으며 2024년 유럽인권재판소 판결이 계기.",
+      "url": "https://www.hani.co.kr/arti/international/europe/1292744.html",
+      "status": "읽기 전"
+    },
+    {
+      "id": "h20261221_1",
+      "title": "美 펀드 환전에 원화만 유독 약세...상반기 반도체 차익이 연말 청구서로",
+      "publisher": "조선비즈",
+      "date": "2026-12-20",
+      "sub": "경제·외환",
+      "summary": "블랙록 한국 ETF(EWY) 연말 분배금 약 3조1,500억 원 마련 매도·환전으로 원/달러 환율이 일시 1,350원까지 급등. 상반기 반도체 급등 차익이 연말 수급 변동으로 이어짐.",
+      "url": "http://cbiz.chosun.com/svc/bulletin/bulletin_art.html?contid=2026122000441",
+      "status": ""
+    },
+    {
       "id": "n20261219_1",
       "title": "직접 소송 나선 트랜스젠더 변호사 \"수술 안 해도, 못 해도 성별정정 가능해야\"",
       "publisher": "한국일보",
@@ -1061,36 +1091,6 @@
       "sub": "성별정정·기본권",
       "summary": "박한희 변호사가 성별확정수술 없는 성별정정 기각에 불복해 대법원에 재항고하며, 2006년 대법원 지침과 일본 최고재판소 사례를 들어 수술 강제의 기본권 침해 문제를 짚은 인터뷰.",
       "url": "https://www.hankookilbo.com/news/article/A2026121613590000950",
-      "status": "읽기 전"
-    },
-    {
-      "id": "n20261220_1",
-      "title": "고령인구 1,100만, 韓 행복지수 67위, 작은 장례식, 황혼이혼…",
-      "publisher": "크리스천투데이",
-      "date": "2026-12-19",
-      "sub": "가족다양성",
-      "summary": "하이패밀리 '2026 가정 10대 뉴스' 선정. 제5차 건강가정기본계획 확정·가족 법적 정의 개정 추진(비혼동거 등 확대 검토), 남성 육아휴직 33.7%, 황혼이혼 역전 등을 다룸.",
-      "url": "https://www.christiantoday.co.kr/news/379448",
-      "status": "읽기 전"
-    },
-    {
-      "id": "h20261220_1",
-      "title": "李대통령 핵잠·원자력 논의가속 당부…靑 \"내년초 실무협의 진전\"(종합)",
-      "publisher": "연합뉴스",
-      "date": "2026-12-19",
-      "sub": "정치·외교",
-      "summary": "마러라고 한미정상회담(약 2시간). 핵추진잠수함·원자력·조선 협력 가속, 내년 초 실무협의 추진.",
-      "url": "https://www.yna.co.kr/view/AKR20261219044800001",
-      "status": ""
-    },
-    {
-      "id": "n20261219_2",
-      "title": "울산 남구 사회복지공무원, 공공복지정책 아이디어 공모전 수상",
-      "publisher": "울산신문",
-      "date": "2026-12-18",
-      "sub": "생활동반자·복지",
-      "summary": "1인 가구와 비혈연 동거인으로 복지서비스 대상을 넓히기 위해 일본 시부야구 사례를 참고한 '생활동반자 지원 조례' 국가 표준 가이드라인을 제안해 장려상을 수상한 소식.",
-      "url": "https://www.ujnews.co.kr/news/newsview.php?ncode=1065578567100647",
       "status": "읽기 전"
     }
   ]
