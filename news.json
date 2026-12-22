@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "date": "2026-12-22",
-  "updatedAt": "2026-12-22T05:32:16+09:00",
+  "date": "2026-12-23",
+  "updatedAt": "2026-12-23T05:28:29+09:00",
   "counts": {
     "cases": 100,
     "casesUnread": 100,
@@ -1012,6 +1012,16 @@
   ],
   "eng": [
     {
+      "id": "n20261223_en1",
+      "title": "Constitutional Equality under Attack: How Anti-Egalitarianism Drives Democratic Backsliding",
+      "publisher": "ICONnect Blog",
+      "date": "2026-12-22",
+      "sub": "영어 칼럼",
+      "summary": "반평등주의가 미국 행정권·독일 공론장·영국 Equality Act 폐지 공약 등을 통해 입헌적 평등과 민주주의를 후퇴시키는 양상과 헌법적 대응 방향을 짚는다.",
+      "url": "https://www.iconnectblog.com/constitutional-equality-under-attack-how-anti-egalitarianism-drives-democratic-backsliding/",
+      "status": "읽기 전"
+    },
+    {
       "id": "n20261222_en1",
       "title": "L.Z. and D.Z. v. Italy – Children's visibility and legal representation before the ECtHR",
       "publisher": "Strasbourg Observers",
@@ -1030,19 +1040,39 @@
       "summary": "인도 대법원이 90% 지체장애 변호사의 공직 임용을 '장애 60% 초과' 요건으로 거부한 것을 헌법 제14·16조 평등권과 장애인권법 위반으로 판단해 임용을 명령한 판결 해설.",
       "url": "https://ohrh.law.ox.ac.uk/beyond-the-60-ceiling-disability-functional-capacity-and-equality-in-india/",
       "status": "읽기 전"
-    },
-    {
-      "id": "n20261220_en1",
-      "title": "EMSB v Quebec – A Lack of Courage, Not Law, in Interpreting Canada's Notwithstanding Clause",
-      "publisher": "Oxford Human Rights Hub",
-      "date": "2026-12-18",
-      "sub": "영어 칼럼",
-      "summary": "캐나다 대법원이 4:3으로 퀘벡 공립학교 종교상징 금지(무슬림 여성 교사 다수 영향)를 예외조항(제33조)으로 유지한 판결을 제28조 성평등 조항 취지와 함께 비판.",
-      "url": "https://ohrh.law.ox.ac.uk/emsb-v-quebec-a-lack-of-courage-not-law-in-interpreting-canadas-notwithstanding-clause/",
-      "status": "읽기 전"
     }
   ],
   "articles": [
+    {
+      "id": "n20261223_2",
+      "title": "헌재 재판소원 시행 9개월 만에 오늘 첫 선고…사법부 촉각",
+      "publisher": "연합뉴스",
+      "date": "2026-12-23",
+      "sub": "헌법 · 재판소원",
+      "summary": "헌법재판소가 12월 23일 오후 2시 재판소원 시행 9개월여 만에 첫 선고 2건(녹십자 과징금·김영수 변호사 영장 사본)과 대법관 후보 재제청 권한쟁의심판·이진숙 의원 헌법소원을 선고한다.",
+      "url": "https://www.yna.co.kr/view/AKR20261222173900004",
+      "status": "읽기 전"
+    },
+    {
+      "id": "h20261223_1",
+      "title": "충남 서천서 밤중 규모 3.6 지진…'거의 모든 사람이 느낄 진동'(종합)",
+      "publisher": "연합뉴스",
+      "date": "2026-12-23",
+      "sub": "",
+      "summary": "12월 22일 밤 11시 58분 충남 서천군 한산면에서 규모 3.6 지진이 발생해 여진 7회가 이어졌고, 피해 신고는 없으나 중대본 비상 1단계가 가동됐다.",
+      "url": "https://www.yna.co.kr/view/AKR20261222186952530",
+      "status": ""
+    },
+    {
+      "id": "n20261223_1",
+      "title": "더 넓어진 돌봄 손길···'모두의 가족사업' 개편",
+      "publisher": "KTV 국민방송",
+      "date": "2026-12-22",
+      "sub": "가족다양성 · 정책",
+      "summary": "성평등가족부가 2027년부터 취약·위기가족 대상 '온가족보듬사업'을 가족 형태와 무관한 1인가구·가족 보편 지원 '모두의 가족사업'(예산 287억 원)으로 개편하고 1인가구 자립 프로그램 '홀로서기스쿨'을 신설한다.",
+      "url": "https://www.ktv.go.kr/content/view?content_id=766016",
+      "status": "읽기 전"
+    },
     {
       "id": "n20261222_1",
       "title": "경조휴가 대상에서 부계와 모계 조부모를 달리 대우하는 것은 차별 권고",
@@ -1061,36 +1091,6 @@
       "sub": "헌법·사법",
       "summary": "국회 법사위가 헌법재판소 재판관 9명 중 3명 이상을 비법조인으로 의무화하는 헌재법 개정안과 탄핵 파면자 피선거권 5년 제한안을 상정·소위 회부해 헌법 제111조 위헌 논란이 불거짐.",
       "url": "https://www.joongang.co.kr/article/25489507",
-      "status": "읽기 전"
-    },
-    {
-      "id": "h20261222_1",
-      "title": "美상원서 中 첨단 AI칩 접근 저지 위한 수출통제 강화법 통과",
-      "publisher": "연합뉴스",
-      "date": "2026-12-21",
-      "sub": "경제·국제",
-      "summary": "미 상원이 동맹국 수출통제 동참을 압박하는 MATCH Act 포함 반도체 수출통제 5법 패키지(S.6088)를 만장일치 가결. 하원 표결 예정으로 삼성·SK 중국 공장 영향권.",
-      "url": "https://www.yna.co.kr/view/AKR20261221001900071",
-      "status": ""
-    },
-    {
-      "id": "n20261220_2",
-      "title": "격랑 한가운데 선 헌재…대통령·대법원장 운명 '들었다 놨다'",
-      "publisher": "더팩트",
-      "date": "2026-12-20",
-      "sub": "헌법·사법",
-      "summary": "조희대 대법원장 탄핵심판(12/21 재판관회의·12/29 첫 변론준비기일), 조작기소 특검법 위헌 심판, 재판소원 등 헌재 핵심 현안을 정리.",
-      "url": "https://news.tf.co.kr/read/life/2403226.htm",
-      "status": "읽기 전"
-    },
-    {
-      "id": "n20261221_1",
-      "title": "갈 길 먼 '아동 중심' 입양…친생부모 알권리에 소극적",
-      "publisher": "연합뉴스",
-      "date": "2026-12-20",
-      "sub": "가족다양성",
-      "summary": "예비 양부모 160명 조사에서 '가족은 심리적 유대' 91.9%인 반면 '선택·구성 가능한 관계' 동의는 48.8%에 그쳐, 탈혈연 인식이 가족 다양성까지 확장되지 않는 이중성을 짚음.",
-      "url": "https://www.yna.co.kr/view/AKR20261219041700530",
       "status": "읽기 전"
     }
   ]
