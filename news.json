@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "date": "2026-12-23",
-  "updatedAt": "2026-12-23T05:28:29+09:00",
+  "date": "2026-12-24",
+  "updatedAt": "2026-12-24T05:36:04+09:00",
   "counts": {
     "cases": 100,
     "casesUnread": 100,
@@ -1012,6 +1012,16 @@
   ],
   "eng": [
     {
+      "id": "n20261224_en1",
+      "title": "Exhausting Domestic Remedies or Exhausting the Rule of Law? Kavala v. Türkiye (No. 2)",
+      "publisher": "Strasbourg Observers",
+      "date": "2026-12-22",
+      "sub": "영어 칼럼",
+      "summary": "ECHR의 '국내구제 완료'(제35조 1항) 요건을 적용할 때 법원 독립과 판결 준수 등 법치주의 건전성을 함께 따져야 한다는 보조성 원칙론.",
+      "url": "https://strasbourgobservers.com/2026/12/22/exhausting-domestic-remedies-or-exhausting-the-rule-of-law-kavala-v-turkiye-n/",
+      "status": "읽기 전"
+    },
+    {
       "id": "n20261223_en1",
       "title": "Constitutional Equality under Attack: How Anti-Egalitarianism Drives Democratic Backsliding",
       "publisher": "ICONnect Blog",
@@ -1030,16 +1040,6 @@
       "summary": "입양·면접교섭 지연으로 가족 재결합이 무산된 사안에서 유럽인권협약 제8조 위반을 인정한 ECtHR 판결을 두고, 부모-자녀 이익충돌과 아동의 독립 대리권 부족을 짚은 해설.",
       "url": "https://strasbourgobservers.com/2026/12/18/l-z-and-d-z-v-italy-childrens-visibility-and-legal-representation-before-the-ecthr/",
       "status": "읽기 전"
-    },
-    {
-      "id": "n20261221_en1",
-      "title": "Beyond the 60% Ceiling: Disability, Functional Capacity and Equality in India",
-      "publisher": "Oxford Human Rights Hub",
-      "date": "2026-12-16",
-      "sub": "영어 칼럼",
-      "summary": "인도 대법원이 90% 지체장애 변호사의 공직 임용을 '장애 60% 초과' 요건으로 거부한 것을 헌법 제14·16조 평등권과 장애인권법 위반으로 판단해 임용을 명령한 판결 해설.",
-      "url": "https://ohrh.law.ox.ac.uk/beyond-the-60-ceiling-disability-functional-capacity-and-equality-in-india/",
-      "status": "읽기 전"
     }
   ],
   "articles": [
@@ -1054,43 +1054,43 @@
       "status": "읽기 전"
     },
     {
-      "id": "h20261223_1",
-      "title": "충남 서천서 밤중 규모 3.6 지진…'거의 모든 사람이 느낄 진동'(종합)",
+      "id": "n20261224_1",
+      "title": "헌재, 재판소원 첫 인용…녹십자 20억 과징금 상고기각 취소",
       "publisher": "연합뉴스",
       "date": "2026-12-23",
-      "sub": "",
-      "summary": "12월 22일 밤 11시 58분 충남 서천군 한산면에서 규모 3.6 지진이 발생해 여진 7회가 이어졌고, 피해 신고는 없으나 중대본 비상 1단계가 가동됐다.",
-      "url": "https://www.yna.co.kr/view/AKR20261222186952530",
-      "status": ""
-    },
-    {
-      "id": "n20261223_1",
-      "title": "더 넓어진 돌봄 손길···'모두의 가족사업' 개편",
-      "publisher": "KTV 국민방송",
-      "date": "2026-12-22",
-      "sub": "가족다양성 · 정책",
-      "summary": "성평등가족부가 2027년부터 취약·위기가족 대상 '온가족보듬사업'을 가족 형태와 무관한 1인가구·가족 보편 지원 '모두의 가족사업'(예산 287억 원)으로 개편하고 1인가구 자립 프로그램 '홀로서기스쿨'을 신설한다.",
-      "url": "https://www.ktv.go.kr/content/view?content_id=766016",
+      "sub": "헌법·판례",
+      "summary": "2026헌마716 전원일치 인용(재판소원 제1호). 형사 무죄 확정과 엇갈린 행정소송을 심리불속행 기각한 대법원 2025두35481 판결이 재판청구권을 침해했다며 취소.",
+      "url": "https://www.yna.co.kr/view/AKR20261223133952004",
       "status": "읽기 전"
     },
     {
-      "id": "n20261222_1",
-      "title": "경조휴가 대상에서 부계와 모계 조부모를 달리 대우하는 것은 차별 권고",
-      "publisher": "국가인권위원회",
-      "date": "2026-12-21",
-      "sub": "가족법·평등",
-      "summary": "민법 제768조상 부계·모계 조부모는 동등한 2촌 직계존속이고 호주제 폐지로 가족법제가 평등 중심으로 변화한 만큼, 배우자 외조부모를 경조휴가에서 제외한 복무규정은 합리적 근거 없는 차별이라며 시정 권고(결정일 2026-12-09).",
-      "url": "https://www.humanrights.go.kr/base/board/read?boardManagementNo=24&boardNo=7612491&menuLevel=3&menuNo=91",
+      "id": "n20261224_2",
+      "title": "헌재, '피의자만 영장 사본' 형소법 헌법불합치…재판소원 인용",
+      "publisher": "연합뉴스",
+      "date": "2026-12-23",
+      "sub": "헌법·판례",
+      "summary": "2026헌마1247 7:2 인용(반대 정형식·조한창). 피의자에게만 압수수색영장 사본을 주도록 한 형소법 제219조 헌법불합치(개정 시한 2028.4.30) 및 대법원 2023모1661 결정 취소.",
+      "url": "https://www.yna.co.kr/view/AKR20261223138800004",
       "status": "읽기 전"
     },
     {
-      "id": "n20261222_2",
-      "title": "조희대 탄핵심판 앞두고…與, '비법조인 재판관 3명' 법안 상정",
-      "publisher": "중앙일보",
-      "date": "2026-12-21",
-      "sub": "헌법·사법",
-      "summary": "국회 법사위가 헌법재판소 재판관 9명 중 3명 이상을 비법조인으로 의무화하는 헌재법 개정안과 탄핵 파면자 피선거권 5년 제한안을 상정·소위 회부해 헌법 제111조 위헌 논란이 불거짐.",
-      "url": "https://www.joongang.co.kr/article/25489507",
+      "id": "n20261224_3",
+      "title": "헌재, 국힘 '대법관 재제청' 권한쟁의심판 전원일치 각하",
+      "publisher": "연합뉴스",
+      "date": "2026-12-23",
+      "sub": "헌법",
+      "summary": "국민의힘 의원 109명 청구. 대법관 임명동의권은 국회 권한이며 제3자 소송담당 규정이 없어 전원일치 각하. 본안 판단은 12/29 조희대 탄핵심판 변론준비기일로.",
+      "url": "https://www.yna.co.kr/view/AKR20261223111800004",
+      "status": "읽기 전"
+    },
+    {
+      "id": "n20261224_4",
+      "title": "[김숙자의 함께 사는 법] 이재명 정부에서 가족정책이 보이지 않는다",
+      "publisher": "여성신문",
+      "date": "2026-12-23",
+      "sub": "가족다양성",
+      "summary": "전 가족정책관 칼럼. 다변화된 가족 형태에도 건강가정기본법 제3조 제1호가 '혼인·혈연·입양'으로 가족을 한정하고 법 개정이 진전되지 않은 현실을 비판.",
+      "url": "https://www.womennews.co.kr/news/articleView.html?idxno=286031",
       "status": "읽기 전"
     }
   ]
