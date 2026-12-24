@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "date": "2026-12-24",
-  "updatedAt": "2026-12-24T09:33:36+09:00",
+  "date": "2026-12-25",
+  "updatedAt": "2026-12-25T05:29:50+09:00",
   "counts": {
     "cases": 100,
     "casesUnread": 100,
@@ -1012,6 +1012,16 @@
   ],
   "eng": [
     {
+      "id": "n20261225_en1",
+      "title": "EU Values and the Future of Fundamental Rights: The Promise and Perils of Article 2 TEU",
+      "publisher": "Verfassungsblog",
+      "date": "2026-12-23",
+      "sub": "영어 칼럼",
+      "summary": "EU 조약 제2조(가치 조항)가 LGBTI+ 콘텐츠 제한·이민·낙태 금지 등에 적용될 때의 기본권 보호 가능성과 편향 위험을 분석(Vilija Vėlyvytė).",
+      "url": "https://verfassungsblog.de/eu-values-and-the-future-of-fundamental-rights/",
+      "status": "읽기 전"
+    },
+    {
       "id": "n20261224_en1",
       "title": "Exhausting Domestic Remedies or Exhausting the Rule of Law? Kavala v. Türkiye (No. 2)",
       "publisher": "Strasbourg Observers",
@@ -1030,67 +1040,57 @@
       "summary": "반평등주의가 미국 행정권·독일 공론장·영국 Equality Act 폐지 공약 등을 통해 입헌적 평등과 민주주의를 후퇴시키는 양상과 헌법적 대응 방향을 짚는다.",
       "url": "https://www.iconnectblog.com/constitutional-equality-under-attack-how-anti-egalitarianism-drives-democratic-backsliding/",
       "status": "읽기 전"
-    },
-    {
-      "id": "n20261222_en1",
-      "title": "L.Z. and D.Z. v. Italy – Children's visibility and legal representation before the ECtHR",
-      "publisher": "Strasbourg Observers",
-      "date": "2026-12-18",
-      "sub": "영어 칼럼",
-      "summary": "입양·면접교섭 지연으로 가족 재결합이 무산된 사안에서 유럽인권협약 제8조 위반을 인정한 ECtHR 판결을 두고, 부모-자녀 이익충돌과 아동의 독립 대리권 부족을 짚은 해설.",
-      "url": "https://strasbourgobservers.com/2026/12/18/l-z-and-d-z-v-italy-childrens-visibility-and-legal-representation-before-the-ecthr/",
-      "status": "읽기 전"
     }
   ],
   "articles": [
     {
-      "id": "n20261223_2",
-      "title": "헌재 재판소원 시행 9개월 만에 오늘 첫 선고…사법부 촉각",
+      "id": "n20261225_5",
+      "title": "조 대법원장, 직접 헌재 변론 나서나…29일 첫 변론준비기일",
       "publisher": "연합뉴스",
-      "date": "2026-12-23",
-      "sub": "헌법 · 재판소원",
-      "summary": "헌법재판소가 12월 23일 오후 2시 재판소원 시행 9개월여 만에 첫 선고 2건(녹십자 과징금·김영수 변호사 영장 사본)과 대법관 후보 재제청 권한쟁의심판·이진숙 의원 헌법소원을 선고한다.",
-      "url": "https://www.yna.co.kr/view/AKR20261222173900004",
+      "date": "2026-12-25",
+      "sub": "헌법·탄핵",
+      "summary": "조희대 대법원장 탄핵심판(2026헌나1) 첫 변론준비기일이 12/29 15:00 열리며, 조 측 본안 전 각하 주장이 예상된다.",
+      "url": "https://www.yna.co.kr/view/AKR20261224174200004",
       "status": "읽기 전"
     },
     {
-      "id": "n20261224_1",
-      "title": "헌재, 재판소원 첫 인용…녹십자 20억 과징금 상고기각 취소",
+      "id": "n20261225_1",
+      "title": "대법 \"최태원, 노소영에 9천440억원 지급\"…9년 소송 종지부",
       "publisher": "연합뉴스",
-      "date": "2026-12-23",
-      "sub": "헌법·판례",
-      "summary": "2026헌마716 전원일치 인용(재판소원 제1호). 형사 무죄 확정과 엇갈린 행정소송을 심리불속행 기각한 대법원 2025두35481 판결이 재판청구권을 침해했다며 취소.",
-      "url": "https://www.yna.co.kr/view/AKR20261223133952004",
+      "date": "2026-12-24",
+      "sub": "가족법·판례",
+      "summary": "대법원 2부가 재상고를 기각해 파기환송심의 9,440억 원 현금 지급(최 2/3·노 1/3)을 확정했으며, 선고 직후 완납 보도도 이어졌다.",
+      "url": "https://www.yna.co.kr/view/AKR20261224064200004",
       "status": "읽기 전"
     },
     {
-      "id": "n20261224_2",
-      "title": "헌재, '피의자만 영장 사본' 형소법 헌법불합치…재판소원 인용",
+      "id": "n20261225_2",
+      "title": "윤석열, 김건희 이어 '명태균 여론조사 무상수수' 무죄 확정",
       "publisher": "연합뉴스",
-      "date": "2026-12-23",
-      "sub": "헌법·판례",
-      "summary": "2026헌마1247 7:2 인용(반대 정형식·조한창). 피의자에게만 압수수색영장 사본을 주도록 한 형소법 제219조 헌법불합치(개정 시한 2028.4.30) 및 대법원 2023모1661 결정 취소.",
-      "url": "https://www.yna.co.kr/view/AKR20261223138800004",
+      "date": "2026-12-24",
+      "sub": "헌법·사법",
+      "summary": "대법원 2부가 2026.11.19 전원합의체(2026도6826) 법리를 원용해 특검 상고를 기각하고 정치자금법 위반 무죄를 확정했다.",
+      "url": "https://www.yna.co.kr/view/AKR20261224070651004",
       "status": "읽기 전"
     },
     {
-      "id": "n20261224_3",
-      "title": "헌재, 국힘 '대법관 재제청' 권한쟁의심판 전원일치 각하",
+      "id": "n20261225_3",
+      "title": "'내란 가담' 김명수 前합참의장 1심 무죄…\"지휘체계서 배제돼\"",
       "publisher": "연합뉴스",
-      "date": "2026-12-23",
-      "sub": "헌법",
-      "summary": "국민의힘 의원 109명 청구. 대법관 임명동의권은 국회 권한이며 제3자 소송담당 규정이 없어 전원일치 각하. 본안 판단은 12/29 조희대 탄핵심판 변론준비기일로.",
-      "url": "https://www.yna.co.kr/view/AKR20261223111800004",
+      "date": "2026-12-24",
+      "sub": "헌법·내란",
+      "summary": "서울중앙지법이 김명수 전 합참의장 등 4명 전원에게 무죄를 선고했고(전 대법원장과 동명이인), 2차 종합특검은 항소 방침을 밝혔다.",
+      "url": "https://www.yna.co.kr/view/AKR20261224115051004",
       "status": "읽기 전"
     },
     {
-      "id": "n20261224_4",
-      "title": "[김숙자의 함께 사는 법] 이재명 정부에서 가족정책이 보이지 않는다",
-      "publisher": "여성신문",
-      "date": "2026-12-23",
+      "id": "n20261225_4",
+      "title": "\"1인 가구 820만…결혼 외 더불어 사는 다양한 길 논의를\"",
+      "publisher": "한겨레",
+      "date": "2026-12-24",
       "sub": "가족다양성",
-      "summary": "전 가족정책관 칼럼. 다변화된 가족 형태에도 건강가정기본법 제3조 제1호가 '혼인·혈연·입양'으로 가족을 한정하고 법 개정이 진전되지 않은 현실을 비판.",
-      "url": "https://www.womennews.co.kr/news/articleView.html?idxno=286031",
+      "summary": "전문의 반유화 인터뷰로 1인 가구 820만 시대 결혼 이분법 밖의 돌봄·친밀함과 제도적 뒷받침 필요성을 짚었다.",
+      "url": "https://www.hani.co.kr/arti/culture/book/1293597.html",
       "status": "읽기 전"
     }
   ]
