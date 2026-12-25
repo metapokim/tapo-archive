@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "date": "2026-12-25",
-  "updatedAt": "2026-12-25T05:29:50+09:00",
+  "date": "2026-12-26",
+  "updatedAt": "2026-12-26T05:31:29+09:00",
   "counts": {
     "cases": 100,
     "casesUnread": 100,
@@ -1012,6 +1012,16 @@
   ],
   "eng": [
     {
+      "id": "n20261226_en1",
+      "title": "Consultation and Custom: The New Zealand High Court's Judgment in Lawyers for Climate Action v Minister of Climate Change",
+      "publisher": "Verfassungsblog",
+      "date": "2026-12-24",
+      "sub": "영어 칼럼",
+      "summary": "뉴질랜드 고등법원 기후소송 판결 해설. 기후정책 실질 변경 시 '진정한 협의' 의무와 관습국제법이 장관 재량에 실체적 제약을 줄 가능성을 분석(무료 전문).",
+      "url": "https://verfassungsblog.de/consultation-and-custom/",
+      "status": "읽기 전"
+    },
+    {
       "id": "n20261225_en1",
       "title": "EU Values and the Future of Fundamental Rights: The Promise and Perils of Article 2 TEU",
       "publisher": "Verfassungsblog",
@@ -1030,19 +1040,19 @@
       "summary": "ECHR의 '국내구제 완료'(제35조 1항) 요건을 적용할 때 법원 독립과 판결 준수 등 법치주의 건전성을 함께 따져야 한다는 보조성 원칙론.",
       "url": "https://strasbourgobservers.com/2026/12/22/exhausting-domestic-remedies-or-exhausting-the-rule-of-law-kavala-v-turkiye-n/",
       "status": "읽기 전"
-    },
-    {
-      "id": "n20261223_en1",
-      "title": "Constitutional Equality under Attack: How Anti-Egalitarianism Drives Democratic Backsliding",
-      "publisher": "ICONnect Blog",
-      "date": "2026-12-22",
-      "sub": "영어 칼럼",
-      "summary": "반평등주의가 미국 행정권·독일 공론장·영국 Equality Act 폐지 공약 등을 통해 입헌적 평등과 민주주의를 후퇴시키는 양상과 헌법적 대응 방향을 짚는다.",
-      "url": "https://www.iconnectblog.com/constitutional-equality-under-attack-how-anti-egalitarianism-drives-democratic-backsliding/",
-      "status": "읽기 전"
     }
   ],
   "articles": [
+    {
+      "id": "n20261226_1",
+      "title": "대법관을 증언대에 앉혀도 되나…曺 탄핵심판 핵심 쟁점으로",
+      "publisher": "연합뉴스",
+      "date": "2026-12-26",
+      "sub": "헌법·사법",
+      "summary": "국회 소추단이 전·현직 대법관 6명 포함 32명을 증인으로 신청하고 조 대법원장 측이 반발. 12/29(화) 15:00 첫 변론준비기일을 앞두고 법원조직법 제65조 합의 비공개 원칙과 증인 채택 여부가 핵심 쟁점으로 부상.",
+      "url": "https://www.yna.co.kr/view/AKR20261225047600004",
+      "status": "읽기 전"
+    },
     {
       "id": "n20261225_5",
       "title": "조 대법원장, 직접 헌재 변론 나서나…29일 첫 변론준비기일",
@@ -1054,44 +1064,34 @@
       "status": "읽기 전"
     },
     {
-      "id": "n20261225_1",
-      "title": "대법 \"최태원, 노소영에 9천440억원 지급\"…9년 소송 종지부",
-      "publisher": "연합뉴스",
-      "date": "2026-12-24",
-      "sub": "가족법·판례",
-      "summary": "대법원 2부가 재상고를 기각해 파기환송심의 9,440억 원 현금 지급(최 2/3·노 1/3)을 확정했으며, 선고 직후 완납 보도도 이어졌다.",
-      "url": "https://www.yna.co.kr/view/AKR20261224064200004",
+      "id": "n20261226_2",
+      "title": "양육비 한 푼 안 준 아버지…내 사망보험금은 받을 수 있다?",
+      "publisher": "이데일리",
+      "date": "2026-12-25",
+      "sub": "가족법·상속",
+      "summary": "보험연구원 보고서 분석. 올해 시행된 구하라법(민법 제1004조의2)으로 상속권을 잃어도 사망보험금은 수익자 지정에 따라 수령 가능하며, '법정상속인' 지정 시 해석이 갈리는 사각지대 지적.",
+      "url": "https://tv.edaily.co.kr/News/NewsRead?Kind=257&NewsId=01338246645682128",
       "status": "읽기 전"
     },
     {
-      "id": "n20261225_2",
-      "title": "윤석열, 김건희 이어 '명태균 여론조사 무상수수' 무죄 확정",
-      "publisher": "연합뉴스",
-      "date": "2026-12-24",
-      "sub": "헌법·사법",
-      "summary": "대법원 2부가 2026.11.19 전원합의체(2026도6826) 법리를 원용해 특검 상고를 기각하고 정치자금법 위반 무죄를 확정했다.",
-      "url": "https://www.yna.co.kr/view/AKR20261224070651004",
+      "id": "n20261226_3",
+      "title": "출산율 반등에도 돌봄 부담 여전…여성 가사·돌봄 시간 남성의 2.7배",
+      "publisher": "더파워",
+      "date": "2026-12-25",
+      "sub": "가족·돌봄",
+      "summary": "국가데이터처 「한국의 사회동향 2026」 분석. 합계출산율 0.799명 반등에도 2024년 여성 하루 가사·돌봄 시간 194분 vs 남성 71분(2.7배), 60세 이상 성인 돌봄 비중 25.0%→39.2%.",
+      "url": "https://www.thepowernews.co.kr/view.php?ud=202612241537336295de3f0aa1be_7",
       "status": "읽기 전"
     },
     {
-      "id": "n20261225_3",
-      "title": "'내란 가담' 김명수 前합참의장 1심 무죄…\"지휘체계서 배제돼\"",
+      "id": "h20261226_1",
+      "title": "관세청 여행자 세관신고 웹 AI 해킹…86만 명 개인정보 유출 추정",
       "publisher": "연합뉴스",
-      "date": "2026-12-24",
-      "sub": "헌법·내란",
-      "summary": "서울중앙지법이 김명수 전 합참의장 등 4명 전원에게 무죄를 선고했고(전 대법원장과 동명이인), 2차 종합특검은 항소 방침을 밝혔다.",
-      "url": "https://www.yna.co.kr/view/AKR20261224115051004",
-      "status": "읽기 전"
-    },
-    {
-      "id": "n20261225_4",
-      "title": "\"1인 가구 820만…결혼 외 더불어 사는 다양한 길 논의를\"",
-      "publisher": "한겨레",
-      "date": "2026-12-24",
-      "sub": "가족다양성",
-      "summary": "전문의 반유화 인터뷰로 1인 가구 820만 시대 결혼 이분법 밖의 돌봄·친밀함과 제도적 뒷받침 필요성을 짚었다.",
-      "url": "https://www.hani.co.kr/arti/culture/book/1293597.html",
-      "status": "읽기 전"
+      "date": "2026-12-25",
+      "sub": "",
+      "summary": "12/22 AI 활용 해킹으로 비정상 접근 확인. 2021년 개설 이후 약 5년치 성명·생년월일·여권번호 앞 3자리·일부 세관신고 내역 등 노출 추정, 유출 의심자 전원에게 알림톡 발송.",
+      "url": "https://www.yna.co.kr/view/AKR20261225038052002",
+      "status": ""
     }
   ]
 }
