@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "date": "2026-12-26",
-  "updatedAt": "2026-12-26T05:31:29+09:00",
+  "date": "2026-12-27",
+  "updatedAt": "2026-12-27T05:33:44+09:00",
   "counts": {
     "cases": 100,
     "casesUnread": 100,
@@ -1012,6 +1012,16 @@
   ],
   "eng": [
     {
+      "id": "n20261227_en1",
+      "title": "Closing Ranks for Strasbourg: Unanimous Support for ECHR Accession at the Hearing in Opinion 1/25",
+      "publisher": "Verfassungsblog",
+      "date": "2026-12-22",
+      "sub": "영어 칼럼",
+      "summary": "EU의 유럽인권협약(ECHR) 가입 재추진과 관련해 EU사법재판소(CJEU) 의견 1/25 심문에서 논의된 공동응소·상호신뢰·인권 관할 쟁점을 짚은 칼럼.",
+      "url": "https://verfassungsblog.de/closing-ranks-for-strasbourg/",
+      "status": "읽기 전"
+    },
+    {
       "id": "n20261226_en1",
       "title": "Consultation and Custom: The New Zealand High Court's Judgment in Lawyers for Climate Action v Minister of Climate Change",
       "publisher": "Verfassungsblog",
@@ -1030,19 +1040,19 @@
       "summary": "EU 조약 제2조(가치 조항)가 LGBTI+ 콘텐츠 제한·이민·낙태 금지 등에 적용될 때의 기본권 보호 가능성과 편향 위험을 분석(Vilija Vėlyvytė).",
       "url": "https://verfassungsblog.de/eu-values-and-the-future-of-fundamental-rights/",
       "status": "읽기 전"
-    },
-    {
-      "id": "n20261224_en1",
-      "title": "Exhausting Domestic Remedies or Exhausting the Rule of Law? Kavala v. Türkiye (No. 2)",
-      "publisher": "Strasbourg Observers",
-      "date": "2026-12-22",
-      "sub": "영어 칼럼",
-      "summary": "ECHR의 '국내구제 완료'(제35조 1항) 요건을 적용할 때 법원 독립과 판결 준수 등 법치주의 건전성을 함께 따져야 한다는 보조성 원칙론.",
-      "url": "https://strasbourgobservers.com/2026/12/22/exhausting-domestic-remedies-or-exhausting-the-rule-of-law-kavala-v-turkiye-n/",
-      "status": "읽기 전"
     }
   ],
   "articles": [
+    {
+      "id": "h20261227_1",
+      "title": "동국대 학생총회, 한파속 '曺탄핵소추 규탄' 결의안 채택",
+      "publisher": "연합뉴스",
+      "date": "2026-12-27",
+      "sub": "",
+      "summary": "26일 밤 동국대가 10년 만에 전체학생총회를 열어 조희대 대법원장 탄핵소추 규탄 결의안을 재석 1,746명 중 찬성 1,703명(97.5%)으로 채택했다.",
+      "url": "https://www.yna.co.kr/view/AKR20261226052300004",
+      "status": ""
+    },
     {
       "id": "n20261226_1",
       "title": "대법관을 증언대에 앉혀도 되나…曺 탄핵심판 핵심 쟁점으로",
@@ -1054,6 +1064,26 @@
       "status": "읽기 전"
     },
     {
+      "id": "n20261227_1",
+      "title": "曺탄핵소추단, '격려금·업추비' 사실조회 등 24건 헌재에 신청",
+      "publisher": "연합뉴스",
+      "date": "2026-12-26",
+      "sub": "헌법·사법",
+      "summary": "국회 탄핵소추단이 격려금·업무추진비 위법성 입증을 위해 사실조회·문서송부 촉탁 24건을 신청하고 전현직 대법관 증인 채택을 거듭 요구했다.",
+      "url": "https://www.yna.co.kr/view/AKR20261226039600001",
+      "status": "읽기 전"
+    },
+    {
+      "id": "n20261227_2",
+      "title": "'대법 심리불속행 남발' 제동 건 헌재…'4심제' 우려 여전",
+      "publisher": "SBS",
+      "date": "2026-12-26",
+      "sub": "헌법·재판소원",
+      "summary": "12월 23일 첫 재판소원 인용 이후 심리불속행 남발에 제동이 걸렸다는 평가와 헌재의 개입 범위 기준 미제시에 따른 '4심제' 우려가 맞서고 있다.",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910584",
+      "status": "읽기 전"
+    },
+    {
       "id": "n20261225_5",
       "title": "조 대법원장, 직접 헌재 변론 나서나…29일 첫 변론준비기일",
       "publisher": "연합뉴스",
@@ -1062,36 +1092,6 @@
       "summary": "조희대 대법원장 탄핵심판(2026헌나1) 첫 변론준비기일이 12/29 15:00 열리며, 조 측 본안 전 각하 주장이 예상된다.",
       "url": "https://www.yna.co.kr/view/AKR20261224174200004",
       "status": "읽기 전"
-    },
-    {
-      "id": "n20261226_2",
-      "title": "양육비 한 푼 안 준 아버지…내 사망보험금은 받을 수 있다?",
-      "publisher": "이데일리",
-      "date": "2026-12-25",
-      "sub": "가족법·상속",
-      "summary": "보험연구원 보고서 분석. 올해 시행된 구하라법(민법 제1004조의2)으로 상속권을 잃어도 사망보험금은 수익자 지정에 따라 수령 가능하며, '법정상속인' 지정 시 해석이 갈리는 사각지대 지적.",
-      "url": "https://tv.edaily.co.kr/News/NewsRead?Kind=257&NewsId=01338246645682128",
-      "status": "읽기 전"
-    },
-    {
-      "id": "n20261226_3",
-      "title": "출산율 반등에도 돌봄 부담 여전…여성 가사·돌봄 시간 남성의 2.7배",
-      "publisher": "더파워",
-      "date": "2026-12-25",
-      "sub": "가족·돌봄",
-      "summary": "국가데이터처 「한국의 사회동향 2026」 분석. 합계출산율 0.799명 반등에도 2024년 여성 하루 가사·돌봄 시간 194분 vs 남성 71분(2.7배), 60세 이상 성인 돌봄 비중 25.0%→39.2%.",
-      "url": "https://www.thepowernews.co.kr/view.php?ud=202612241537336295de3f0aa1be_7",
-      "status": "읽기 전"
-    },
-    {
-      "id": "h20261226_1",
-      "title": "관세청 여행자 세관신고 웹 AI 해킹…86만 명 개인정보 유출 추정",
-      "publisher": "연합뉴스",
-      "date": "2026-12-25",
-      "sub": "",
-      "summary": "12/22 AI 활용 해킹으로 비정상 접근 확인. 2021년 개설 이후 약 5년치 성명·생년월일·여권번호 앞 3자리·일부 세관신고 내역 등 노출 추정, 유출 의심자 전원에게 알림톡 발송.",
-      "url": "https://www.yna.co.kr/view/AKR20261225038052002",
-      "status": ""
     }
   ]
 }
