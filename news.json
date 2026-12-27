@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "date": "2026-12-27",
-  "updatedAt": "2026-12-27T05:33:44+09:00",
+  "date": "2026-12-28",
+  "updatedAt": "2026-12-28T05:31:03+09:00",
   "counts": {
     "cases": 100,
     "casesUnread": 100,
@@ -1012,6 +1012,16 @@
   ],
   "eng": [
     {
+      "id": "n20261228_en1",
+      "title": "Could the U.S. Supreme Court Criminalize Homophobia? Lessons from Brazil",
+      "publisher": "I•CONnect Blog",
+      "date": "2026-12-27",
+      "sub": "영어 칼럼",
+      "summary": "브라질 연방대법원이 입법 부작위에 맞서 반인종주의법으로 혐오·트랜스포비아를 처벌 대상화한 판결(2019)을 미국 Bostock 판결과 비교 분석.",
+      "url": "https://www.iconnectblog.com/could-the-u-s-supreme-court-criminalize-homophobia-lessons-from-brazil/",
+      "status": "읽기 전"
+    },
+    {
       "id": "n20261227_en1",
       "title": "Closing Ranks for Strasbourg: Unanimous Support for ECHR Accession at the Hearing in Opinion 1/25",
       "publisher": "Verfassungsblog",
@@ -1030,19 +1040,39 @@
       "summary": "뉴질랜드 고등법원 기후소송 판결 해설. 기후정책 실질 변경 시 '진정한 협의' 의무와 관습국제법이 장관 재량에 실체적 제약을 줄 가능성을 분석(무료 전문).",
       "url": "https://verfassungsblog.de/consultation-and-custom/",
       "status": "읽기 전"
-    },
-    {
-      "id": "n20261225_en1",
-      "title": "EU Values and the Future of Fundamental Rights: The Promise and Perils of Article 2 TEU",
-      "publisher": "Verfassungsblog",
-      "date": "2026-12-23",
-      "sub": "영어 칼럼",
-      "summary": "EU 조약 제2조(가치 조항)가 LGBTI+ 콘텐츠 제한·이민·낙태 금지 등에 적용될 때의 기본권 보호 가능성과 편향 위험을 분석(Vilija Vėlyvytė).",
-      "url": "https://verfassungsblog.de/eu-values-and-the-future-of-fundamental-rights/",
-      "status": "읽기 전"
     }
   ],
   "articles": [
+    {
+      "id": "n20261228_1",
+      "title": "“붕 떠 있던 서울살이, 은평에선 ‘살고 있다’ 생각 들어요”",
+      "publisher": "한겨레",
+      "date": "2026-12-27",
+      "sub": "가족구성권·생활동반자법",
+      "summary": "1인 가구 824만(36.6%) 시대에 은평 여성 1인 가구 공동체 사례를 조명하며, 법적 보호자가 아닌 비혈연 동반자를 위한 ‘생활동반자법’과 제도 개선 필요성을 짚음.",
+      "url": "https://www.hani.co.kr/arti/society/ngo/1293884.html",
+      "status": "읽기 전"
+    },
+    {
+      "id": "n20261228_2",
+      "title": "조희대 탄핵심판, 29일 헌재 첫 공방…대법관 증인채택·조기각하 쟁점",
+      "publisher": "한겨레",
+      "date": "2026-12-27",
+      "sub": "헌법·탄핵심판",
+      "summary": "29일 첫 변론준비기일을 앞두고 조기 각하 여부, 전·현직 대법관 6명 포함 증인 32명 채택, 내년 3월 선고 가능성 등 핵심 쟁점을 정리.",
+      "url": "https://www.hani.co.kr/arti/society/society_general/1293871.html",
+      "status": "읽기 전"
+    },
+    {
+      "id": "h20261228_1",
+      "title": "SK하이닉스, 7세대 HBM4E 개발 완료…세계 최초 8단 양산 개시(종합)",
+      "publisher": "연합뉴스",
+      "date": "2026-12-27",
+      "sub": "",
+      "summary": "32Gb D램 8단 적층 HBM4E 8단 32GB를 업계 최초로 양산. 핀당 16Gbps 이상·전력 효율 20% 이상 개선했으며 양산 시점을 앞당김.",
+      "url": "https://www.yna.co.kr/view/AKR20261227012800003",
+      "status": ""
+    },
     {
       "id": "h20261227_1",
       "title": "동국대 학생총회, 한파속 '曺탄핵소추 규탄' 결의안 채택",
@@ -1061,36 +1091,6 @@
       "sub": "헌법·사법",
       "summary": "국회 소추단이 전·현직 대법관 6명 포함 32명을 증인으로 신청하고 조 대법원장 측이 반발. 12/29(화) 15:00 첫 변론준비기일을 앞두고 법원조직법 제65조 합의 비공개 원칙과 증인 채택 여부가 핵심 쟁점으로 부상.",
       "url": "https://www.yna.co.kr/view/AKR20261225047600004",
-      "status": "읽기 전"
-    },
-    {
-      "id": "n20261227_1",
-      "title": "曺탄핵소추단, '격려금·업추비' 사실조회 등 24건 헌재에 신청",
-      "publisher": "연합뉴스",
-      "date": "2026-12-26",
-      "sub": "헌법·사법",
-      "summary": "국회 탄핵소추단이 격려금·업무추진비 위법성 입증을 위해 사실조회·문서송부 촉탁 24건을 신청하고 전현직 대법관 증인 채택을 거듭 요구했다.",
-      "url": "https://www.yna.co.kr/view/AKR20261226039600001",
-      "status": "읽기 전"
-    },
-    {
-      "id": "n20261227_2",
-      "title": "'대법 심리불속행 남발' 제동 건 헌재…'4심제' 우려 여전",
-      "publisher": "SBS",
-      "date": "2026-12-26",
-      "sub": "헌법·재판소원",
-      "summary": "12월 23일 첫 재판소원 인용 이후 심리불속행 남발에 제동이 걸렸다는 평가와 헌재의 개입 범위 기준 미제시에 따른 '4심제' 우려가 맞서고 있다.",
-      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910584",
-      "status": "읽기 전"
-    },
-    {
-      "id": "n20261225_5",
-      "title": "조 대법원장, 직접 헌재 변론 나서나…29일 첫 변론준비기일",
-      "publisher": "연합뉴스",
-      "date": "2026-12-25",
-      "sub": "헌법·탄핵",
-      "summary": "조희대 대법원장 탄핵심판(2026헌나1) 첫 변론준비기일이 12/29 15:00 열리며, 조 측 본안 전 각하 주장이 예상된다.",
-      "url": "https://www.yna.co.kr/view/AKR20261224174200004",
       "status": "읽기 전"
     }
   ]
