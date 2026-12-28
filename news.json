@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "date": "2026-12-28",
-  "updatedAt": "2026-12-28T05:31:03+09:00",
+  "date": "2026-12-29",
+  "updatedAt": "2026-12-29T05:32:42+09:00",
   "counts": {
     "cases": 100,
     "casesUnread": 100,
@@ -1012,6 +1012,16 @@
   ],
   "eng": [
     {
+      "id": "n20261229_en1",
+      "title": "February argument session will include major immigration dispute, case on race and school admissions",
+      "publisher": "SCOTUSblog",
+      "date": "2026-12-28",
+      "sub": "영어 칼럼",
+      "summary": "미국 연방대법원 2월 변론 일정 프리뷰 — 고도선택 공립학교 인종·입학 평등 소송과 국내 체포 비시민권자 의무 구금 쟁점을 정리했다.",
+      "url": "https://www.scotusblog.com/2026/12/february-argument-session-will-include-major-immigration-dispute-case-on-race-and-school-admissi/",
+      "status": "읽기 전"
+    },
+    {
       "id": "n20261228_en1",
       "title": "Could the U.S. Supreme Court Criminalize Homophobia? Lessons from Brazil",
       "publisher": "I•CONnect Blog",
@@ -1030,19 +1040,39 @@
       "summary": "EU의 유럽인권협약(ECHR) 가입 재추진과 관련해 EU사법재판소(CJEU) 의견 1/25 심문에서 논의된 공동응소·상호신뢰·인권 관할 쟁점을 짚은 칼럼.",
       "url": "https://verfassungsblog.de/closing-ranks-for-strasbourg/",
       "status": "읽기 전"
-    },
-    {
-      "id": "n20261226_en1",
-      "title": "Consultation and Custom: The New Zealand High Court's Judgment in Lawyers for Climate Action v Minister of Climate Change",
-      "publisher": "Verfassungsblog",
-      "date": "2026-12-24",
-      "sub": "영어 칼럼",
-      "summary": "뉴질랜드 고등법원 기후소송 판결 해설. 기후정책 실질 변경 시 '진정한 협의' 의무와 관습국제법이 장관 재량에 실체적 제약을 줄 가능성을 분석(무료 전문).",
-      "url": "https://verfassungsblog.de/consultation-and-custom/",
-      "status": "읽기 전"
     }
   ],
   "articles": [
+    {
+      "id": "n20261229_2",
+      "title": "조희대 탄핵심판 헌재서 양측 첫 공방…소추 적법성부터 쟁점",
+      "publisher": "연합뉴스",
+      "date": "2026-12-29",
+      "sub": "헌법·탄핵심판",
+      "summary": "29일 첫 변론준비기일을 앞두고 헌재는 재판관 회피 없이 현재 구성대로 진행하기로 결정했으며, 소추 적법성·조기 각하와 대법관 증인 채택이 핵심 쟁점으로 떠올랐다.",
+      "url": "https://www.yna.co.kr/view/AKR20261228162100004",
+      "status": "읽기 전"
+    },
+    {
+      "id": "n20261229_1",
+      "title": "‘여성가족재단’이 ‘성평등가족재단’으로…전남 교계 “조례안 철회하라”",
+      "publisher": "쿠키뉴스",
+      "date": "2026-12-28",
+      "sub": "가족다양성·성평등",
+      "summary": "전남·광주 여성가족재단 통합 명칭을 ‘성평등가족재단’으로 바꾸는 조례안에 전남 교계가 헌법 제36조 양성평등 조항과 종교의 자유 충돌 우려 등을 들며 철회를 촉구했다.",
+      "url": "https://www.kukinews.com/article/view/kuk202612280119",
+      "status": "읽기 전"
+    },
+    {
+      "id": "h20261229_1",
+      "title": "트럼프, 한밤 쿠바 제한적 공습…“드론·미사일 프로그램 타격”",
+      "publisher": "연합뉴스",
+      "date": "2026-12-28",
+      "sub": "",
+      "summary": "트럼프 대통령이 쿠바 공격용 드론·미사일 프로그램 무력화를 명분으로 아바나항 군사시설 등을 정밀타격했고, 유엔 사무총장은 국제법 위반 우려를 표했다.",
+      "url": "https://www.yna.co.kr/view/AKR20261228127253009",
+      "status": ""
+    },
     {
       "id": "n20261228_1",
       "title": "“붕 떠 있던 서울살이, 은평에선 ‘살고 있다’ 생각 들어요”",
@@ -1061,36 +1091,6 @@
       "sub": "헌법·탄핵심판",
       "summary": "29일 첫 변론준비기일을 앞두고 조기 각하 여부, 전·현직 대법관 6명 포함 증인 32명 채택, 내년 3월 선고 가능성 등 핵심 쟁점을 정리.",
       "url": "https://www.hani.co.kr/arti/society/society_general/1293871.html",
-      "status": "읽기 전"
-    },
-    {
-      "id": "h20261228_1",
-      "title": "SK하이닉스, 7세대 HBM4E 개발 완료…세계 최초 8단 양산 개시(종합)",
-      "publisher": "연합뉴스",
-      "date": "2026-12-27",
-      "sub": "",
-      "summary": "32Gb D램 8단 적층 HBM4E 8단 32GB를 업계 최초로 양산. 핀당 16Gbps 이상·전력 효율 20% 이상 개선했으며 양산 시점을 앞당김.",
-      "url": "https://www.yna.co.kr/view/AKR20261227012800003",
-      "status": ""
-    },
-    {
-      "id": "h20261227_1",
-      "title": "동국대 학생총회, 한파속 '曺탄핵소추 규탄' 결의안 채택",
-      "publisher": "연합뉴스",
-      "date": "2026-12-27",
-      "sub": "",
-      "summary": "26일 밤 동국대가 10년 만에 전체학생총회를 열어 조희대 대법원장 탄핵소추 규탄 결의안을 재석 1,746명 중 찬성 1,703명(97.5%)으로 채택했다.",
-      "url": "https://www.yna.co.kr/view/AKR20261226052300004",
-      "status": ""
-    },
-    {
-      "id": "n20261226_1",
-      "title": "대법관을 증언대에 앉혀도 되나…曺 탄핵심판 핵심 쟁점으로",
-      "publisher": "연합뉴스",
-      "date": "2026-12-26",
-      "sub": "헌법·사법",
-      "summary": "국회 소추단이 전·현직 대법관 6명 포함 32명을 증인으로 신청하고 조 대법원장 측이 반발. 12/29(화) 15:00 첫 변론준비기일을 앞두고 법원조직법 제65조 합의 비공개 원칙과 증인 채택 여부가 핵심 쟁점으로 부상.",
-      "url": "https://www.yna.co.kr/view/AKR20261225047600004",
       "status": "읽기 전"
     }
   ]
