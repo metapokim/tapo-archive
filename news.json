@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "date": "2026-12-29",
-  "updatedAt": "2026-12-29T05:32:42+09:00",
+  "date": "2026-12-30",
+  "updatedAt": "2026-12-30T05:37:08+09:00",
   "counts": {
     "cases": 100,
     "casesUnread": 100,
@@ -1012,6 +1012,16 @@
   ],
   "eng": [
     {
+      "id": "n20261230_en1",
+      "title": "Kagan's and Roberts' competing visions of presidential power",
+      "publisher": "SCOTUSblog",
+      "date": "2026-12-29",
+      "sub": "영어 칼럼",
+      "summary": "미 연방대법원에서 Kagan·Roberts가 그리는 ‘대통령 권한’의 두 헌법관(행정부 통제 vs 단일행정부론)과 해임권 판례 전개를 비교한 무료 칼럼.",
+      "url": "https://www.scotusblog.com/2026/12/kagan-and-roberts-competing-visions-of-presidential-power/",
+      "status": "읽기 전"
+    },
+    {
       "id": "n20261229_en1",
       "title": "February argument session will include major immigration dispute, case on race and school admissions",
       "publisher": "SCOTUSblog",
@@ -1030,19 +1040,19 @@
       "summary": "브라질 연방대법원이 입법 부작위에 맞서 반인종주의법으로 혐오·트랜스포비아를 처벌 대상화한 판결(2019)을 미국 Bostock 판결과 비교 분석.",
       "url": "https://www.iconnectblog.com/could-the-u-s-supreme-court-criminalize-homophobia-lessons-from-brazil/",
       "status": "읽기 전"
-    },
-    {
-      "id": "n20261227_en1",
-      "title": "Closing Ranks for Strasbourg: Unanimous Support for ECHR Accession at the Hearing in Opinion 1/25",
-      "publisher": "Verfassungsblog",
-      "date": "2026-12-22",
-      "sub": "영어 칼럼",
-      "summary": "EU의 유럽인권협약(ECHR) 가입 재추진과 관련해 EU사법재판소(CJEU) 의견 1/25 심문에서 논의된 공동응소·상호신뢰·인권 관할 쟁점을 짚은 칼럼.",
-      "url": "https://verfassungsblog.de/closing-ranks-for-strasbourg/",
-      "status": "읽기 전"
     }
   ],
   "articles": [
+    {
+      "id": "h20261230_1",
+      "title": "[美 쿠바 공격] 유엔 美대사 \"트럼프 명령 옳아…국제법 훈계 필요없다\"",
+      "publisher": "연합뉴스",
+      "date": "2026-12-30",
+      "sub": "",
+      "summary": "29일(현지시간) 유엔 안보리 쿠바 긴급회의에서 왈츠 美대사가 트럼프의 공습 명령을 옹호하며 \"국제법 훈계를 들을 생각은 없다\"고 맞섰고, 미국과 국제사회가 정면 충돌한 채 별도 조치 없이 종료됐다.",
+      "url": "https://www.yna.co.kr/view/AKR20261230005000072",
+      "status": ""
+    },
     {
       "id": "n20261229_2",
       "title": "조희대 탄핵심판 헌재서 양측 첫 공방…소추 적법성부터 쟁점",
@@ -1054,6 +1064,26 @@
       "status": "읽기 전"
     },
     {
+      "id": "n20261230_1",
+      "title": "35년 만의 가사소송법 전면 개정법 공포…\"미성년자 복리 강화\"",
+      "publisher": "연합뉴스",
+      "date": "2026-12-29",
+      "sub": "가족법",
+      "summary": "1991년 이후 첫 전면개정 공포(총 158개 조문) — 미성년자 진술 의무 청취·절차보조인·양육비 미지급 감치 요건 완화(30일 이내)·국선후견인 도입 등. 2028년 3월 1일 시행 예정.",
+      "url": "https://www.yna.co.kr/view/AKR20261229101000004",
+      "status": "읽기 전"
+    },
+    {
+      "id": "n20261230_2",
+      "title": "헌재, 조희대 쪽에 '이재명 사건 신속처리 왜?'…국회 쪽엔 소추사유 보강 요구",
+      "publisher": "한겨레",
+      "date": "2026-12-29",
+      "sub": "헌법·탄핵",
+      "summary": "12/29 첫 변론준비기일(2시간) — 헌재는 조희대 쪽에 이재명 선거법 사건 신속처리 경위·대법관 격려금 관여 여부를, 국회 쪽엔 소추사유 구체화를 요구. 국회 측은 2027-01-05까지 문서송부촉탁 등 보강, 2차 변론준비기일 2027-01-12 15:00.",
+      "url": "https://www.hani.co.kr/arti/society/society_general/1294215.html",
+      "status": "읽기 전"
+    },
+    {
       "id": "n20261229_1",
       "title": "‘여성가족재단’이 ‘성평등가족재단’으로…전남 교계 “조례안 철회하라”",
       "publisher": "쿠키뉴스",
@@ -1061,36 +1091,6 @@
       "sub": "가족다양성·성평등",
       "summary": "전남·광주 여성가족재단 통합 명칭을 ‘성평등가족재단’으로 바꾸는 조례안에 전남 교계가 헌법 제36조 양성평등 조항과 종교의 자유 충돌 우려 등을 들며 철회를 촉구했다.",
       "url": "https://www.kukinews.com/article/view/kuk202612280119",
-      "status": "읽기 전"
-    },
-    {
-      "id": "h20261229_1",
-      "title": "트럼프, 한밤 쿠바 제한적 공습…“드론·미사일 프로그램 타격”",
-      "publisher": "연합뉴스",
-      "date": "2026-12-28",
-      "sub": "",
-      "summary": "트럼프 대통령이 쿠바 공격용 드론·미사일 프로그램 무력화를 명분으로 아바나항 군사시설 등을 정밀타격했고, 유엔 사무총장은 국제법 위반 우려를 표했다.",
-      "url": "https://www.yna.co.kr/view/AKR20261228127253009",
-      "status": ""
-    },
-    {
-      "id": "n20261228_1",
-      "title": "“붕 떠 있던 서울살이, 은평에선 ‘살고 있다’ 생각 들어요”",
-      "publisher": "한겨레",
-      "date": "2026-12-27",
-      "sub": "가족구성권·생활동반자법",
-      "summary": "1인 가구 824만(36.6%) 시대에 은평 여성 1인 가구 공동체 사례를 조명하며, 법적 보호자가 아닌 비혈연 동반자를 위한 ‘생활동반자법’과 제도 개선 필요성을 짚음.",
-      "url": "https://www.hani.co.kr/arti/society/ngo/1293884.html",
-      "status": "읽기 전"
-    },
-    {
-      "id": "n20261228_2",
-      "title": "조희대 탄핵심판, 29일 헌재 첫 공방…대법관 증인채택·조기각하 쟁점",
-      "publisher": "한겨레",
-      "date": "2026-12-27",
-      "sub": "헌법·탄핵심판",
-      "summary": "29일 첫 변론준비기일을 앞두고 조기 각하 여부, 전·현직 대법관 6명 포함 증인 32명 채택, 내년 3월 선고 가능성 등 핵심 쟁점을 정리.",
-      "url": "https://www.hani.co.kr/arti/society/society_general/1293871.html",
       "status": "읽기 전"
     }
   ]
