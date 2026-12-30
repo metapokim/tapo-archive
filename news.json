@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "date": "2026-12-30",
-  "updatedAt": "2026-12-30T05:37:08+09:00",
+  "date": "2026-12-31",
+  "updatedAt": "2026-12-31T05:31:30+09:00",
   "counts": {
     "cases": 100,
     "casesUnread": 100,
@@ -1012,6 +1012,16 @@
   ],
   "eng": [
     {
+      "id": "n20261231_en1",
+      "title": "The chief justice's New Year's Eve tradition",
+      "publisher": "SCOTUSblog",
+      "date": "2026-12-30",
+      "sub": "영어 칼럼",
+      "summary": "연말연시마다 발표되는 미 연방사법부 연례 보고서(Year-End Report on the Federal Judiciary)의 역사와 Burger·Rehnquist·Roberts 대법원장의 개혁 제안·의회 채택률을 짚은 칼럼(Blake Fox).",
+      "url": "https://www.scotusblog.com/2026/12/the-chief-justices-new-years-eve-tradition/",
+      "status": "읽기 전"
+    },
+    {
       "id": "n20261230_en1",
       "title": "Kagan's and Roberts' competing visions of presidential power",
       "publisher": "SCOTUSblog",
@@ -1030,19 +1040,39 @@
       "summary": "미국 연방대법원 2월 변론 일정 프리뷰 — 고도선택 공립학교 인종·입학 평등 소송과 국내 체포 비시민권자 의무 구금 쟁점을 정리했다.",
       "url": "https://www.scotusblog.com/2026/12/february-argument-session-will-include-major-immigration-dispute-case-on-race-and-school-admissi/",
       "status": "읽기 전"
-    },
-    {
-      "id": "n20261228_en1",
-      "title": "Could the U.S. Supreme Court Criminalize Homophobia? Lessons from Brazil",
-      "publisher": "I•CONnect Blog",
-      "date": "2026-12-27",
-      "sub": "영어 칼럼",
-      "summary": "브라질 연방대법원이 입법 부작위에 맞서 반인종주의법으로 혐오·트랜스포비아를 처벌 대상화한 판결(2019)을 미국 Bostock 판결과 비교 분석.",
-      "url": "https://www.iconnectblog.com/could-the-u-s-supreme-court-criminalize-homophobia-lessons-from-brazil/",
-      "status": "읽기 전"
     }
   ],
   "articles": [
+    {
+      "id": "n20261231_1",
+      "title": "헌재, 변론 없는 '조기 각하' 안 할 듯",
+      "publisher": "서울신문",
+      "date": "2026-12-31",
+      "sub": "헌법·사법부",
+      "summary": "1차 변론준비기일(12/29)에서 정계선 주심 재판관이 조희대 대법원장 측 '소추권 남용' 주장에 의문을 제기해 조기 각하보다 본안 심리 가능성에 무게가 실렸다. 2차 준비기일은 2027년 1월 12일.",
+      "url": "https://www.seoul.co.kr/news/society/law/2026/12/31/20261231004001",
+      "status": "읽기 전"
+    },
+    {
+      "id": "h20261231_1",
+      "title": "12월 FOMC의사록 \"금리 추가인상 거의 전원 지지…'0.5%p↑' 언급도\"",
+      "publisher": "뉴시스",
+      "date": "2026-12-31",
+      "sub": "",
+      "summary": "12월 8~9일 FOMC 의사록 공개 결과 거의 모든 참석자가 2027년 추가 금리 인상을 지지했고 일부는 0.5%p 인상 가능성도 언급했다. 물가 2% 복귀 전망은 2029년으로 늦춰졌다.",
+      "url": "https://www.newsis.com/view/NISX20261231_0003930356",
+      "status": ""
+    },
+    {
+      "id": "n20261231_2",
+      "title": "'보호감호' 보상금, 최저임금보다 낮아도 되나…헌재 심판대에",
+      "publisher": "연합뉴스",
+      "date": "2026-12-30",
+      "sub": "헌법·재판소원",
+      "summary": "피보호감호자가 최저임금의 61% 근로보상금 지급이 적법하다는 확정판결에 낸 재판소원이 지정재판부 사전심사를 통과해 전원재판부에 회부됐다. 헌법 제32조① 정당한 보수 권리와 훈령·예규의 법률유보원칙 위배가 쟁점.",
+      "url": "https://www.yna.co.kr/view/AKR20261230166000004",
+      "status": "읽기 전"
+    },
     {
       "id": "h20261230_1",
       "title": "[美 쿠바 공격] 유엔 美대사 \"트럼프 명령 옳아…국제법 훈계 필요없다\"",
@@ -1061,36 +1091,6 @@
       "sub": "헌법·탄핵심판",
       "summary": "29일 첫 변론준비기일을 앞두고 헌재는 재판관 회피 없이 현재 구성대로 진행하기로 결정했으며, 소추 적법성·조기 각하와 대법관 증인 채택이 핵심 쟁점으로 떠올랐다.",
       "url": "https://www.yna.co.kr/view/AKR20261228162100004",
-      "status": "읽기 전"
-    },
-    {
-      "id": "n20261230_1",
-      "title": "35년 만의 가사소송법 전면 개정법 공포…\"미성년자 복리 강화\"",
-      "publisher": "연합뉴스",
-      "date": "2026-12-29",
-      "sub": "가족법",
-      "summary": "1991년 이후 첫 전면개정 공포(총 158개 조문) — 미성년자 진술 의무 청취·절차보조인·양육비 미지급 감치 요건 완화(30일 이내)·국선후견인 도입 등. 2028년 3월 1일 시행 예정.",
-      "url": "https://www.yna.co.kr/view/AKR20261229101000004",
-      "status": "읽기 전"
-    },
-    {
-      "id": "n20261230_2",
-      "title": "헌재, 조희대 쪽에 '이재명 사건 신속처리 왜?'…국회 쪽엔 소추사유 보강 요구",
-      "publisher": "한겨레",
-      "date": "2026-12-29",
-      "sub": "헌법·탄핵",
-      "summary": "12/29 첫 변론준비기일(2시간) — 헌재는 조희대 쪽에 이재명 선거법 사건 신속처리 경위·대법관 격려금 관여 여부를, 국회 쪽엔 소추사유 구체화를 요구. 국회 측은 2027-01-05까지 문서송부촉탁 등 보강, 2차 변론준비기일 2027-01-12 15:00.",
-      "url": "https://www.hani.co.kr/arti/society/society_general/1294215.html",
-      "status": "읽기 전"
-    },
-    {
-      "id": "n20261229_1",
-      "title": "‘여성가족재단’이 ‘성평등가족재단’으로…전남 교계 “조례안 철회하라”",
-      "publisher": "쿠키뉴스",
-      "date": "2026-12-28",
-      "sub": "가족다양성·성평등",
-      "summary": "전남·광주 여성가족재단 통합 명칭을 ‘성평등가족재단’으로 바꾸는 조례안에 전남 교계가 헌법 제36조 양성평등 조항과 종교의 자유 충돌 우려 등을 들며 철회를 촉구했다.",
-      "url": "https://www.kukinews.com/article/view/kuk202612280119",
       "status": "읽기 전"
     }
   ]
