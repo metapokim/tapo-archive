@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "date": "2026-12-31",
-  "updatedAt": "2026-12-31T05:31:30+09:00",
+  "date": "2027-01-01",
+  "updatedAt": "2027-01-01T05:31:39+09:00",
   "counts": {
     "cases": 100,
     "casesUnread": 100,
@@ -1012,6 +1012,16 @@
   ],
   "eng": [
     {
+      "id": "n20270101_en1",
+      "title": "Transgender Amendment Act; Can legislature, Narrow Right That Supreme Court Has Located?",
+      "publisher": "LiveLaw",
+      "date": "2026-12-31",
+      "sub": "영어 칼럼",
+      "summary": "인도 트랜스젠더 보호 권리법 2026년 개정(자기선언 조항 삭제·의료위원회 심사 도입)이 대법원이 헌법 제14·15·16·19·21조에서 인정한 권리를 일반 법률로 축소할 수 있는지 분석한 칼럼(Mili Gupta).",
+      "url": "https://www.livelaw.in/articles/transgender-amendment-act-can-legislature-narrow-right-supreme-court-located-564427",
+      "status": "읽기 전"
+    },
+    {
       "id": "n20261231_en1",
       "title": "The chief justice's New Year's Eve tradition",
       "publisher": "SCOTUSblog",
@@ -1030,16 +1040,6 @@
       "summary": "미 연방대법원에서 Kagan·Roberts가 그리는 ‘대통령 권한’의 두 헌법관(행정부 통제 vs 단일행정부론)과 해임권 판례 전개를 비교한 무료 칼럼.",
       "url": "https://www.scotusblog.com/2026/12/kagan-and-roberts-competing-visions-of-presidential-power/",
       "status": "읽기 전"
-    },
-    {
-      "id": "n20261229_en1",
-      "title": "February argument session will include major immigration dispute, case on race and school admissions",
-      "publisher": "SCOTUSblog",
-      "date": "2026-12-28",
-      "sub": "영어 칼럼",
-      "summary": "미국 연방대법원 2월 변론 일정 프리뷰 — 고도선택 공립학교 인종·입학 평등 소송과 국내 체포 비시민권자 의무 구금 쟁점을 정리했다.",
-      "url": "https://www.scotusblog.com/2026/12/february-argument-session-will-include-major-immigration-dispute-case-on-race-and-school-admissi/",
-      "status": "읽기 전"
     }
   ],
   "articles": [
@@ -1054,6 +1054,36 @@
       "status": "읽기 전"
     },
     {
+      "id": "n20270101_1",
+      "title": "사상 첫 '대법원장 탄핵' 맡은 헌재 \"첨예하게 대립하는 사건일수록 깊이 숙고하겠다\"",
+      "publisher": "한국일보",
+      "date": "2026-12-31",
+      "sub": "헌법·사법부",
+      "summary": "김상환 헌재소장과 천대엽 대법원장 권한대행 신년사. 헌재는 조 대법원장 측 이해충돌 제기에도 재판관회의를 거쳐 회피 없이 9인 체제를 유지하기로 했다.",
+      "url": "https://www.hankookilbo.com/news/article/A2026123111180003662",
+      "status": "읽기 전"
+    },
+    {
+      "id": "n20270101_2",
+      "title": "\"우리도 내년에 혼인신고 할까?\"…소득·나이 상관없이 부부당 100만원 지급",
+      "publisher": "머니투데이",
+      "date": "2026-12-31",
+      "sub": "가족정책",
+      "summary": "성평등가족부 2027년 달라지는 성평등·가족 정책: 1월 1일 이후 혼인신고 시 부부 100만 원 혼인지원금, 2월 무료 생리대 전국 확대, 한부모·아이돌봄·가정 밖 청소년 지원 확대.",
+      "url": "https://www.mt.co.kr/policy/2026/12/31/2026123017060164269",
+      "status": "읽기 전"
+    },
+    {
+      "id": "h20270101_1",
+      "title": "지방세기본법·지방세법, 일몰 4시간 남기고 가까스로 국회 통과(종합)",
+      "publisher": "연합뉴스",
+      "date": "2026-12-31",
+      "sub": "",
+      "summary": "일몰법 8건 중 5건 처리(29일 3건, 31일 필리버스터 종결 후 지방세기본법·지방세법 2건). 1조 5천억 원 규모 담배소비세분 지방교육세를 소방분 지역자원시설세와 지방주거복지세로 전환. 남은 3건은 자동 폐기 수순이며 1월 중 재발의·처리하기로 합의.",
+      "url": "https://www.yna.co.kr/view/AKR20261231161751001",
+      "status": ""
+    },
+    {
       "id": "h20261231_1",
       "title": "12월 FOMC의사록 \"금리 추가인상 거의 전원 지지…'0.5%p↑' 언급도\"",
       "publisher": "뉴시스",
@@ -1062,36 +1092,6 @@
       "summary": "12월 8~9일 FOMC 의사록 공개 결과 거의 모든 참석자가 2027년 추가 금리 인상을 지지했고 일부는 0.5%p 인상 가능성도 언급했다. 물가 2% 복귀 전망은 2029년으로 늦춰졌다.",
       "url": "https://www.newsis.com/view/NISX20261231_0003930356",
       "status": ""
-    },
-    {
-      "id": "n20261231_2",
-      "title": "'보호감호' 보상금, 최저임금보다 낮아도 되나…헌재 심판대에",
-      "publisher": "연합뉴스",
-      "date": "2026-12-30",
-      "sub": "헌법·재판소원",
-      "summary": "피보호감호자가 최저임금의 61% 근로보상금 지급이 적법하다는 확정판결에 낸 재판소원이 지정재판부 사전심사를 통과해 전원재판부에 회부됐다. 헌법 제32조① 정당한 보수 권리와 훈령·예규의 법률유보원칙 위배가 쟁점.",
-      "url": "https://www.yna.co.kr/view/AKR20261230166000004",
-      "status": "읽기 전"
-    },
-    {
-      "id": "h20261230_1",
-      "title": "[美 쿠바 공격] 유엔 美대사 \"트럼프 명령 옳아…국제법 훈계 필요없다\"",
-      "publisher": "연합뉴스",
-      "date": "2026-12-30",
-      "sub": "",
-      "summary": "29일(현지시간) 유엔 안보리 쿠바 긴급회의에서 왈츠 美대사가 트럼프의 공습 명령을 옹호하며 \"국제법 훈계를 들을 생각은 없다\"고 맞섰고, 미국과 국제사회가 정면 충돌한 채 별도 조치 없이 종료됐다.",
-      "url": "https://www.yna.co.kr/view/AKR20261230005000072",
-      "status": ""
-    },
-    {
-      "id": "n20261229_2",
-      "title": "조희대 탄핵심판 헌재서 양측 첫 공방…소추 적법성부터 쟁점",
-      "publisher": "연합뉴스",
-      "date": "2026-12-29",
-      "sub": "헌법·탄핵심판",
-      "summary": "29일 첫 변론준비기일을 앞두고 헌재는 재판관 회피 없이 현재 구성대로 진행하기로 결정했으며, 소추 적법성·조기 각하와 대법관 증인 채택이 핵심 쟁점으로 떠올랐다.",
-      "url": "https://www.yna.co.kr/view/AKR20261228162100004",
-      "status": "읽기 전"
     }
   ]
 }
