@@ -1,7 +1,7 @@
 {
   "v": 1,
-  "date": "2027-01-01",
-  "updatedAt": "2027-01-01T05:31:39+09:00",
+  "date": "2027-01-02",
+  "updatedAt": "2027-01-02T05:30:07+09:00",
   "counts": {
     "cases": 100,
     "casesUnread": 100,
@@ -1012,6 +1012,16 @@
   ],
   "eng": [
     {
+      "id": "n20270102_en1",
+      "title": "Supreme Court: adoptive mothers get 12 weeks maternity benefit, whatever the age of the child",
+      "publisher": "Legal Republic",
+      "date": "2027-01-01",
+      "sub": "영어 칼럼",
+      "summary": "인도 대법원 Hamsaanandini Nanduri 판결 해설 — 사회보장법의 ‘3개월 미만 입양아’ 연령 제한이 평등권·재생산적 자율성에 어긋난다며, 입양모에게도 아이 인도일부터 12주 급여를 보장하고 비전통적 가족도 동등하게 보호한다고 판시했다.",
+      "url": "https://www.legalrepublic.in/supreme-court/hamsaanandini-nanduri-v-union-of-india-supreme-court-adoptive-mothers-maternity-age-limit/",
+      "status": "읽기 전"
+    },
+    {
       "id": "n20270101_en1",
       "title": "Transgender Amendment Act; Can legislature, Narrow Right That Supreme Court Has Located?",
       "publisher": "LiveLaw",
@@ -1030,19 +1040,39 @@
       "summary": "연말연시마다 발표되는 미 연방사법부 연례 보고서(Year-End Report on the Federal Judiciary)의 역사와 Burger·Rehnquist·Roberts 대법원장의 개혁 제안·의회 채택률을 짚은 칼럼(Blake Fox).",
       "url": "https://www.scotusblog.com/2026/12/the-chief-justices-new-years-eve-tradition/",
       "status": "읽기 전"
-    },
-    {
-      "id": "n20261230_en1",
-      "title": "Kagan's and Roberts' competing visions of presidential power",
-      "publisher": "SCOTUSblog",
-      "date": "2026-12-29",
-      "sub": "영어 칼럼",
-      "summary": "미 연방대법원에서 Kagan·Roberts가 그리는 ‘대통령 권한’의 두 헌법관(행정부 통제 vs 단일행정부론)과 해임권 판례 전개를 비교한 무료 칼럼.",
-      "url": "https://www.scotusblog.com/2026/12/kagan-and-roberts-competing-visions-of-presidential-power/",
-      "status": "읽기 전"
     }
   ],
   "articles": [
+    {
+      "id": "n20270102_1",
+      "title": "[법 밖의 가족들 ①] 간병은 동거인, 수술 동의는 혈연…현실 못 따라가는 法",
+      "publisher": "더팩트",
+      "date": "2027-01-02",
+      "sub": "가족구성권",
+      "summary": "혼인·혈연 중심 의료 관행 탓에 동거인이 수술 동의서 서명을 거부당한 사례와 현행 의료법·응급의료법의 한계, 22대 국회에 1년 넘게 계류 중인 생활동반자법 현황을 짚은 신년 기획.",
+      "url": "https://news.tf.co.kr/read/ptoday/2407997.htm",
+      "status": "읽기 전"
+    },
+    {
+      "id": "n20270102_2",
+      "title": "曺측 ‘직무정지 가처분’ 신청 준비… 헌재서 받아들일지 관심",
+      "publisher": "동아일보",
+      "date": "2027-01-02",
+      "sub": "헌법·사법",
+      "summary": "조희대 대법원장 측이 정년 전 직무 복귀를 위해 탄핵 직무정지 효력정지 가처분 신청을 준비 중인 가운데, 헌재 가처분 전례·준용 규정 해석과 국회 측 반론 등 핵심 쟁점을 정리했다.",
+      "url": "https://www.donga.com/news/Society/article/all/20270101/135304515/2",
+      "status": "읽기 전"
+    },
+    {
+      "id": "h20270102_1",
+      "title": "작년 수출 1조2천억달러·세계 4위 반열…12월 역대 최대로 마감(종합2보)",
+      "publisher": "연합뉴스",
+      "date": "2027-01-01",
+      "sub": "",
+      "summary": "산업통상부 집계 결과 2026년 연간 수출이 1조1,931억 달러(+68.2%)·무역수지 4,048억 달러 흑자로 역대 최대를 기록했고, 반도체 수출은 5,342억 달러(+208.1%)로 집계됐다.",
+      "url": "https://www.yna.co.kr/view/AKR20270101023953003",
+      "status": ""
+    },
     {
       "id": "n20261231_1",
       "title": "헌재, 변론 없는 '조기 각하' 안 할 듯",
@@ -1062,36 +1092,6 @@
       "summary": "김상환 헌재소장과 천대엽 대법원장 권한대행 신년사. 헌재는 조 대법원장 측 이해충돌 제기에도 재판관회의를 거쳐 회피 없이 9인 체제를 유지하기로 했다.",
       "url": "https://www.hankookilbo.com/news/article/A2026123111180003662",
       "status": "읽기 전"
-    },
-    {
-      "id": "n20270101_2",
-      "title": "\"우리도 내년에 혼인신고 할까?\"…소득·나이 상관없이 부부당 100만원 지급",
-      "publisher": "머니투데이",
-      "date": "2026-12-31",
-      "sub": "가족정책",
-      "summary": "성평등가족부 2027년 달라지는 성평등·가족 정책: 1월 1일 이후 혼인신고 시 부부 100만 원 혼인지원금, 2월 무료 생리대 전국 확대, 한부모·아이돌봄·가정 밖 청소년 지원 확대.",
-      "url": "https://www.mt.co.kr/policy/2026/12/31/2026123017060164269",
-      "status": "읽기 전"
-    },
-    {
-      "id": "h20270101_1",
-      "title": "지방세기본법·지방세법, 일몰 4시간 남기고 가까스로 국회 통과(종합)",
-      "publisher": "연합뉴스",
-      "date": "2026-12-31",
-      "sub": "",
-      "summary": "일몰법 8건 중 5건 처리(29일 3건, 31일 필리버스터 종결 후 지방세기본법·지방세법 2건). 1조 5천억 원 규모 담배소비세분 지방교육세를 소방분 지역자원시설세와 지방주거복지세로 전환. 남은 3건은 자동 폐기 수순이며 1월 중 재발의·처리하기로 합의.",
-      "url": "https://www.yna.co.kr/view/AKR20261231161751001",
-      "status": ""
-    },
-    {
-      "id": "h20261231_1",
-      "title": "12월 FOMC의사록 \"금리 추가인상 거의 전원 지지…'0.5%p↑' 언급도\"",
-      "publisher": "뉴시스",
-      "date": "2026-12-31",
-      "sub": "",
-      "summary": "12월 8~9일 FOMC 의사록 공개 결과 거의 모든 참석자가 2027년 추가 금리 인상을 지지했고 일부는 0.5%p 인상 가능성도 언급했다. 물가 2% 복귀 전망은 2029년으로 늦춰졌다.",
-      "url": "https://www.newsis.com/view/NISX20261231_0003930356",
-      "status": ""
     }
   ]
 }
